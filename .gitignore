@@ -23,12 +23,4 @@ logs
 .env.*
 !.env.example
 
-# Yarn
-.yarn/*
-!.yarn/cache
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/sdks
-!.yarn/versions
 .wrangler

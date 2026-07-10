@@ -13,7 +13,7 @@
 
 <script setup lang="ts">
 const { data: content } = await useAsyncData('politicaDePrivacidad', () =>
-  queryContent('/politica-de-privacidad').findOne()
+  queryCollection('content').path('/politica-de-privacidad').first()
 );
 
 useHead({

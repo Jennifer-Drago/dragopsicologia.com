@@ -6,7 +6,7 @@
 </template>
 
 <script setup lang="ts">
-import type { ParsedContent } from '@nuxt/content';
+import type { PageCollectionItemBase } from '@nuxt/content';
 
-defineProps<{ content: ParsedContent; link: string }>();
+defineProps<{ content?: PageCollectionItemBase; link: string }>();
 </script>

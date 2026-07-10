@@ -1,15 +1,14 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2024-09-19',
+  compatibilityDate: '2026-07-10',
   devtools: { enabled: false },
   css: ['~/assets/css/main.css'],
 
+  devServer: {
+    port: 5327,
+  },
+
   runtimeConfig: {
-    brevo: {
-      apiKey: process.env.BREVO_API_KEY,
-      smtp: process.env.SMTP_PASSWORD,
-      user: process.env.SMTP_USER,
-    },
     turnstile: {
       secretKey: process.env.TURNSTILE_SECRET_KEY,
     },
@@ -64,7 +63,7 @@ export default defineNuxtConfig({
       script: [
         {
           type: 'application/ld+json',
-          children: JSON.stringify(
+          innerHTML: JSON.stringify(
             {
               '@context': 'https://schema.org',
               '@type': 'ProfessionalService',
@@ -79,7 +78,7 @@ export default defineNuxtConfig({
               },
             },
             null,
-            ''
+            '',
           ),
         },
       ],
@@ -88,26 +87,54 @@ export default defineNuxtConfig({
 
   modules: [
     '@nuxt/content',
-    '@nuxthq/studio',
+    'nuxt-studio',
     '@nuxt/fonts',
     '@nuxt/image',
     '@nuxt/scripts',
     '@nuxt/eslint',
-    // experimental
-    'nitro-cloudflare-dev',
     '@nuxtjs/turnstile',
   ],
   nitro: {
-    preset: 'cloudflare-pages',
+    preset: 'cloudflare-module',
     prerender: {
       // https://nuxt.com/deploy/cloudflare#route-matching
       autoSubfolderIndex: false,
     },
+    cloudflare: {
+      // Merge/write bindings from the project's wrangler.jsonc into .output
+      deployConfig: true,
+      nodeCompat: true,
+    },
   },
+
   // Modules
   content: {
-    markdown: {
+    // Cloudflare Workers has no filesystem for the default SQLite content
+    // database, so production is pointed at the D1 binding provisioned in
+    // wrangler.jsonc (binding name "D1"). Local dev keeps the default
+    // file-based SQLite database.
+    database: {
+      type: 'd1',
+      bindingName: 'D1',
+    },
+    renderer: {
       anchorLinks: false,
+    },
+  },
+  // Nuxt Studio — in-app CMS at /admin. Editors log in with GitHub and
+  // commits land on the repo below; Cloudflare rebuilds on push.
+  // Credentials come from env STUDIO_GITHUB_CLIENT_ID / STUDIO_GITHUB_CLIENT_SECRET.
+  studio: {
+    route: '/admin',
+    repository: {
+      provider: 'github',
+      owner: 'Jennifer-Drago',
+      repo: 'dragopsicologia.com',
+      branch: 'main',
+      private: false,
+    },
+    i18n: {
+      defaultLocale: 'es',
     },
   },
   fonts: {

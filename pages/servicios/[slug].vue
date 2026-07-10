@@ -29,8 +29,6 @@
 const route = useRoute();
 
 const { data: post } = await useAsyncData('service', () =>
-  queryContent('servicios')
-    .where({ _path: { $match: route.path } })
-    .findOne()
+  queryCollection('content').path(route.path).first()
 );
 </script>

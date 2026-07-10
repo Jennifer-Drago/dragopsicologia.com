@@ -4,7 +4,7 @@
 
 <script setup lang="ts">
 const { data: page } = useAsyncData('pricingPage', () =>
-  queryContent('/tarifas').findOne()
+  queryCollection('content').path('/tarifas').first()
 );
 
 useHead({

@@ -11,7 +11,7 @@
 <script setup lang="ts">
 import { PostHero, PostSplitSection } from '#components';
 const { data: content } = await useAsyncData('service2', () =>
-  queryContent('servicios', 'estres-y-ansiedad').findOne()
+  queryCollection('content').path('/servicios/estres-y-ansiedad').first()
 );
 useHead({
   title: content.value?.metaTitle,

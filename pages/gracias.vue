@@ -30,7 +30,7 @@
 
 <script setup lang="ts">
 const { data: content } = await useAsyncData('gracias', () =>
-  queryContent('/gracias').findOne()
+  queryCollection('content').path('/gracias').first()
 );
 
 useHead({

@@ -10,7 +10,7 @@
   <div class="contact-form-wrapper w-form">
     <form
       class="contact-form"
-      @submit.prevent="e => submitForm(e as SubmitEvent)"
+      @submit.prevent="(e: SubmitEvent) => submitForm(e)"
     >
       <input
         id="name"

@@ -32,9 +32,9 @@ export default defineEventHandler(async (event) => {
 
     // If the token is valid, send the email
     const mail = {
-      name: name.toString(),
-      email: email.toString(),
-      message: message.toString(),
+      name: name?.toString() ?? '',
+      email: email?.toString() ?? '',
+      message: message?.toString() ?? '',
     };
 
     try {

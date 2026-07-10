@@ -74,7 +74,7 @@
 const { globalConfig } = useAppConfig();
 
 const { data: content } = await useAsyncData('sobremi', () =>
-  queryContent('/sobremi').findOne()
+  queryCollection('content').path('/sobremi').first()
 );
 
 useHead({

@@ -44,7 +44,7 @@
 const { globalConfig } = useAppConfig();
 
 const { data: contactContent } = useAsyncData('contactPage', () =>
-  queryContent('/contacto').findOne()
+  queryCollection('content').path('/contacto').first()
 );
 
 useHead({

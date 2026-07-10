@@ -15,7 +15,7 @@
 
 <script setup lang="ts">
 const { data: content } = useAsyncData('legal', () =>
-  queryContent('/aviso-legal').findOne()
+  queryCollection('content').path('/aviso-legal').first()
 );
 
 useHead({

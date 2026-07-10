@@ -8,7 +8,7 @@
 
 <script setup lang="ts">
 const { data: page } = await useAsyncData('servicePage', () =>
-  queryContent('/servicios').findOne()
+  queryCollection('content').path('/servicios').first()
 );
 
 useHead({

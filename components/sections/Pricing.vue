@@ -57,9 +57,9 @@
 defineProps<{ isPage?: boolean }>();
 
 const { data: pricingSection } = useAsyncData('pricingSection', () =>
-  queryContent('sections', 'tarifas').findOne()
+  queryCollection('sections').path('/sections/tarifas').first()
 );
-const { data: pricingPage } = useAsyncData('pricingPage', () =>
-  queryContent('/tarifas').findOne()
+const { data: pricingPage } = useAsyncData('pricingSectionPage', () =>
+  queryCollection('content').path('/tarifas').first()
 );
 </script>

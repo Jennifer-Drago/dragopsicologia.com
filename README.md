@@ -1,22 +1,66 @@
 # Drago Psicología
 
+Nuxt 4 + Nuxt Content v3, desplegado en Cloudflare Workers.
+
 ## Comandos
 
 ### Iniciar el proyecto
 
 ```bash
-yarn
-yarn dev
+pnpm install
+pnpm dev
 ```
 
 ### Lanzar el proyecto con el runtime de Cloudflare
 
 ```bash
-yarn preview
+pnpm preview
+```
+
+### Desplegar a Cloudflare Workers
+
+```bash
+pnpm deploy
 ```
 
 ### Leer los logs de Cloudflare
 
 ```bash
-yarn logs
+pnpm logs
 ```
+
+### Lint / typecheck
+
+```bash
+pnpm lint
+pnpm typecheck
+```
+
+## Primer despliegue: configuración de Cloudflare
+
+Este proyecto usa Cloudflare Workers (no Pages) y una base de datos D1 para
+el contenido en producción (Workers no tiene sistema de ficheros, así que
+Nuxt Content no puede usar su SQLite local ahí).
+
+1. Crea la base de datos D1:
+   ```bash
+   wrangler d1 create dragopsicologia_content
+   ```
+   Copia el `database_id` que te devuelve y pégalo en `wrangler.jsonc`
+   (sustituye `REPLACE_WITH_D1_DATABASE_ID`).
+2. Si tienes más de una cuenta de Cloudflare, añade tu `account_id` en
+   `wrangler.jsonc` (o exporta `CLOUDFLARE_ACCOUNT_ID`).
+3. Configura los secretos en el dashboard de Cloudflare (o con
+   `wrangler secret put <NOMBRE>`): `RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`,
+   `STUDIO_GITHUB_CLIENT_ID`, `STUDIO_GITHUB_CLIENT_SECRET` y, si quieres
+   restringir el acceso a Studio, `STUDIO_GITHUB_MODERATORS`.
+4. `pnpm deploy`.
+
+### CMS — Edición de contenido
+
+El contenido se edita en Nuxt Studio, en `/admin`, con login por GitHub. Los
+cambios se commitean directamente al repo.
+
+- Nuxt Studio: https://nuxt.studio/
+- Crea la GitHub OAuth App en https://github.com/settings/developers
+  (ver `.env.example` para las variables necesarias).

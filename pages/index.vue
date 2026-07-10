@@ -10,10 +10,10 @@
             <div class="hero-title-block">
               <div class="hero-title-wrapper">
                 <h1 class="hero-title-text">
-                  {{ homeContent.title1 }}&nbsp;<span class="colored-text">{{
-                    homeContent.title2
+                  {{ homeContent?.title1 }}&nbsp;<span class="colored-text">{{
+                    homeContent?.title2
                   }}</span>
-                  <br />{{ homeContent.title3 }}
+                  <br />{{ homeContent?.title3 }}
                 </h1>
               </div>
               <nuxt-link to="/contacto" class="button-color-3 w-button">{{
@@ -53,7 +53,7 @@ definePageMeta({
 });
 
 const { data: homeContent } = await useAsyncData('home', () =>
-  queryContent('/').findOne()
+  queryCollection('content').path('/').first()
 );
 
 useHead({

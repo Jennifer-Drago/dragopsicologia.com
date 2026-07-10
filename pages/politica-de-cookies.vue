@@ -13,7 +13,7 @@
 
 <script setup lang="ts">
 const { data: content } = await useAsyncData('politicaDeCookies', () =>
-  queryContent('/politica-de-cookies').findOne()
+  queryCollection('content').path('/politica-de-cookies').first()
 );
 
 useHead({

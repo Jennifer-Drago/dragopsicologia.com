@@ -22,7 +22,7 @@ export const sendMail = async ({
   mail: MailInfoFromForm;
   event: H3Event<EventHandlerRequest>;
 }) => {
-  const { email: configEmail } = useAppConfig(event);
+  const { email: configEmail } = useAppConfig();
   const runtimeConfig = useRuntimeConfig(event);
 
   // https://resend.com/docs/api-reference/emails/send-email

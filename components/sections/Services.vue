@@ -28,7 +28,7 @@
             </div>
             <div class="hero-split">
               <sections-services-item
-                :content="servicesExcerpts?.['Estres Y Ansiedad']"
+                :content="servicesExcerpts?.['estres-y-ansiedad']"
                 link="/servicios/estres-y-ansiedad"
               />
             </div>
@@ -40,7 +40,7 @@
           <div class="hero-wrapper flex-reverse">
             <div class="hero-split">
               <sections-services-item
-                :content="servicesExcerpts?.['Depresion']"
+                :content="servicesExcerpts?.['depresion']"
                 link="/servicios/depresion"
               />
             </div>
@@ -80,7 +80,7 @@
             </div>
             <div class="hero-split-2">
               <sections-services-item
-                :content="servicesExcerpts?.['Psiconutricion']"
+                :content="servicesExcerpts?.['psiconutricion']"
                 link="/servicios/psiconutricion"
               />
             </div>
@@ -92,7 +92,7 @@
           <div class="hero-wrapper-3 flex-reverse">
             <div class="hero-split-2">
               <sections-services-item
-                :content="servicesExcerpts?.['Dependencia Emocional']"
+                :content="servicesExcerpts?.['dependencia-emocional']"
                 link="/servicios/dependencia-emocional"
               />
             </div>
@@ -132,7 +132,7 @@
             </div>
             <div class="hero-split-2">
               <sections-services-item
-                :content="servicesExcerpts?.['Sexologia Problemas Sexuales']"
+                :content="servicesExcerpts?.['sexologia-problemas-sexuales']"
                 link="/servicios/sexologia-problemas-sexuales"
               />
             </div>
@@ -144,7 +144,7 @@
           <div class="hero-wrapper-3 flex-reverse">
             <div class="hero-split-2">
               <sections-services-item
-                :content="servicesExcerpts?.['Psicologa Feminista']"
+                :content="servicesExcerpts?.['psicologa-feminista']"
                 link="/servicios/psicologa-feminista"
               />
             </div>
@@ -185,7 +185,7 @@
             </div>
             <div class="hero-split-2">
               <sections-services-item
-                :content="servicesExcerpts?.['Poliamor Y No Monogamia']"
+                :content="servicesExcerpts?.['poliamor-y-no-monogamia']"
                 link="/servicios/poliamor-y-no-monogamia"
               />
             </div>
@@ -197,7 +197,7 @@
           <div class="hero-wrapper-3 flex-reverse">
             <div class="hero-split-2">
               <sections-services-item
-                :content="servicesExcerpts?.Otros"
+                :content="servicesExcerpts?.['otros']"
                 link="/servicios/otros"
               />
             </div>
@@ -224,23 +224,23 @@
 </template>
 
 <script setup lang="ts">
-import type { ParsedContent } from '@nuxt/content';
+import type { PageCollectionItemBase } from '@nuxt/content';
 
-const { data: content } = await useAsyncData('servicePage', () =>
-  queryContent('/servicios').findOne()
+const { data: content } = await useAsyncData('servicesSectionPage', () =>
+  queryCollection('content').path('/servicios').first()
 );
 
 const { data: servicesPartials } = await useAsyncData('servicesPartials', () =>
-  queryContent('servicios').where({ _partial: true }).find()
+  queryCollection('serviciosExcerpts').all()
 );
 
+// Keyed by slug (filename), e.g. "servicios/excerpts/estres-y-ansiedad"
+// -> "estres-y-ansiedad".
 const servicesExcerpts = (servicesPartials.value || []).reduce(
-  (acc, curr, index) => ({
+  (acc, curr) => ({
     ...acc,
-    ...{
-      [curr.title || index]: curr,
-    },
+    [curr.stem.split('/').pop()!]: curr,
   }),
-  {} as { [k: string]: ParsedContent }
+  {} as { [k: string]: PageCollectionItemBase }
 );
 </script>
