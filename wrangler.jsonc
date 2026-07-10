@@ -30,10 +30,10 @@
   "d1_databases": [
     {
       "binding": "D1",
-      "database_name": "dragopsicologia_content",
+      "database_name": "dragropsicologia_content",
       // Placeholder — run `wrangler d1 create dragopsicologia_content`
       // and paste the returned database_id here before deploying.
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "3743ed24-03c3-496d-8fe1-ff2c106fa0b9",
     },
   ],
 
