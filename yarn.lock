@@ -5540,7 +5540,6 @@ __metadata:
     unstorage: "npm:^1.10.2"
     vue: "npm:latest"
     wrangler: "npm:^3.78.7"
-    zeptomail: "npm:^6.2.1"
   languageName: unknown
   linkType: soft
 
@@ -9066,7 +9065,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-fetch@npm:^2.6.0, node-fetch@npm:^2.6.7, node-fetch@npm:^2.7.0":
+"node-fetch@npm:^2.6.7, node-fetch@npm:^2.7.0":
   version: 2.7.0
   resolution: "node-fetch@npm:2.7.0"
   dependencies:
@@ -13189,15 +13188,6 @@ __metadata:
     cookie: "npm:^1.0.2"
     youch-core: "npm:^0.3.3"
   checksum: 10c0/85844c7723db47f8aa83b55dd44e370e4610072a1892164920c5696da61cfbeddaebaf89bc39cf7217c40aca099d493d9eb775857956cf04bff709162a9dfd15
-  languageName: node
-  linkType: hard
-
-"zeptomail@npm:^6.2.1":
-  version: 6.2.1
-  resolution: "zeptomail@npm:6.2.1"
-  dependencies:
-    node-fetch: "npm:^2.6.0"
-  checksum: 10c0/e4edabaaa37e3049b4da5e601893ec07da6f1d3487a7e71351291d35197495afcdb9e4fd890d210cc20454e74e35d7ceaf1ec36bcc2c16da3e4f692bb56369e0
   languageName: node
   linkType: hard
 

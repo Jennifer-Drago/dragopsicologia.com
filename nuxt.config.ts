@@ -13,8 +13,8 @@ export default defineNuxtConfig({
     turnstile: {
       secretKey: process.env.TURNSTILE_SECRET_KEY,
     },
-    zoho: {
-      token: process.env.ZOHO_SEND_MAIL_TOKEN,
+    resend: {
+      apiKey: process.env.RESEND_API_KEY,
     },
     public: {
       turnstileSiteKey: process.env.TURNSTILE_SITE_KEY,

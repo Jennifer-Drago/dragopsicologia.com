@@ -1,13 +1,19 @@
 import type { H3Event, EventHandlerRequest } from 'h3';
 
-// For ES6
-import { SendMailClient } from 'zeptomail';
-
 type MailInfoFromForm = {
   name: string;
   email: string;
   message: string;
 };
+
+function escapeHtml(s: string) {
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
 
 export const sendMail = async ({
   mail,
@@ -19,29 +25,20 @@ export const sendMail = async ({
   const { email: configEmail } = useAppConfig(event);
   const runtimeConfig = useRuntimeConfig(event);
 
-  const url = 'api.zeptomail.eu/';
-
-  // https://www.npmjs.com/package/zeptomail
-  const client = new SendMailClient({ url, token: runtimeConfig.zoho.token });
-
-  return client.sendMail({
-    from: {
-      address: configEmail.sender.email,
-      name: configEmail.sender.name,
-    },
-    to: [
-      {
-        email_address: {
-          address: 'dragopsicologia@gmail.com',
-          name: '🧠',
-        },
-      },
-    ],
-    subject: configEmail.subjectTemplate.replace('{{name}}', mail.name),
-    htmlbody: `
-        <p>Nombre: ${mail.name}</p>
-        <p>Email: ${mail.email}</p>
-        <p>Mensaje: ${mail.message}</p>
+  // https://resend.com/docs/api-reference/emails/send-email
+  return $fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${runtimeConfig.resend.apiKey}` },
+    body: {
+      from: `${configEmail.sender.name} <${configEmail.sender.email}>`,
+      to: ['dragopsicologia@gmail.com'],
+      reply_to: mail.email,
+      subject: configEmail.subjectTemplate.replace('{{name}}', mail.name),
+      html: `
+        <p>Nombre: ${escapeHtml(mail.name)}</p>
+        <p>Email: ${escapeHtml(mail.email)}</p>
+        <p>Mensaje: ${escapeHtml(mail.message)}</p>
       `,
+    },
   });
 };
