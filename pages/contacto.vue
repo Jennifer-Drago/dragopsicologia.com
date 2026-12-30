@@ -5,6 +5,9 @@
       <div class="container">
         <div class="page-hero-content">
           <h1 class="page-title">{{ contactContent?.title }}</h1>
+          <p v-if="contactContent?.introText" class="page-lead">
+            {{ contactContent.introText }}
+          </p>
         </div>
       </div>
     </section>
@@ -50,6 +53,6 @@ const { data: contactContent } = await useAsyncData('contactPage', () =>
 );
 
 useHead({
-  title: contactContent.value?.title,
+  title: contactContent.value?.metaTitle || contactContent.value?.title,
 });
 </script>

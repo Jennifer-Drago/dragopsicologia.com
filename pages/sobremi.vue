@@ -1,10 +1,11 @@
 <template>
-  <div>
+  <div v-if="content">
     <HeroSection
-      :title1="content?.heroTitle1"
-      :title2="content?.heorTitle2"
-      :cta="content?.cta"
-      cta-to="/contacto"
+      :title1="content.hero?.title"
+      :title2="content.hero?.accent"
+      :subtitle="content.hero?.subtitle"
+      :cta="content.hero?.cta?.label"
+      :cta-to="content.hero?.cta?.to || '/contacto'"
       show-contact
     >
       <template #photo>
@@ -29,9 +30,9 @@
     <section class="section about-section">
       <div class="container about-layout">
         <div class="about-heading">
-          <h2>{{ content?.title }}</h2>
+          <h2>{{ content.title }}</h2>
         </div>
-        <div v-if="content" class="prose about-bio">
+        <div class="prose about-bio">
           <ContentRenderer :value="content" />
         </div>
       </div>
@@ -45,6 +46,6 @@ const { data: content } = await useAsyncData('sobremi', () =>
 );
 
 useHead({
-  title: content.value?.title,
+  title: content.value?.metaTitle || content.value?.title,
 });
 </script>

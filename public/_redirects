@@ -1,4 +1,6 @@
-/estres-y-ansiedad        /servicios/estres-y-ansiedad
+/estres-y-ansiedad        /terapia-online
 /licensing                /aviso-legal
 /changelog                /politica-de-privacidad
-/servicios-copy           /servicios
+/servicios                /terapia-online
+/servicios/*              /terapia-online
+/servicios-copy           /terapia-online

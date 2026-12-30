@@ -1,5 +1,9 @@
 ---
-heroTitle: Gracias por tu mensaje!
-heroSubtitle: Me pondré en contacto contigo lo antes posible.
-cta: Volver a la página principal
+title: Gracias
+hero:
+  title: ¡Gracias por tu mensaje!
+  subtitle: Me pondré en contacto contigo lo antes posible.
+  cta:
+    label: Volver a la página principal
+    to: /
 ---
