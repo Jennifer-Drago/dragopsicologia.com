@@ -12,6 +12,10 @@
       </div>
     </section>
 
+    <AppBreadcrumbs
+      :label="contactContent?.metaTitle || contactContent?.title || 'Contacto'"
+    />
+
     <section class="section contact-section">
       <div class="container contact-grid">
         <ServicesTheForm :title="contactContent?.formTitle || 'Contáctame'" />

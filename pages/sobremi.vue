@@ -27,6 +27,8 @@
       </template>
     </HeroSection>
 
+    <AppBreadcrumbs :label="content.metaTitle || 'Sobre mí'" />
+
     <section class="section about-section">
       <div class="container about-layout">
         <div class="about-heading">

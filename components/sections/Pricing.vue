@@ -9,6 +9,11 @@
         >
           {{ pricingPage?.title }}
         </component>
+        <AppBreadcrumbs
+          v-if="isPage"
+          :label="pricingPage?.title || 'Tarifas'"
+          class="breadcrumbs--inline"
+        />
       </div>
 
       <div class="pricing-grid">
