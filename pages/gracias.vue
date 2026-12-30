@@ -31,4 +31,8 @@ const { data: content } = await useAsyncData('gracias', () =>
 );
 
 usePageSeo(content);
+
+useHead({
+  meta: [{ name: 'robots', content: 'noindex' }],
+});
 </script>

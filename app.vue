@@ -20,7 +20,6 @@ const OG_ROUTES = new Set([
   '/sobremi',
   '/contacto',
   '/tarifas',
-  '/gracias',
   '/aviso-legal',
   '/politica-de-cookies',
   '/politica-de-privacidad',
