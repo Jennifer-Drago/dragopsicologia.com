@@ -8,6 +8,11 @@ export default defineNuxtConfig({
     port: 5327,
   },
 
+  routeRules: {
+    '/servicios': { redirect: '/terapia-online' },
+    '/servicios/**': { redirect: '/terapia-online' },
+  },
+
   runtimeConfig: {
     turnstile: {
       secretKey: process.env.TURNSTILE_SECRET_KEY,

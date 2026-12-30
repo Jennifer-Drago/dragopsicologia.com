@@ -1,10 +1,11 @@
 <template>
-  <div>
+  <div v-if="page">
     <HeroSection
-      :title1="homeContent?.title1"
-      :title2="homeContent?.title2"
-      :cta="homeContent?.cta"
-      cta-to="/contacto"
+      :title1="page.hero?.title"
+      :title2="page.hero?.accent"
+      :subtitle="page.hero?.subtitle"
+      :cta="page.hero?.cta?.label"
+      :cta-to="page.hero?.cta?.to"
       show-contact
     >
       <template #photo>
@@ -24,29 +25,42 @@
         >
       </template>
     </HeroSection>
-    <SectionsServices />
-    <SectionsAppointment />
-    <SectionsPricing />
-    <SectionsCta />
+    <SectionsTextSection
+      v-if="page.specialization"
+      v-bind="page.specialization"
+      tone="paper"
+    />
+    <SectionsCardGrid
+      v-if="page.situations"
+      v-bind="page.situations"
+      tone="cream"
+    />
+    <SectionsCardGrid v-if="page.process" v-bind="page.process" tone="paper" />
+    <SectionsTextSection
+      v-if="page.relationships"
+      v-bind="page.relationships"
+      tone="aqua"
+    />
+    <SectionsTextSection v-if="page.about" v-bind="page.about" tone="paper" />
+    <SectionsTextSection
+      v-if="page.therapy"
+      v-bind="page.therapy"
+      tone="cream"
+    />
+    <SectionsAppointment v-if="page.contact" v-bind="page.contact" />
   </div>
 </template>
 
 <script setup lang="ts">
-const { seo } = useAppConfig();
-
-definePageMeta({
-  title: 'Home',
-});
-
-const { data: homeContent } = await useAsyncData('home', () =>
+const { data: page } = await useAsyncData('home', () =>
   queryCollection('content').path('/').first()
 );
 
 useHead({
-  titleTemplate: seo.siteName,
+  title: page.value?.metaTitle || page.value?.title,
 });
 
 useSeoMeta({
-  description: homeContent.value?.description || '',
+  description: page.value?.description || '',
 });
 </script>

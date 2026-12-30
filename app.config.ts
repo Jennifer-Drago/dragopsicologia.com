@@ -17,20 +17,24 @@ export default defineAppConfig({
         title: 'Inicio',
       },
       {
-        link: '/servicios',
-        title: 'Servicios',
+        link: '/mujeres-y-cambio-vital',
+        title: 'Mujeres y cambio vital',
+      },
+      {
+        link: '/terapia-online',
+        title: 'Terapia online',
+      },
+      {
+        link: '/relaciones-y-no-monogamias',
+        title: 'Relaciones y no monogamias',
       },
       {
         link: '/sobremi',
         title: 'Sobre mí',
       },
       {
-        link: '/tarifas',
-        title: 'Tarifas',
-      },
-      {
         link: '/contacto',
-        title: 'Contacto',
+        title: 'Contacto y reserva',
       },
     ],
     footer: [

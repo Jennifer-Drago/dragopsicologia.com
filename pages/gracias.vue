@@ -1,10 +1,10 @@
 <template>
-  <div>
+  <div v-if="content">
     <HeroSection
-      :title1="content?.heroTitle"
-      :subtitle="content?.heroSubtitle"
-      :cta="content?.cta"
-      cta-to="/"
+      :title1="content.hero?.title"
+      :subtitle="content.hero?.subtitle"
+      :cta="content.hero?.cta?.label"
+      :cta-to="content.hero?.cta?.to || '/'"
     >
       <template #photo>
         <img

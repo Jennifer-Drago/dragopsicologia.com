@@ -3,7 +3,7 @@
     <BrandMotifs variant="appointment" />
     <div class="container">
       <div class="section-heading">
-        <h2 class="section-title">Reserva tu sesión</h2>
+        <h2 class="section-title">{{ title }}</h2>
       </div>
 
       <div class="appointment-grid">
@@ -17,30 +17,12 @@
               alt="Jennifer Drago, psicóloga"
               class="about-photo"
             >
-            <h3 class="about-name">Jennifer Drago</h3>
+            <h3 class="about-name">{{ name }}</h3>
           </div>
           <div class="about-copy">
-            <p>
-              <strong
-                >Soy Psicóloga desde hace más de diez años. Me apasiona entender
-                la complejidad de las personas y acompañarlas en el camino a su
-                bienestar.</strong
-              >
-            </p>
-            <p>
-              Desde que tenía apenas 11 años supe que quería ser psicóloga y a
-              medida que crecía y aprendía más sobre el tema, más claro veía que
-              ese era el camino que quería para mí.
-            </p>
-            <p>
-              Me licencié en Psicología en 2011 por la Universidad de Barcelona
-              y estoy acreditada como Psicóloga Sanitaria. Tras la licenciatura
-              he seguido actualizándome y en formación continua para poder darte
-              la mejor atención posible.
-            </p>
-            <p>
-              Estoy aquí para ayudarte. Contacta conmigo y emprendamos junt@s el
-              camino hacia tu bienestar.
+            <p v-for="(paragraph, index) in paragraphs" :key="index">
+              <strong v-if="index === 0">{{ paragraph }}</strong>
+              <template v-else>{{ paragraph }}</template>
             </p>
           </div>
         </div>
@@ -50,3 +32,18 @@
     </div>
   </section>
 </template>
+
+<script setup lang="ts">
+withDefaults(
+  defineProps<{
+    title?: string;
+    name?: string;
+    paragraphs?: string[];
+  }>(),
+  {
+    title: 'Reserva tu sesión',
+    name: 'Jennifer Drago',
+    paragraphs: () => [],
+  }
+);
+</script>

@@ -113,7 +113,7 @@ const onDesktopChange = (event: MediaQueryListEvent) => {
 
 onMounted(() => {
   window.addEventListener('keydown', onKeydown);
-  desktopQuery = window.matchMedia('(min-width: 901px)');
+  desktopQuery = window.matchMedia('(min-width: 1181px)');
   desktopQuery.addEventListener('change', onDesktopChange);
 });
 

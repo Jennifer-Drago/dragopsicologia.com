@@ -3,7 +3,7 @@
 </template>
 
 <script setup lang="ts">
-const { data: page } = useAsyncData('pricingPage', () =>
+const { data: page } = await useAsyncData('pricingPage', () =>
   queryCollection('content').path('/tarifas').first()
 );
 
