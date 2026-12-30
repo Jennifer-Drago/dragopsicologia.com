@@ -1,49 +1,51 @@
 <template>
-  <div class="contact-section">
-    <div class="section-title-wrapper">
-      <div class="section-grey-line"/>
-      <div class="section-colored-line-2"/>
-      <h1 class="section-title-text">{{ contactContent?.title }}</h1>
-      <div class="section-colored-line-2"/>
-      <div class="section-grey-line"/>
-    </div>
-    <div class="contact-grid">
-      <div
-        id="w-node-_2afda74d-78cb-04bc-e6b1-b15c2611377b-82790fa4"
-        class="contact-form-wrapper w-form"
-      >
+  <div>
+    <section class="page-hero">
+      <BrandMotifs variant="page" />
+      <div class="container">
+        <div class="page-hero-content">
+          <h1 class="page-title">{{ contactContent?.title }}</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <div class="container contact-grid">
         <ServicesTheForm :title="contactContent?.formTitle || 'Contáctame'" />
+
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <span class="icon-badge" aria-hidden="true">
+              <Icon name="andrsrxn:message-dots" />
+            </span>
+            <p>
+              <strong>Whatsapp:</strong>
+              <WhatsappNumberLink />
+            </p>
+          </div>
+
+          <a
+            class="contact-info-card contact-info-card--pink"
+            :href="`mailto:${globalConfig.mail}`"
+          >
+            <span class="icon-badge icon-badge--pink" aria-hidden="true">
+              <Icon name="andrsrxn:mail" />
+            </span>
+            <p>
+              <strong>Email:</strong>
+              <span>{{ globalConfig.mail }}</span>
+            </p>
+          </a>
+        </div>
       </div>
-    </div>
-    <div class="w-layout-grid contact-grid-info">
-      <div
-        id="w-node-_1ec54a27-512b-b24b-81a5-293751501710-82790fa4"
-        class="contact-info-text"
-      >
-        <strong>Whatsapp: </strong>
-        <WhatsappNumberLink />
-      </div>
-      <div
-        id="w-node-b604fd82-1fd5-8241-5cba-f261c8da9ef7-82790fa4"
-        class="contact-info-text"
-      >
-        <strong>Email:</strong> {{ globalConfig.mail }}
-      </div>
-      <!-- <div
-        v-if="globalConfig.address"
-        id="w-node-a5607c4e-3f8d-a6eb-651a-f019b0397e8a-82790fa4"
-        class="contact-info-text"
-      >
-        <strong>Dirección:</strong> {{ globalConfig.address }}
-      </div> -->
-    </div>
+    </section>
   </div>
 </template>
 
 <script setup lang="ts">
 const { globalConfig } = useAppConfig();
 
-const { data: contactContent } = useAsyncData('contactPage', () =>
+const { data: contactContent } = await useAsyncData('contactPage', () =>
   queryCollection('content').path('/contacto').first()
 );
 

@@ -1,24 +1,22 @@
 <template>
-  <section class="section-2">
-    <div class="container-7">
-      <div class="hero-wrapper flex-reverse">
-        <h1 class="heading-12">{{ title }}</h1>
-        <div class="hero-split">
-          <slot name="image" />
-        </div>
+  <section class="post-hero">
+    <BrandMotifs variant="service" />
+    <div class="container post-hero-grid">
+      <div class="post-hero-copy">
+        <h1 class="page-title">{{ title }}</h1>
+      </div>
+      <div class="post-hero-media">
+        <slot name="image" />
       </div>
     </div>
   </section>
-  <section class="section-3">
-    <div class="container-9">
-      <div class="hero-wrapper-4">
-        <div class="hero-split-3">
-          <slot />
-        </div>
-        <div class="contact-form-wrapper w-form">
-          <ServicesTheForm />
-        </div>
+
+  <section class="post-intro-section">
+    <div class="container post-intro-grid">
+      <div class="prose">
+        <slot />
       </div>
+      <ServicesTheForm />
     </div>
   </section>
 </template>

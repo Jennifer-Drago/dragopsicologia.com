@@ -1,52 +1,38 @@
 <template>
   <div>
-    <div class="hero-section">
-      <div class="hero-block">
-        <div class="w-layout-grid hero-grid">
-          <div
-            id="w-node-_6d39cf5a-51e3-1ee3-7505-56ce3d6006be-6c790f92"
-            class="hero-column-1"
-          >
-            <div class="hero-title-block">
-              <div class="hero-title-wrapper">
-                <h1 class="hero-title-text">
-                  {{ homeContent?.title1 }}&nbsp;<span class="colored-text">{{
-                    homeContent?.title2
-                  }}</span>
-                  <br />{{ homeContent?.title3 }}
-                </h1>
-              </div>
-              <nuxt-link to="/contacto" class="button-color-3 w-button">{{
-                homeContent?.cta
-              }}</nuxt-link>
-            </div>
-            <div class="hero-footer">
-              <div class="hero-contact-details-grid">
-                <WhatsappNumberLink /><nuxt-link
-                  :to="`mailto:${globalConfig.mail}?subject=Mail%20de%20la%20web!`"
-                  class="link"
-                  >{{ globalConfig.mail }}</nuxt-link
-                >
-              </div>
-            </div>
-          </div>
-          <div
-            id="w-node-_6d39cf5a-51e3-1ee3-7505-56ce3d6006cb-6c790f92"
-            class="hero-column-2"
-          >
-            <div class="promo-image-wrapper" />
-          </div>
-        </div>
-      </div>
-    </div>
+    <HeroSection
+      :title1="homeContent?.title1"
+      :title2="homeContent?.title2"
+      :cta="homeContent?.cta"
+      cta-to="/contacto"
+      show-contact
+    >
+      <template #photo>
+        <img
+          src="~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture.jpg"
+          srcset="
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture-p-500.jpg   500w,
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture-p-800.jpg   800w,
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture-p-1080.jpg 1080w,
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture.jpg        1515w
+          "
+          sizes="(max-width: 900px) 88vw, 480px"
+          width="1515"
+          height="1136"
+          alt="Jennifer Drago, psicóloga"
+          fetchpriority="high"
+        >
+      </template>
+    </HeroSection>
     <SectionsServices />
     <SectionsAppointment />
     <SectionsPricing />
+    <SectionsCta />
   </div>
 </template>
 
 <script setup lang="ts">
-const { seo, globalConfig } = useAppConfig();
+const { seo } = useAppConfig();
 
 definePageMeta({
   title: 'Home',

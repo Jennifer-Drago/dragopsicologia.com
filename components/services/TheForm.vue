@@ -1,75 +1,81 @@
 <template>
-  <h2
-    class="heading-4"
-    :class="{
-      'form-title-text': centredTitle,
-    }"
-  >
-    {{ title }}
-  </h2>
-  <div class="contact-form-wrapper w-form">
-    <form
-      class="contact-form"
-      @submit.prevent="(e: SubmitEvent) => submitForm(e)"
-    >
-      <input
-        id="name"
-        class="form-text-field w-node-_092ba6a6-7c27-4abc-017c-d3fd107d32c6-107d32a4 w-input"
-        maxlength="256"
-        name="name"
-        placeholder="Nombre"
-        type="text"
-        required
-      /><input
-        id="email"
-        class="form-text-field w-node-_092ba6a6-7c27-4abc-017c-d3fd107d32c7-107d32a4 w-input"
-        maxlength="256"
-        name="email"
-        placeholder="Email"
-        type="email"
-        required
-      /><textarea
-        id="message"
-        name="message"
-        maxlength="5000"
-        placeholder="Tu mensaje..."
-        required
-        class="form-text-area w-node-_092ba6a6-7c27-4abc-017c-d3fd107d32c9-107d32a4 w-input"
-      /><label
-        id="w-node-_092ba6a6-7c27-4abc-017c-d3fd107d32ca-107d32a4"
-        class="w-checkbox"
-        ><input
-          id="checkbox"
+  <div class="contact-card">
+    <div class="form-head">
+      <span class="icon-badge icon-badge--aqua" aria-hidden="true">
+        <Icon name="andrsrxn:mail-heart" />
+      </span>
+      <h2 class="form-title" :class="{ 'form-title--center': centredTitle }">
+        {{ title }}
+      </h2>
+    </div>
+
+    <form class="contact-form" @submit.prevent="submitForm">
+      <div class="field">
+        <label :for="`${uid}-name`">Nombre</label>
+        <input
+          :id="`${uid}-name`"
+          name="name"
+          type="text"
+          autocomplete="name"
+          placeholder="Nombre"
+          maxlength="256"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label :for="`${uid}-email`">Email</label>
+        <input
+          :id="`${uid}-email`"
+          name="email"
+          type="email"
+          autocomplete="email"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          placeholder="Email"
+          maxlength="256"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label :for="`${uid}-message`">Tu mensaje</label>
+        <textarea
+          :id="`${uid}-message`"
+          name="message"
+          maxlength="5000"
+          placeholder="Tu mensaje..."
+          required
+        />
+      </div>
+
+      <label class="checkbox-field" :for="`${uid}-privacy`">
+        <input
+          :id="`${uid}-privacy`"
           type="checkbox"
           name="checkbox"
           required
-          class="w-checkbox-input"
-        /><span class="checkbox-label w-form-label" for="checkbox"
-          >He leído y acepto la política de privacidad</span
-        ></label
-      >
-      <div :key="captchaId" class="cf-turnstile" :data-sitekey="siteKey"></div>
-      <input
-        id="w-node-_092ba6a6-7c27-4abc-017c-d3fd107d32ce-107d32a4"
+        >
+        <span>He leído y acepto la política de privacidad</span>
+      </label>
+
+      <div :key="captchaId" class="cf-turnstile" :data-sitekey="siteKey" />
+
+      <button
         type="submit"
-        class="w-button"
-        :class="{
-          'button-color-2': buttonVariant === 'yellow',
-          'button-color-3': buttonVariant === 'green',
-        }"
-        value="Enviar"
-      />
+        class="btn btn--primary form-submit"
+        :disabled="isSubmitting"
+        :aria-busy="isSubmitting"
+      >
+        Enviar
+      </button>
     </form>
-    <div
-      v-if="errorsInForm"
-      class="error-message w-form-fail"
-      :style="{ ...(errorsInForm && { display: 'block' }) }"
-    >
-      <div>
-        Uups! Algo ha fallado enviando el formulario, por favor vuelve a
-        rellenarlo
-      </div>
-    </div>
+
+    <p v-if="errorsInForm" class="form-error" role="alert">
+      Uups! Algo ha fallado enviando el formulario, por favor vuelve a
+      rellenarlo
+    </p>
   </div>
 </template>
 
@@ -87,11 +93,13 @@ withDefaults(
   }
 );
 
+const uid = useId();
 const errorsInForm = ref(false);
+const isSubmitting = ref(false);
+const token = ref('');
 
 const siteKey = useRuntimeConfig().public.turnstileSiteKey;
 const captchaId = useId();
-const token = ref('');
 
 const resetForm = (form: HTMLFormElement) => {
   form.reset();
@@ -99,7 +107,12 @@ const resetForm = (form: HTMLFormElement) => {
 };
 
 const submitForm = async (event: SubmitEvent) => {
+  if (isSubmitting.value) {
+    return;
+  }
+
   errorsInForm.value = false;
+  isSubmitting.value = true;
   const form = event.target as HTMLFormElement;
   const formData = new FormData(form);
   formData.append('token', token.value);
@@ -113,13 +126,16 @@ const submitForm = async (event: SubmitEvent) => {
     resetForm(form);
 
     if (response.ok || (response as unknown as string) === 'Email sent') {
-      navigateTo('/gracias');
+      await navigateTo('/gracias');
     } else {
       console.error('Error sending form:', response.statusText);
+      errorsInForm.value = true;
     }
   } catch (error) {
     console.error('HTTP Error', error);
     errorsInForm.value = true;
+  } finally {
+    isSubmitting.value = false;
   }
 };
 </script>

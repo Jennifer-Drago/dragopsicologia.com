@@ -1,54 +1,49 @@
 <template>
-  <section class="pricing-overview">
+  <section class="pricing-section" :class="{ 'pricing-section--page': isPage }">
+    <BrandMotifs variant="pricing" />
     <div class="container">
-      <div class="section-title-wrapper">
-        <div class="section-grey-line" />
-        <div class="section-colored-line-1" />
-        <component :is="isPage ? 'h1' : 'h2'" class="section-title-text">{{
-          pricingPage?.title
-        }}</component>
-        <div class="section-colored-line-1" />
-        <div class="section-grey-line" />
+      <div class="section-heading">
+        <component
+          :is="isPage ? 'h1' : 'h2'"
+          :class="isPage ? 'page-title' : 'section-title'"
+        >
+          {{ pricingPage?.title }}
+        </component>
       </div>
+
       <div class="pricing-grid">
-        <div
-          id="w-node-_3474d4dd-b4aa-ff76-9e07-fc728b1ff3a1-8b1ff394"
-          class="pricing-card-three"
-        >
-          <div>
-            <div class="pricing-title-wrapper w-container">
-              <h3>Terapia individual</h3>
-              <ul role="list" class="list w-list-unstyled">
-                <li class="list-item">Online: 60€</li>
-              </ul>
-            </div>
-            <p class="pricing-card-text">
-              Las sesiones individuales tienen una duración aproximada de 50
-              minutos.
-            </p>
+        <article class="pricing-card">
+          <div class="pricing-card-head">
+            <span class="icon-badge" aria-hidden="true">
+              <Icon name="andrsrxn:lotus" />
+            </span>
+            <h3>Terapia individual</h3>
           </div>
-        </div>
-        <div
-          id="w-node-f46781b5-afa5-1337-bcc2-86a7e7168337-8b1ff394"
-          class="pricing-card-three"
-        >
-          <div>
-            <div class="pricing-title-wrapper w-container">
-              <h3>Terapia Pareja</h3>
-              <ul role="list" class="list w-list-unstyled">
-                <li class="list-item-2">Online: 80€</li>
-              </ul>
-            </div>
-            <p class="pricing-card-text">
-              Sesión de terapia de pareja o grupo de no-monogamia. Tienen una
-              duración aproximada de 60 minutos.
-            </p>
+          <p class="price-tag">Online: 60€</p>
+          <p class="pricing-card-text">
+            Las sesiones individuales tienen una duración aproximada de 50
+            minutos.
+          </p>
+        </article>
+
+        <article class="pricing-card pricing-card--pink">
+          <div class="pricing-card-head">
+            <span class="icon-badge icon-badge--pink" aria-hidden="true">
+              <Icon name="andrsrxn:heart-handshake" />
+            </span>
+            <h3>Terapia Pareja</h3>
           </div>
-        </div>
+          <p class="price-tag">Online: 80€</p>
+          <p class="pricing-card-text">
+            Sesión de terapia de pareja o grupo de no-monogamia. Tienen una
+            duración aproximada de 60 minutos.
+          </p>
+        </article>
       </div>
-    </div>
-    <div class="pricing-description w-container">
-      <ContentRenderer :value="pricingSection || {}" />
+
+      <div class="pricing-info">
+        <ContentRenderer :value="pricingSection || {}" />
+      </div>
     </div>
   </section>
 </template>

@@ -1,7 +1,7 @@
 ---
 title: Sobre mí
-heroTitle1: ¡Hola!
-heorTitle2: Soy Jennifer Drago
+heroTitle1: Jennifer Drago
+heorTitle2: Psicóloga online
 cta: Contacta conmigo
 ---
 

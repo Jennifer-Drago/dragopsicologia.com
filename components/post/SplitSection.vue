@@ -1,26 +1,25 @@
 <template>
-  <section v-if="alignText === 'right'" class="hero-heading-right-5">
-    <div class="container-9">
-      <div class="hero-wrapper-4">
-        <div class="hero-split-3">
+  <section class="split-section">
+    <div class="container split-layout">
+      <template v-if="alignText === 'right'">
+        <div class="split-media">
+          <OrganicBlob class="split-media-blob" :variant="3" />
           <slot name="image" />
         </div>
-        <div class="hero-split-3">
+        <div class="prose">
           <slot />
         </div>
-      </div>
-    </div>
-  </section>
-  <section v-if="alignText === 'left'" class="hero-heading-left-4">
-    <div class="container-9">
-      <div class="hero-wrapper-4">
-        <div class="hero-split-3">
+      </template>
+
+      <template v-else>
+        <div class="prose">
           <slot />
         </div>
-        <div class="hero-split-3">
+        <div class="split-media">
+          <OrganicBlob class="split-media-blob" :variant="3" />
           <slot name="image" />
         </div>
-      </div>
+      </template>
     </div>
   </section>
 </template>

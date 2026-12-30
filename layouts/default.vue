@@ -1,7 +1,8 @@
 <template>
   <div class="layout">
+    <a href="#contenido" class="skip-link">Saltar al contenido</a>
     <TheHeader />
-    <main><slot /></main>
+    <main id="contenido"><slot /></main>
     <TheFooter />
   </div>
 </template>
@@ -10,11 +11,6 @@
 .layout {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   min-height: 100dvh;
-}
-
-main {
-  flex: 1;
 }
 </style>

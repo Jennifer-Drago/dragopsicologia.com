@@ -1,13 +1,21 @@
 <template>
-  <div class="changelog-section">
-    <div class="section-title-wrapper">
-      <div class="section-grey-line"/>
-      <div class="section-colored-line-3"/>
-      <h1 class="section-title-text">{{ content?.title }}</h1>
-      <div class="section-colored-line-3"/>
-      <div class="section-grey-line"/>
-    </div>
-    <ContentRenderer :value="content || {}" :data="data" class="paragraph" />
+  <div>
+    <section class="page-hero">
+      <BrandMotifs variant="page" />
+      <div class="container">
+        <div class="page-hero-content">
+          <h1 class="page-title">{{ content?.title }}</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section legal-section">
+      <div class="container container--narrow">
+        <div class="prose legal-content">
+          <ContentRenderer :value="content || {}" :data="data" />
+        </div>
+      </div>
+    </section>
   </div>
 </template>
 

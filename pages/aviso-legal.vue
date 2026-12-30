@@ -1,15 +1,21 @@
 <template>
-  <div class="licensing-section">
-    <div class="section-title-wrapper">
-      <div class="section-grey-line"/>
-      <div class="section-colored-line-1"/>
-      <h1 class="section-title-text">Aviso legal</h1>
-      <div class="section-colored-line-1"/>
-      <div class="section-grey-line"/>
-    </div>
-    <div class="rich-text-block-3 w-richtext">
-      <ContentRenderer :value="content || {}" :data="data" />
-    </div>
+  <div>
+    <section class="page-hero">
+      <BrandMotifs variant="page" />
+      <div class="container">
+        <div class="page-hero-content">
+          <h1 class="page-title">Aviso legal</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section legal-section">
+      <div class="container container--narrow">
+        <div class="prose legal-content">
+          <ContentRenderer :value="content || {}" :data="data" />
+        </div>
+      </div>
+    </section>
   </div>
 </template>
 
@@ -19,7 +25,7 @@ const { data: content } = useAsyncData('legal', () =>
 );
 
 useHead({
-  title: content.value?.title,
+  title: () => content.value?.title || 'Aviso legal',
 });
 
 const data = computed(() => useAppConfig().globalConfig);
