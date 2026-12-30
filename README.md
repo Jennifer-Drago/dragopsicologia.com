@@ -62,6 +62,10 @@ Nuxt Content no puede usar su SQLite local ahí).
    `wrangler secret put <NOMBRE>`): `RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`,
    `STUDIO_GITHUB_CLIENT_ID`, `STUDIO_GITHUB_CLIENT_SECRET` y, si quieres
    restringir el acceso a Studio, `STUDIO_GITHUB_MODERATORS`.
+   Los Previews no heredan los secretos de producción: configura los suyos
+   con `wrangler preview base-config secret put <NOMBRE>` para nuevos
+   Previews o `wrangler preview secret put <NOMBRE> --name staging` para uno
+   concreto.
 4. `pnpm deploy`.
 
 ### CMS — Edición de contenido
