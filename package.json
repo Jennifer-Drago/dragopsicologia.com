@@ -32,7 +32,7 @@
     "husky": "^9.1.6",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.3.7",
-    "wrangler": "^4.110.0"
+    "wrangler": "^4.177.0"
   },
   "engines": {
     "node": ">=24.11.0"
