@@ -582,7 +582,6 @@ async function buildPages() {
     { out: 'sobremi.png', content: 'content/sobremi.md' },
     { out: 'contacto.png', content: 'content/contacto.md' },
     { out: 'tarifas.png', content: 'content/tarifas.md' },
-    { out: 'gracias.png', content: 'content/gracias.md' },
     { out: 'aviso-legal.png', content: 'content/aviso-legal.md' },
     { out: 'politica-de-cookies.png', content: 'content/politica-de-cookies.md' },
     {

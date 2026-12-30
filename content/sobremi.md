@@ -1,5 +1,6 @@
 ---
 metaTitle: Sobre mí
+description: Psicóloga sanitaria licenciada por la Universidad de Barcelona en 2011. Acompaño a mujeres en procesos de cambio vital y ofrezco terapia individual online.
 hero:
   title: ¡Hola!
   accent: Soy Jennifer Drago

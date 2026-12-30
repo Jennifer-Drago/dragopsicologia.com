@@ -1,6 +1,6 @@
 ---
 metaTitle: Relaciones y no monogamias
-description: Acompañamiento psicológico específico para personas adultas en relaciones no monógamas: poliamor, relaciones abiertas, acuerdos, límites, celos, comunicación y rupturas.
+description: 'Acompañamiento psicológico específico para personas adultas en relaciones no monógamas: poliamor, relaciones abiertas, acuerdos, límites, celos, comunicación y rupturas.'
 hero:
   title: Relaciones y
   accent: no monogamias

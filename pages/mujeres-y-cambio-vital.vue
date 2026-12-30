@@ -23,11 +23,5 @@ const { data: page } = await useAsyncData('mujeres', () =>
   queryCollection('content').path('/mujeres-y-cambio-vital').first()
 );
 
-useHead({
-  title: page.value?.metaTitle || page.value?.title,
-});
-
-useSeoMeta({
-  description: page.value?.description || '',
-});
+usePageSeo(page);
 </script>

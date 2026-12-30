@@ -24,9 +24,7 @@ const { data: content } = await useAsyncData('politicaDePrivacidad', () =>
   queryCollection('content').path('/politica-de-privacidad').first()
 );
 
-useHead({
-  title: content.value?.title,
-});
+usePageSeo(content);
 
 const data = computed(() => useAppConfig().globalConfig);
 </script>

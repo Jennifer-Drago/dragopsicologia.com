@@ -52,7 +52,5 @@ const { data: contactContent } = await useAsyncData('contactPage', () =>
   queryCollection('content').path('/contacto').first()
 );
 
-useHead({
-  title: contactContent.value?.metaTitle || contactContent.value?.title,
-});
+usePageSeo(contactContent);
 </script>

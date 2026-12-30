@@ -1,5 +1,6 @@
 ---
 title: 'Política de Cookies'
+description: Información sobre el uso de cookies y enlaces a sitios de terceros en el sitio web de Drago Psicología.
 ---
 
 Dragopsicologia.com no utiliza cookies para recoger información de los usuarios. Únicamente se utilizan cookies de terceros con finalidad técnica para permitir navegación a través del sitio web y la utilización de las diferentes opciones y servicios que en ella existen.

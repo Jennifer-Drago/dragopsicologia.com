@@ -45,7 +45,5 @@ const { data: content } = await useAsyncData('sobremi', () =>
   queryCollection('content').path('/sobremi').first()
 );
 
-useHead({
-  title: content.value?.metaTitle || content.value?.title,
-});
+usePageSeo(content);
 </script>

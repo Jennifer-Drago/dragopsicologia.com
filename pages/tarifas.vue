@@ -7,7 +7,5 @@ const { data: page } = await useAsyncData('pricingPage', () =>
   queryCollection('content').path('/tarifas').first()
 );
 
-useHead({
-  title: page.value?.title,
-});
+usePageSeo(page);
 </script>

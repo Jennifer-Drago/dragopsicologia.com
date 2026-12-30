@@ -19,11 +19,5 @@ const { data: page } = await useAsyncData('relaciones', () =>
   queryCollection('content').path('/relaciones-y-no-monogamias').first()
 );
 
-useHead({
-  title: page.value?.metaTitle || page.value?.title,
-});
-
-useSeoMeta({
-  description: page.value?.description || '',
-});
+usePageSeo(page);
 </script>

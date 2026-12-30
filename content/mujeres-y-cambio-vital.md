@@ -1,6 +1,6 @@
 ---
 metaTitle: Mujeres y cambio vital
-description: Psicología online para mujeres en procesos de cambio vital: identidad, maternidad, sobrecarga, autoexigencia, culpa, límites y decisiones importantes.
+description: 'Psicología online para mujeres en procesos de cambio vital: identidad, maternidad, sobrecarga, autoexigencia, culpa, límites y decisiones importantes.'
 hero:
   title: Mujeres y
   accent: cambio vital
