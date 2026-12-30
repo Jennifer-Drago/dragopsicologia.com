@@ -24,9 +24,7 @@ const { data: content } = await useAsyncData('politicaDeCookies', () =>
   queryCollection('content').path('/politica-de-cookies').first()
 );
 
-useHead({
-  title: content.value?.title,
-});
+usePageSeo(content);
 
 const data = computed(() => useAppConfig().globalConfig);
 </script>

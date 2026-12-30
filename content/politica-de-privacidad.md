@@ -1,5 +1,6 @@
 ---
 title: 'Política de Privacidad'
+description: Información sobre la política de privacidad de Drago Psicología y el tratamiento de los datos personales facilitados a través de la web.
 ---
 
 La confidencialidad y la seguridad son valores primordiales de Drago Psicología y, en consecuencia, asumimos el compromiso de garantizar la privacidad del Usuario en todo momento y de no recabar información innecesaria.

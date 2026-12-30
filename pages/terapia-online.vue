@@ -25,11 +25,5 @@ const { data: page } = await useAsyncData('terapiaOnline', () =>
   queryCollection('content').path('/terapia-online').first()
 );
 
-useHead({
-  title: page.value?.metaTitle || page.value?.title,
-});
-
-useSeoMeta({
-  description: page.value?.description || '',
-});
+usePageSeo(page);
 </script>

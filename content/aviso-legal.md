@@ -1,5 +1,6 @@
 ---
 title: Aviso Legal
+description: Información legal sobre la titularidad del sitio web de Drago Psicología y las condiciones de uso.
 ---
 
 ## Ley de protección de datos de carácter personal

@@ -24,9 +24,7 @@ const { data: content } = useAsyncData('legal', () =>
   queryCollection('content').path('/aviso-legal').first()
 );
 
-useHead({
-  title: () => content.value?.title || 'Aviso legal',
-});
+usePageSeo(content);
 
 const data = computed(() => useAppConfig().globalConfig);
 </script>

@@ -30,7 +30,5 @@ const { data: content } = await useAsyncData('gracias', () =>
   queryCollection('content').path('/gracias').first()
 );
 
-useHead({
-  title: content.value?.title,
-});
+usePageSeo(content);
 </script>
