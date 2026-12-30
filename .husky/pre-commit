@@ -1,1 +1,8 @@
+# Regenerate OG images when page content or the card template changes.
+CHANGED=$(git diff --cached --name-only --diff-filter=ACMR -- 'content/*.md' 'scripts/generate-og-images.mjs')
+if [ -n "$CHANGED" ]; then
+  pnpm og
+  git add public/img/og/
+fi
+
 pnpm lint:fix

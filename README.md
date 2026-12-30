@@ -36,6 +36,14 @@ pnpm lint
 pnpm typecheck
 ```
 
+### Imágenes Open Graph
+
+Las imágenes OG (`public/img/og/*.png`, 1200×630) se generan localmente con
+satori y sharp a partir de `content/*.md` y se commitean al repo. Ejecuta
+`pnpm og` después de cambiar títulos, hero o la plantilla de la tarjeta
+(`scripts/generate-og-images.mjs`). El hook de pre-commit también las
+regenera al commitear cambios en `content/*.md`.
+
 ## Primer despliegue: configuración de Cloudflare
 
 Este proyecto usa Cloudflare Workers (no Pages) y una base de datos D1 para
