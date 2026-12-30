@@ -8,6 +8,8 @@
   "main": "./.output/server/index.mjs",
   "compatibility_date": "2026-07-10",
   "compatibility_flags": ["nodejs_compat"],
+  // Keep Preview URLs enabled on workers.dev (adds X-Robots-Tag: noindex).
+  "preview_urls": true,
   // Set your Cloudflare account id here (or export CLOUDFLARE_ACCOUNT_ID),
   // otherwise `wrangler deploy` will prompt you to pick one interactively.
   // "account_id": "",
@@ -31,11 +33,26 @@
     {
       "binding": "D1",
       "database_name": "dragropsicologia_content",
-      // Placeholder — run `wrangler d1 create dragopsicologia_content`
-      // and paste the returned database_id here before deploying.
       "database_id": "3743ed24-03c3-496d-8fe1-ff2c106fa0b9",
     },
   ],
+
+  /**
+   * Worker Previews
+   * Previews do not inherit production bindings; point D1 at the dedicated
+   * EU preview database (cloned from production on 2026-12-30).
+   * Docs: https://developers.cloudflare.com/workers/previews/configuration/
+   */
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "D1",
+        "database_name": "dragopsicologia_content_preview",
+        "database_id": "070cde07-1826-41df-8503-87e5593a168e",
+      },
+    ],
+    "placement": { "mode": "smart" },
+  },
 
   /**
    * Environment Variables
