@@ -73,7 +73,7 @@ export default defineNuxtConfig({
               '@context': 'https://schema.org',
               '@type': 'ProfessionalService',
               name: 'Drago Psicología',
-              image: 'https://www.dragopsicologia.com/img/cover.png',
+              image: 'https://www.dragopsicologia.com/img/og/home.png',
               url: 'https://www.dragopsicologia.com/',
               telephone: '634 58 67 24',
               address: {

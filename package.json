@@ -11,6 +11,7 @@
     "logs": "wrangler tail",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
+    "og": "node scripts/generate-og-images.mjs",
     "typecheck": "nuxt typecheck",
     "postinstall": "husky && nuxt prepare"
   },
@@ -29,9 +30,13 @@
     "nuxt-studio": "^1.8.2"
   },
   "devDependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/manrope": "^6.0.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "husky": "^9.1.7",
+    "satori": "^0.67.2",
+    "sharp": "^0.35.6",
     "subset-font": "^2.10.0",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.4.5",
