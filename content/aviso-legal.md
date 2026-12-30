@@ -1,8 +1,12 @@
+---
+title: Aviso Legal
+---
+
 ## Ley de protección de datos de carácter personal
 
 De conformidad con lo establecido en Reglamento (UE) 2016/679 del Parlamento Europeo de Protección de Datos de Carácter Personal, se informa al Cliente/Usuario de que los datos personales que nos facilita, serán incluidos en un Registro de Actividades titularidad de Jennifer Drago Gómez, con la finalidad de realizar una correcta gestión de la relación comercial, así como para informarle de novedades, productos y/o servicios tanto por medios escritos como electrónicos.
 
-Vd. podrá en cualquier momento revocar el consentimiento prestado para el envío de comunicaciones comerciales electrónicas remitiendo un correo a la dirección dragopsicologia@gmail.com
+Vd. podrá en cualquier momento revocar el consentimiento prestado para el envío de comunicaciones comerciales electrónicas remitiendo un correo a la dirección [dragopsicologia@gmail.com](mailto:dragopsicologia@gmail.com)
 
 ### Enlaces o links
 
@@ -18,7 +22,7 @@ Segun la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Informac
 
 Jennifer Drago Gómez
 
-CIF: {{$doc.cif}}
+CIF: {{ $doc.cif }}
 
 **Domicilio**
 

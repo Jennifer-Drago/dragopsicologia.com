@@ -1,9 +1,13 @@
 <template>
-  <div class="utility-page-wrap">
-    <div class="utility-page-content w-form">
-      <h6>error 404</h6>
+  <div class="error-page">
+    <BrandMotifs variant="error" />
+    <div class="error-card">
+      <span class="error-icon" aria-hidden="true">
+        <Icon name="andrsrxn:compass" />
+      </span>
+      <p class="error-code">error 404</p>
       <h2>Página no encontrada</h2>
-      <a href="/" class="button-color-3 w-button">Volver a inicio</a>
+      <NuxtLink to="/" class="btn btn--primary">Volver a inicio</NuxtLink>
     </div>
   </div>
 </template>

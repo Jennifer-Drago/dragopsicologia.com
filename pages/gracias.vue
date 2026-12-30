@@ -1,30 +1,27 @@
 <template>
-  <div class="about-section">
-    <div class="hero-block">
-      <div class="w-layout-grid hero-grid">
-        <div
-          id="w-node-f1bb315c-0ecb-78cd-69b5-f7fe67af9a85-7a790fb3"
-          class="hero-column-1"
+  <div>
+    <HeroSection
+      :title1="content?.heroTitle"
+      :subtitle="content?.heroSubtitle"
+      :cta="content?.cta"
+      cta-to="/"
+    >
+      <template #photo>
+        <img
+          src="~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture.jpg"
+          srcset="
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture-p-500.jpg   500w,
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture-p-800.jpg   800w,
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture-p-1080.jpg 1080w,
+            ~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture.jpg        1515w
+          "
+          sizes="(max-width: 900px) 88vw, 480px"
+          width="1515"
+          height="1136"
+          alt="Jennifer Drago, psicóloga"
         >
-          <div class="hero-title-block">
-            <div class="hero-title-wrapper">
-              <h1 class="hero-title-text">
-                {{ content?.heroTitle }}
-              </h1>
-              <p>
-                {{ content?.heroSubtitle }}
-              </p>
-            </div>
-            <nuxt-link to="/" class="button-color-3 w-button">{{
-              content?.cta
-            }}</nuxt-link>
-          </div>
-        </div>
-        <div class="hero-column-2">
-          <div class="promo-image-wrapper"/>
-        </div>
-      </div>
-    </div>
+      </template>
+    </HeroSection>
   </div>
 </template>
 

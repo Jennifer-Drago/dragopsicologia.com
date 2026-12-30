@@ -1,26 +1,23 @@
 <template>
   <div>
-    <div class="service-section">
-      <div class="service-wrapper">
-        <h1 class="heading-2">{{ post?.title }}</h1>
-        <div class="div-block">
-          <div
-            id="w-node-fb068789-0a1c-6dbe-62f8-c6183cbaef0f-44790fa8"
-            class="div-block-2"
-          >
-            <ServicesTheForm button-variant="green" />
-          </div>
-          <div
-            id="w-node-fb068789-0a1c-6dbe-62f8-c6183cbaef23-44790fa8"
-            class="rich-text-block-2 w-richtext"
-          >
-            <div v-if="post">
-              <ContentRenderer :value="post || {}" />
-            </div>
-          </div>
+    <section class="page-hero">
+      <BrandMotifs variant="service" />
+      <div class="container service-hero-grid">
+        <div class="service-hero-copy">
+          <h1 class="page-title">{{ post?.title }}</h1>
+        </div>
+        <ServicesTheForm button-variant="green" />
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="container container--narrow">
+        <div class="prose">
+          <ContentRenderer v-if="post" :value="post" />
         </div>
       </div>
-    </div>
+    </section>
+
     <SectionsAppointment />
   </div>
 </template>
@@ -28,7 +25,11 @@
 <script setup lang="ts">
 const route = useRoute();
 
-const { data: post } = await useAsyncData('service', () =>
+const { data: post } = await useAsyncData(`service-${route.path}`, () =>
   queryCollection('content').path(route.path).first()
 );
+
+useHead({
+  title: () => post.value?.title,
+});
 </script>

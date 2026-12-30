@@ -1,6 +1,14 @@
 <template>
   <div>
-    <SectionsServices />
+    <section class="page-hero">
+      <BrandMotifs variant="page" />
+      <div class="container">
+        <div class="page-hero-content">
+          <h1 class="page-title">{{ page?.title }}</h1>
+        </div>
+      </div>
+    </section>
+    <SectionsServices hide-heading />
     <SectionsAppointment />
     <SectionsPricing />
   </div>

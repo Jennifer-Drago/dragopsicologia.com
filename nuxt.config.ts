@@ -30,7 +30,7 @@ export default defineNuxtConfig({
         },
         {
           name: 'theme-color',
-          content: '#ffffff',
+          content: '#FFF7F0',
         },
       ],
       link: [
@@ -89,6 +89,7 @@ export default defineNuxtConfig({
     '@nuxt/content',
     'nuxt-studio',
     '@nuxt/fonts',
+    '@nuxt/icon',
     '@nuxt/image',
     '@nuxt/scripts',
     '@nuxt/eslint',
@@ -139,8 +140,42 @@ export default defineNuxtConfig({
   },
   fonts: {
     families: [
-      { name: 'Poppins', provider: 'google', weights: [400, 600, 700] },
+      {
+        name: 'Manrope',
+        provider: 'google',
+        weights: [400, 500, 600, 700],
+        styles: ['normal'],
+      },
+      {
+        name: 'Cormorant Garamond',
+        provider: 'google',
+        weights: [400, 500, 600],
+        styles: ['normal', 'italic'],
+      },
     ],
+  },
+  icon: {
+    mode: 'svg',
+    collections: ['andrsrxn'],
+    serverBundle: 'local',
+    clientBundle: {
+      icons: [
+        'andrsrxn:apple',
+        'andrsrxn:balance',
+        'andrsrxn:butterfly',
+        'andrsrxn:cloud-rain',
+        'andrsrxn:compass',
+        'andrsrxn:heart-handshake',
+        'andrsrxn:heart-plus',
+        'andrsrxn:lotus',
+        'andrsrxn:mail',
+        'andrsrxn:mail-heart',
+        'andrsrxn:menu',
+        'andrsrxn:message-dots',
+        'andrsrxn:sparkles',
+        'andrsrxn:waves',
+      ],
+    },
   },
   turnstile: {
     siteKey: process.env.TURNSTILE_SITE_KEY,
