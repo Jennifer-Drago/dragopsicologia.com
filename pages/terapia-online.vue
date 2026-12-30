@@ -1,6 +1,7 @@
 <template>
   <div v-if="page">
     <PageHero v-if="page.hero" v-bind="page.hero" />
+    <AppBreadcrumbs :label="page.metaTitle || 'Terapia online'" />
     <SectionsTextSection v-if="page.intro" v-bind="page.intro" tone="paper" />
     <SectionsCardGrid v-if="page.motives" v-bind="page.motives" tone="cream" />
     <SectionsTextSection v-if="page.note" v-bind="page.note" tone="aqua" />

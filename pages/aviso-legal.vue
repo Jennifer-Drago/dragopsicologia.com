@@ -9,6 +9,8 @@
       </div>
     </section>
 
+    <AppBreadcrumbs :label="content?.title || 'Aviso legal'" />
+
     <section class="section legal-section">
       <div class="container container--narrow">
         <div class="prose legal-content">

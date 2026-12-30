@@ -1,6 +1,7 @@
 <template>
   <div v-if="page">
     <PageHero v-if="page.hero" v-bind="page.hero" />
+    <AppBreadcrumbs :label="page.metaTitle || 'Mujeres y cambio vital'" />
     <SectionsTextSection v-if="page.intro" v-bind="page.intro" tone="paper" />
     <SectionsCardGrid v-if="page.themes" v-bind="page.themes" tone="cream" />
     <SectionsTextSection
