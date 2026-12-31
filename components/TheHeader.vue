@@ -26,7 +26,11 @@
       >
         {{ page.title }}
       </NuxtLink>
-      <NuxtLink to="/contacto" class="btn btn--primary btn--sm header-cta">
+      <NuxtLink
+        to="/contacto"
+        class="btn btn--primary btn--sm header-cta"
+        :aria-current="isCurrent('/contacto') ? 'page' : undefined"
+      >
         Contacta conmigo
       </NuxtLink>
     </nav>

@@ -11,6 +11,8 @@
             sizes="84px"
             alt="Jennifer Drago, psicóloga"
             class="about-photo"
+            loading="lazy"
+            decoding="async"
           >
           <div class="about-teaser__heading">
             <h2 class="section-title">{{ title }}</h2>
