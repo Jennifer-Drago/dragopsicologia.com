@@ -53,8 +53,8 @@ const ctaSchema = z.object({
 
 export default defineContentConfig({
   collections: {
-    // Every routable page (home, section pages, contacto, tarifas, sobremi,
-    // gracias, legal pages). One collection because they all get looked up
+    // Every routable page (home, section pages, contacto, sobremi, gracias,
+    // legal pages). One collection because they all get looked up
     // the same way: queryCollection('content').path(...).
     // Custom per-page frontmatter fields must be listed here or Content
     // silently strips them when parsing.
@@ -100,8 +100,8 @@ export default defineContentConfig({
     }),
 
     // Standalone MDC snippets reused inside other pages/components
-    // (e.g. the pricing "what's included" blurb rendered on both /tarifas
-    // and the terapia online page).
+    // (e.g. the pricing "what's included" blurb rendered on the terapia
+    // online page).
     sections: defineCollection({
       type: 'page',
       source: 'sections/**/*.md',

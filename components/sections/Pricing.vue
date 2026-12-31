@@ -1,19 +1,9 @@
 <template>
-  <section class="pricing-section" :class="{ 'pricing-section--page': isPage }">
+  <section class="pricing-section">
     <BrandMotifs variant="pricing" />
     <div class="container">
       <div class="section-heading">
-        <component
-          :is="isPage ? 'h1' : 'h2'"
-          :class="isPage ? 'page-title' : 'section-title'"
-        >
-          {{ pricingPage?.title }}
-        </component>
-        <AppBreadcrumbs
-          v-if="isPage"
-          :label="pricingPage?.title || 'Tarifas'"
-          class="breadcrumbs--inline"
-        />
+        <h2 class="section-title">Tarifas</h2>
       </div>
 
       <div class="pricing-grid">
@@ -54,12 +44,7 @@
 </template>
 
 <script setup lang="ts">
-defineProps<{ isPage?: boolean }>();
-
 const { data: pricingSection } = useAsyncData('pricingSection', () =>
   queryCollection('sections').path('/sections/tarifas').first()
-);
-const { data: pricingPage } = useAsyncData('pricingSectionPage', () =>
-  queryCollection('content').path('/tarifas').first()
 );
 </script>
