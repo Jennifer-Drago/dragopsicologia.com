@@ -1022,12 +1022,16 @@ main > div > :last-child {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: calc(var(--container) + 2 * var(--gutter));
-  margin-inline: auto;
-  padding: 0 var(--gutter) 1.35rem;
-  background: var(--cream);
+  padding: clamp(1.25rem, 2.5vw, 1.75rem)
+    max(var(--gutter), calc((100% - var(--container)) / 2));
+  background: var(--paper);
   font-size: 0.9rem;
   line-height: 1.4;
+}
+
+.breadcrumbs + .section,
+.breadcrumbs + .pricing-section {
+  padding-top: clamp(1rem, 2vw, 1.5rem);
 }
 
 .breadcrumbs-list {
@@ -1066,13 +1070,6 @@ main > div > :last-child {
 .breadcrumbs-current {
   color: var(--ink-soft);
   font-weight: 600;
-}
-
-.breadcrumbs--inline {
-  max-width: none;
-  margin: 0;
-  padding: 0;
-  background: transparent;
 }
 
 /* Services --------------------------------------------------------------- */
