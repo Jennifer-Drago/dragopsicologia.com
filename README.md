@@ -62,7 +62,9 @@ Nuxt Content no puede usar su SQLite local ahí).
    `wrangler secret put <NOMBRE>`): `RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`,
    `NUXT_STUDIO_AUTH_GITHUB_CLIENT_ID`, `NUXT_STUDIO_AUTH_GITHUB_CLIENT_SECRET`
    y, si quieres restringir el acceso a Studio,
-   `NUXT_STUDIO_AUTH_GITHUB_MODERATORS`.
+   `NUXT_STUDIO_AUTH_GITHUB_MODERATORS`. Nuxt Studio también acepta los nombres
+   heredados `STUDIO_GITHUB_CLIENT_ID` / `STUDIO_GITHUB_CLIENT_SECRET`; usa un
+   solo juego de variables.
    Los Previews no heredan los secretos de producción: configura los suyos
    con `wrangler preview base-config secret put <NOMBRE>` para nuevos
    Previews o `wrangler preview secret put <NOMBRE> --name staging` para uno
