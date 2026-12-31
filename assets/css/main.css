@@ -1408,6 +1408,11 @@ main > div > :last-child {
   accent-color: var(--petrol);
 }
 
+.checkbox-field a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .form-submit {
   align-self: flex-start;
   margin-top: 0.25rem;
@@ -2168,7 +2173,7 @@ a.contact-info-card:hover {
   font-weight: 700;
 }
 
-.error-card h2 {
+.error-title {
   font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 500;
 }

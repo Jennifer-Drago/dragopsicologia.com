@@ -9,9 +9,23 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
-    '/tarifas': { redirect: '/terapia-online' },
-    '/servicios': { redirect: '/terapia-online' },
-    '/servicios/**': { redirect: '/terapia-online' },
+    '/estres-y-ansiedad': {
+      redirect: { to: '/terapia-online', statusCode: 301 },
+    },
+    '/licensing': { redirect: { to: '/aviso-legal', statusCode: 301 } },
+    '/changelog': {
+      redirect: { to: '/politica-de-privacidad', statusCode: 301 },
+    },
+    '/servicios-copy': {
+      redirect: { to: '/terapia-online', statusCode: 301 },
+    },
+    '/tarifas': { redirect: { to: '/terapia-online', statusCode: 301 } },
+    '/servicios': { redirect: { to: '/terapia-online', statusCode: 301 } },
+    '/servicios/**': {
+      redirect: { to: '/terapia-online', statusCode: 301 },
+    },
+    '/admin': { headers: { 'x-robots-tag': 'noindex' } },
+    '/admin/**': { headers: { 'x-robots-tag': 'noindex' } },
   },
 
   runtimeConfig: {
@@ -65,30 +79,6 @@ export default defineNuxtConfig({
       htmlAttrs: {
         lang: 'es',
       },
-      script: [
-        {
-          type: 'application/ld+json',
-          innerHTML: JSON.stringify(
-            {
-              '@context': 'https://schema.org',
-              '@type': 'ProfessionalService',
-              name: 'Drago Psicología',
-              image: 'https://dragopsicologia.com/img/og/home.png',
-              url: 'https://dragopsicologia.com/',
-              telephone: '634 58 67 24',
-              address: {
-                '@type': 'PostalAddress',
-                addressLocality: 'La Puebla de Castro',
-                addressRegion: 'Huesca',
-                postalCode: '22435',
-                addressCountry: 'ES',
-              },
-            },
-            null,
-            '',
-          ),
-        },
-      ],
     },
   },
 

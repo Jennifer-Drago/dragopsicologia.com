@@ -16,6 +16,8 @@
               sizes="84px"
               alt="Jennifer Drago, psicóloga"
               class="about-photo"
+              loading="lazy"
+              decoding="async"
             >
             <h3 class="about-name">{{ name }}</h3>
           </div>

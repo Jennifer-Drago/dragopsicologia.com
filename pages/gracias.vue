@@ -30,9 +30,5 @@ const { data: content } = await useAsyncData('gracias', () =>
   queryCollection('content').path('/gracias').first()
 );
 
-usePageSeo(content);
-
-useHead({
-  meta: [{ name: 'robots', content: 'noindex' }],
-});
+usePageSeo(content, { noindex: true });
 </script>

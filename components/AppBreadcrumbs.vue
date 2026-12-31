@@ -77,7 +77,7 @@ const breadcrumbJsonLd = computed(() =>
       name: crumb.label,
       item: toAbsoluteUrl(crumb.to),
     })),
-  })
+  }).replace(/</g, '\\u003c')
 );
 
 useHead(() => ({

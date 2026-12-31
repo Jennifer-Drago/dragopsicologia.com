@@ -69,7 +69,10 @@
           name="checkbox"
           required
         >
-        <span>He leído y acepto la política de privacidad</span>
+        <span>
+          He leído y acepto la
+          <NuxtLink to="/politica-de-privacidad" @click.stop>política de privacidad</NuxtLink>
+        </span>
       </label>
 
       <div :key="captchaId" class="cf-turnstile" :data-sitekey="siteKey" />
