@@ -5,11 +5,7 @@
 <script setup lang="ts">
 const { globalConfig } = useAppConfig();
 
-const formattedPhoneNumber = globalConfig.tel
-  ?.replace(/\s/g, '')
-  .replace(/^\+/, '')
-  .replace(/-/g, '')
-  .replace(/\(/g, '')
-  .replace(/\)/g, '')
-  .replace(/^0/g, '');
+const digits = globalConfig.tel?.replace(/\D/g, '') ?? '';
+// wa.me requires the country code; local Spanish numbers are stored as 9 digits.
+const formattedPhoneNumber = digits.length === 9 ? `34${digits}` : digits;
 </script>
