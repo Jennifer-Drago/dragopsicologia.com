@@ -3,8 +3,11 @@
 > **Status: DRAFT**
 > Condensed English translation of the design sections of the client brief
 > (v1.2, December 2026), taken from the design brief PDF and checked against the
-> current live site. Content architecture, page sections, SEO, legal, technical
-> and business sections are intentionally omitted. More notes to be added.
+> current live site. UX, navigation, CTA, form, mobile and accessibility
+> guidance from `Documento maestro de estructura y arquitectura web` (v1.0,
+> December 2026) is included in §8. Content architecture, page sections, SEO,
+> legal, technical and business sections are intentionally omitted. More notes
+> to be added.
 
 ## 1. Brand Feel & Creative Direction
 
@@ -151,8 +154,36 @@ purple/pink accents. The client liked those colours and is expected to suggest
 a similar palette, so treat the palette above as the proposed direction pending
 confirmation.
 
+## 8. UX, Navigation & Forms (from architecture brief v1.0)
+
+- **Navigation:** simple main menu with clear hierarchy, visible access to
+  contact/reservation, and a mobile-adapted menu. Keep the main navigation
+  order: Inicio, Mujeres y cambio vital, Terapia online, Relaciones y no
+  monogamias, Sobre mí, Contacto y reserva.
+- **Calls to action:** consistent wording and visual treatment; avoid
+  multiplying different messages. Approved examples: «Contacta conmigo»,
+  «Quiero empezar», «Conoce cómo trabajo», «Solicitar información»,
+  «Reservar una primera sesión», «Descubre cómo puedo acompañarte».
+- **Contact and conversion:** make the first step easy and low-pressure; state
+  that contacting does not commit the visitor to starting therapy. Contact and
+  legal information must be reachable from the header and footer.
+- **Forms:** brief, clear and accessible; do not request diagnoses, clinical
+  history or detailed sensitive information through the general contact form.
+  Mark optional fields as optional and use visible labels, proper input types
+  and accessible validation/error states.
+- **Mobile-first experience:** comfortable reading, short paragraphs, easy
+  tap targets for buttons, optimised images, simple navigation and clear
+  visual hierarchy.
+- **Accessibility & legibility:** sufficient contrast, adequate text sizes,
+  correct heading hierarchy, keyboard navigation, meaningful alt text,
+  accessible forms, and never rely on colour alone to convey information.
+  Keep WCAG 2.2 AA as the reference target.
+
 ## Open items
 
 - Confirm final colour palette and its applications with the client.
 - Select final typefaces.
+- Confirm draft professional/legal details (collegiate number, postgraduate
+  training, payment/cancellation terms, response time, video-call provider)
+  before final review.
 - Details still to be added by the project owner.

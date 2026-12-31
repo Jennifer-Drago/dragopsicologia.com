@@ -5,16 +5,28 @@
         <h2 class="section-title">{{ title }}</h2>
         <p v-if="subtitle" class="section-lead">{{ subtitle }}</p>
       </div>
-      <ul class="services-grid">
+      <component
+        :is="numbered ? 'ol' : 'ul'"
+        class="services-grid"
+        :class="`services-grid--cols-${columns}`"
+      >
         <li v-for="(item, index) in items" :key="index" class="service-card">
           <div class="service-body">
             <div class="service-copy">
+              <span v-if="numbered" class="service-step" aria-hidden="true">
+                {{ index + 1 }}
+              </span>
               <h3>{{ item.title }}</h3>
               <p>{{ item.text }}</p>
+              <ul v-if="item.items?.length" class="service-sublist">
+                <li v-for="(subitem, subindex) in item.items" :key="subindex">
+                  {{ subitem }}
+                </li>
+              </ul>
             </div>
           </div>
         </li>
-      </ul>
+      </component>
     </div>
   </section>
 </template>
@@ -24,12 +36,47 @@ withDefaults(
   defineProps<{
     title: string;
     subtitle?: string;
-    items: { title: string; text: string }[];
+    items: { title: string; text: string; items?: string[] }[];
+    numbered?: boolean;
+    columns?: 2 | 3;
     tone?: 'paper' | 'cream' | 'aqua';
   }>(),
   {
     subtitle: '',
+    numbered: false,
+    columns: 3,
     tone: 'cream',
   }
 );
 </script>
+
+<style scoped>
+.service-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--aqua-100);
+  color: var(--petrol);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.service-sublist {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: 0.75rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+  color: var(--ink);
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+.service-sublist li::marker {
+  color: var(--turquoise-dark);
+}
+</style>

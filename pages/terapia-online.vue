@@ -2,15 +2,16 @@
   <div v-if="page">
     <PageHero v-if="page.hero" v-bind="page.hero" />
     <AppBreadcrumbs :label="page.metaTitle || 'Terapia online'" />
-    <SectionsTextSection v-if="page.intro" v-bind="page.intro" tone="paper" />
-    <SectionsCardGrid v-if="page.motives" v-bind="page.motives" tone="cream" />
+    <SectionsCardGrid v-if="page.motives" v-bind="page.motives" tone="paper" />
     <SectionsTextSection v-if="page.note" v-bind="page.note" tone="aqua" />
     <SectionsCardGrid
       v-if="page.functioning"
       v-bind="page.functioning"
-      tone="paper"
+      tone="cream"
     />
+    <SectionsFaqSection v-if="page.faq" v-bind="page.faq" tone="paper" />
     <SectionsPricing />
+    <SectionsAboutTeaser v-if="page.about" v-bind="page.about" tone="paper" />
     <SectionsCta
       v-if="page.cta"
       :title="page.cta.title"

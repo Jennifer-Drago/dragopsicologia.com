@@ -1,38 +1,49 @@
 ---
 title: Aviso Legal
+metaTitle: Aviso legal
 description: Información legal sobre la titularidad del sitio web de Drago Psicología y las condiciones de uso.
 ---
 
-## Ley de protección de datos de carácter personal
+## Datos identificativos del titular
 
-De conformidad con lo establecido en Reglamento (UE) 2016/679 del Parlamento Europeo de Protección de Datos de Carácter Personal, se informa al Cliente/Usuario de que los datos personales que nos facilita, serán incluidos en un Registro de Actividades titularidad de Jennifer Drago Gómez, con la finalidad de realizar una correcta gestión de la relación comercial, así como para informarle de novedades, productos y/o servicios tanto por medios escritos como electrónicos.
+En cumplimiento del deber de información recogido en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de que este sitio web, disponible en {{ $doc.siteUrl }}, es titularidad de:
 
-Vd. podrá en cualquier momento revocar el consentimiento prestado para el envío de comunicaciones comerciales electrónicas remitiendo un correo a la dirección [dragopsicologia@gmail.com](mailto:dragopsicologia@gmail.com)
+- **Titular:** {{ $doc.name }}
+- **NIF:** {{ $doc.cif }}
+- **Domicilio:** {{ $doc.address }}
+- **Correo electrónico:** {{ $doc.mail }}
+- **Teléfono:** {{ $doc.tel }}
 
-### Enlaces o links
+La titular ejerce como psicóloga sanitaria, licenciada en Psicología por la Universidad de Barcelona en 2011 y acreditada como Psicóloga Sanitaria. La información profesional y sanitaria se amplía en la página [Sobre mí](/sobremi).
 
-Este sitio web incluye enlaces o links a sitios de terceros. Las páginas pertenecientes a estos terceros no han sido revisadas ni son objeto de controles por nuestra parte, por lo que Jennifer Drago Gómez no podrá ser considerada responsable de los contenidos de estos sitios web, ni de las medidas que se adopten relativas a su privacidad o al tratamiento de sus datos de carácter personal u otros que pudieran derivarse. Por todo ello, te recomendamos la lectura detenida de las condiciones de uso, política de privacidad, avisos legales y/o similares de estos sitios. ENLACES DE AFILIACIÓN DE AMAZON Este sitio web, de acuerdo a su finalidad, utiliza enlaces de afiliado de Amazon. Esto quiere decir que encontrarás enlaces de productos de Amazon a los que podrás acceder directamente desde nuestro sitio web pero que, en su caso, la compra la realizarás en Amazon, bajo sus propias condiciones en ese momento.
+## Objeto y condiciones de uso
 
-Finalmente, le informamos de que puede ejercer sus derechos de acceso, rectificación, cancelación y/u oposición, limitación de tratamiento, y portabilidad, así como revocación del consentimiento prestado, dirigiéndose por escrito a Jennifer Drago Gómez sita en {{ $doc.address }}.
+Este sitio web tiene carácter informativo y tiene como finalidad presentar los servicios de psicología online de Drago Psicología, facilitar información sobre la profesional y permitir el contacto con las personas interesadas.
 
-### Ley de Servicios de la Información y Comercio Electrónico
+El acceso y la navegación por el sitio web atribuyen la condición de persona usuaria e implican la aceptación de las presentes condiciones de uso. La persona usuaria se compromete a utilizar el sitio y sus contenidos de forma lícita, diligente y respetuosa, y a no realizar actividades que puedan dañar el sitio, impedir su funcionamiento o vulnerar los derechos de la titular o de terceras personas.
 
-Segun la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y Comercio Electrónico, se comunican los siguientes datos sobre el dominio de {{ $doc.siteUrl }}
+El contenido de esta web no constituye, por sí solo, un diagnóstico ni sustituye la valoración profesional individual ni la atención sanitaria de urgencia. La relación terapéutica se inicia, en su caso, mediante cita previa y acuerdo entre las partes.
 
-### Titular del Dominio
+## Propiedad intelectual e industrial
 
-Jennifer Drago Gómez
+Los contenidos de este sitio web, incluyendo textos, fotografías, ilustraciones, elementos gráficos, diseño, código, marcas y logotipos, pertenecen a la titular o cuentan con licencia o autorización para su uso. Queda prohibida su reproducción, distribución, comunicación pública, transformación o cualquier otra forma de explotación sin autorización previa y por escrito de la titular, salvo los usos permitidos por ley.
 
-CIF: {{ $doc.cif }}
+## Enlaces a terceros
 
-**Domicilio**
+Este sitio web puede incluir enlaces a páginas o servicios de terceros con la finalidad de facilitar información o acceso a contenidos y servicios. La titular no controla ni revisa los contenidos de dichos sitios y no se responsabiliza de sus contenidos, políticas de privacidad, cookies o condiciones de uso. La persona usuaria que acceda a ellos lo hace bajo su responsabilidad y se recomienda leer sus condiciones y políticas.
 
-{{ $doc.address }}
+## Responsabilidad
 
-**Correo electrónico**
+La titular procura que la información publicada esté actualizada y sea correcta, pero no garantiza la ausencia de errores, la disponibilidad permanente del sitio ni la continuidad de todos sus contenidos y servicios. La titular no será responsable de los daños o perjuicios derivados del uso del sitio web o de la imposibilidad de acceder a él, salvo los que resulten de su actuación dolosa o negligente conforme a la normativa aplicable.
 
-{{ $doc.mail }}
+## Protección de datos y cookies
 
-**Nombre del dominio**
+El tratamiento de datos personales se rige por lo dispuesto en la [Política de privacidad](/politica-de-privacidad). El uso de cookies y tecnologías similares se explica en la [Política de cookies](/politica-de-cookies).
 
-{{ $doc.siteUrl }}
+## Legislación aplicable y jurisdicción
+
+Las presentes condiciones se rigen por la legislación española. Para la resolución de cualquier controversia derivada del acceso o uso del sitio web, serán competentes los juzgados y tribunales que correspondan según la normativa aplicable en materia de consumo y competencia judicial.
+
+## Última actualización
+
+Diciembre de 2026.

@@ -1,47 +1,60 @@
 ---
+title: Sobre mí
 metaTitle: Sobre mí
 description: Psicóloga sanitaria licenciada por la Universidad de Barcelona en 2011. Acompaño a mujeres en procesos de cambio vital y ofrezco terapia individual online.
 hero:
-  title: ¡Hola!
-  accent: Soy Jennifer Drago
+  title: Soy Jennifer Drago
   subtitle: Psicóloga sanitaria licenciada por la Universidad de Barcelona en 2011. Acompaño a mujeres en procesos de cambio vital y ofrezco terapia individual online.
   cta:
     label: Contacta conmigo
     to: /contacto
+cta:
+  title: ¿Quieres conocer cómo puedo acompañarte?
+  text: Puedes conocer los servicios de terapia online o escribirme para resolver tus dudas sin compromiso.
+  action:
+    label: Conocer la terapia online
+    to: /terapia-online
 ---
 
-**Soy psicóloga desde hace más de diez años. Me apasiona entender la complejidad de las personas y acompañarlas en el camino a su bienestar.**
+**Soy psicóloga desde hace más de diez años. Me apasiona entender la complejidad de las personas y acompañarlas en el camino hacia su bienestar.**
 
 ## Presentación profesional
 
 Desde que tenía apenas 11 años supe que quería ser psicóloga y, a medida que crecía y aprendía más sobre el tema, más claro veía que ese era el camino que quería para mí.
 
-## Titulación y habilitación sanitaria
+Me licencié en Psicología en 2011 por la Universidad de Barcelona y estoy acreditada como Psicóloga Sanitaria. Tras la licenciatura he seguido actualizándome y formándome de forma continua para poder darte la mejor atención posible.
 
-Me licencié en Psicología en 2011 por la Universidad de Barcelona y estoy acreditada como Psicóloga Sanitaria. Tras la licenciatura he seguido actualizándome y en formación continua para poder darte la mejor atención posible.
+## Formación y acreditación
 
-## Colegiación
+- **Titulación universitaria:** Licenciatura en Psicología por la Universidad de Barcelona (2011).
+- **Habilitación sanitaria:** Psicóloga Sanitaria acreditada.
+- **Colegiación:** Información de colegiación y número de colegiada pendientes de completar.
+- **Formación de posgrado:** Información pendiente de completar.
+- **Formación complementaria:** Formación continua en terapia con perspectiva de género, relaciones no monógamas y acompañamiento a mujeres en procesos de cambio vital.
 
-Información de colegiación pendiente de completar.
-
-## Formación relevante
-
-Formación continua en terapia con perspectiva de género, relaciones no monógamas y acompañamiento a mujeres en procesos de cambio vital.
-
-## Experiencia
+## Experiencia profesional
 
 Más de diez años de experiencia clínica acompañando a personas adultas en procesos de malestar emocional, cambios vitales y relaciones.
 
-## Enfoque terapéutico
+## Cómo entiendo la psicología
 
-Trabajo desde una relación terapéutica de confianza, empatía y aceptación, integrando una comprensión del contexto social y de género en la que se produce el malestar.
+Trabajo desde una relación terapéutica de confianza, empatía y aceptación, integrando una comprensión del contexto social y de género en la que se produce el malestar. Mis principios de trabajo son:
 
-## Perspectiva de género
+- **Atención individualizada:** cada persona y cada momento vital son distintos.
+- **Rigor científico y profesional:** una práctica fundamentada y actualizada, con formación continua.
+- **Respeto a los tiempos y decisiones de cada persona:** avanzamos a tu ritmo, sin imponer un camino único.
+- **Importancia de la relación terapéutica:** un espacio seguro y de confianza es la base del trabajo.
+- **Comprensión del contexto personal y social:** el malestar no se entiende aislado de la historia y las circunstancias de cada persona.
+- **Perspectiva de género:** comprender cómo los mandatos sociales y las desigualdades influyen en tu experiencia, sin decirte cómo debes vivir.
 
-La perspectiva de género y la sensibilidad feminista forman parte de mi marco profesional. No se trata de decirte cómo debes vivir, sino de comprender cómo los mandatos sociales y las desigualdades influyen en tu experiencia.
+## Cómo trabajo
 
-## Forma de trabajar
+1. Escucha y exploración de la situación.
+2. Valoración de necesidades.
+3. Definición conjunta de objetivos.
+4. Intervención psicológica fundamentada.
+5. Revisión del proceso y evolución.
 
-Una vez por semana, sesiones individuales online. Exploramos tus necesidades, acordamos objetivos y avanzamos juntas a tu ritmo.
+Las sesiones son individuales y online, con una duración aproximada de 50 minutos. Habitualmente nos encontramos una vez por semana, aunque la frecuencia se adapta a tus necesidades.
 
-Estoy aquí para ayudarte. Contacta conmigo y emprendamos juntas el camino hacia tu bienestar.
+Estoy aquí para ayudarte. Si quieres dar el primer paso, contacta conmigo y empecemos a trabajar en tu bienestar.

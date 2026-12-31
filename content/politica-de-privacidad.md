@@ -1,76 +1,106 @@
 ---
 title: 'Política de Privacidad'
+metaTitle: Política de privacidad
 description: Información sobre la política de privacidad de Drago Psicología y el tratamiento de los datos personales facilitados a través de la web.
 ---
 
-La confidencialidad y la seguridad son valores primordiales de Drago Psicología y, en consecuencia, asumimos el compromiso de garantizar la privacidad del Usuario en todo momento y de no recabar información innecesaria.
+La confidencialidad y la seguridad son valores primordiales de Drago Psicología. Asumimos el compromiso de garantizar la privacidad de las personas usuarias y de no recabar información innecesaria.
 
-A continuación, le proporcionamos toda la información necesaria sobre nuestra Política de Privacidad en relación con los datos personales que recabamos, explicándole:
-Quién es el responsable del tratamiento de sus datos.Para qué finalidades recabamos los datos que le solicitamos.Cuál es la legitimación para su tratamiento.Durante cuánto tiempo los conservamos. A qué destinatarios se comunican sus datos.Cuáles son sus derechos y cómo ejercerlos.
+A continuación se explica quién es la responsable del tratamiento, para qué finalidades se recaban los datos, con qué base jurídica, durante cuánto tiempo se conservan, a quién se comunican y cómo ejercer los derechos reconocidos por la normativa de protección de datos.
 
-**#1. Responsable:**
+## 1. Responsable del tratamiento
 
-{{ $doc.name }}
+- **Responsable:** {{ $doc.name }}
+- **NIF:** {{ $doc.cif }}
+- **Domicilio:** {{ $doc.address }}
+- **Correo electrónico:** {{ $doc.mail }}
+- **Teléfono:** {{ $doc.tel }}
+- **Sitio web:** {{ $doc.siteUrl }}
 
-NIF: {{ $doc.cif }}
+La responsable es psicóloga sanitaria y presta servicios de psicología online a personas adultas.
 
-{{ $doc.address }}
+## 2. Datos personales que tratamos
 
-{{ $doc.mail }}
+A través de los distintos canales de contacto y de la prestación del servicio podemos tratar las siguientes categorías de datos:
 
-**#2. Finalidades, Legitimación y Conservación de los Tratamientos de los Datos Enviados a Través de:**
+- **Datos identificativos y de contacto:** nombre, correo electrónico, teléfono y, si se facilita, número de WhatsApp.
+- **Datos incluidos en el mensaje:** motivo general de la consulta, servicio de interés, mensaje y cualquier otra información que la persona decida incluir voluntariamente.
+- **Datos de la relación terapéutica:** cuando se inicia un proceso, la información necesaria para la valoración, el seguimiento y el acompañamiento psicológico, incluidos datos relativos a la salud cuando resulten necesarios y la persona los comparta.
+- **Datos de facturación y administrativos:** los necesarios para la gestión económica, la emisión de justificantes o facturas y el cumplimiento de obligaciones legales.
+- **Datos técnicos de seguridad:** información sobre el uso del sitio y datos técnicos de conexión o verificación anti-bot (como la dirección IP y el token de Cloudflare Turnstile) generados al utilizar los formularios.
 
-**‍Formulario de Contacto**
+El formulario general de contacto no solicita diagnósticos, antecedentes clínicos ni relatos detallados de información sensible. No es necesario incluir este tipo de información en el primer mensaje.
 
-– **Finalidad**: facilitarle un medio para que pueda ponerse en contacto con nosotros y contestar a sus solicitudes de información, así como enviarle comunicaciones de nuestros productos, servicios y actividades, inclusive por medios electrónicos (correo electrónico, SMS, etc.), si marca la casilla de aceptación.
+## 3. Finalidades y bases jurídicas del tratamiento
 
-– **Legitimación**: el consentimiento del usuario al solicitarnos información a través de nuestro formulario de contactos y al marcar la casilla de aceptación de envío de información.
+**Atención de solicitudes de información y contacto.** Tratamos los datos para responder a las consultas, resolver dudas y gestionar la petición de una primera cita. La base jurídica es el consentimiento de la persona interesada al enviar el formulario o escribir por correo, WhatsApp o teléfono y, en su caso, la aplicación de medidas precontractuales a petición de la persona interesada (artículos 6.1.a y 6.1.b del RGPD).
 
-– **Conservación**: una vez resuelta su solicitud por medio de nuestro formulario o contestada por correo electrónico, si no ha generado un nuevo tratamiento, y en caso de haber aceptado recibir envíos comerciales, hasta que solicite la baja de los mismos.
+**Gestión de la relación terapéutica.** Cuando se inicia un proceso, tratamos los datos necesarios para valorar la situación, prestar el acompañamiento psicológico, mantener la historia clínica o los registros profesionales correspondientes y realizar el seguimiento. La base jurídica es la ejecución de la relación de servicios (artículo 6.1.b del RGPD) y, para los datos de salud, el artículo 9.2.h del RGPD en relación con el artículo 9.3 y con la normativa aplicable a la asistencia sanitaria y al secreto profesional.
 
-**‍Envío de correos electrónicos:**
+**Gestión administrativa, de facturación y obligaciones legales.** Tratamos los datos necesarios para la facturación, la contabilidad, la atención de requerimientos de autoridades o juzgados y el cumplimiento de otras obligaciones legales. La base jurídica es el cumplimiento de una obligación legal (artículo 6.1.c del RGPD) y, cuando corresponda, la ejecución de la relación contractual.
 
-– **Finalidad**: contestar a sus solicitudes de información, atender sus peticiones y responder sus consultas o dudas. En caso de recibir su Currículum Vitae, sus datos personales y curriculares podrán formar parte de nuestras bases de datos para participar en nuestros procesos de selección presentes y futuros.
+**Seguridad y funcionamiento del sitio web.** El sitio utiliza medidas técnicas de seguridad y protección frente a abusos o envíos automatizados, como Cloudflare Turnstile. La base jurídica es el interés legítimo en mantener la seguridad y disponibilidad del sitio (artículo 6.1.f del RGPD).
 
-– **Legitimación**: el consentimiento del usuario al solicitarnos información a través de la dirección de correo electrónico o enviarnos sus datos y CV para participar en nuestros procesos de selección.
+**Comunicaciones comerciales.** No se envían comunicaciones comerciales, boletines ni promociones sin un consentimiento específico. Si en el futuro se incorpora este servicio, se informará y se solicitará dicho consentimiento de forma separada.
 
-– **Conservación**: una vez resulta contestada su petición por correo electrónico, si no ha generado un nuevo tratamiento. En el caso de recibir su CV, sus datos podrán ser conservados durante un año máximo para futuros procesos de selección. Obligación de facilitarnos sus datos personales y consecuencias de no hacerlo.
+No se toman decisiones automatizadas que produzcan efectos jurídicos significativos ni se elaboran perfiles con los datos personales.
 
-El suministro de datos personales requiere una edad mínima de 14 años o, en su caso, la edad mínima que establezca la normativa de protección de datos aplicable y/o disponer de capacidad jurídica suficiente para contratar.
+## 4. Conservación de los datos
 
-Los datos personales solicitados son necesarios para gestionar sus solicitudes, darle de alta como usuario y/o prestarle los servicios que pueda contratar, por lo que, si no nos los facilita, no podremos atenderle correctamente ni prestarle el servicio que ha solicitado.
+Los datos de solicitudes de contacto que no deriven en un proceso terapéutico se conservan durante el tiempo necesario para atender la solicitud y, después, hasta un máximo de un año desde la última comunicación, salvo obligación legal o ejercicio de derechos.
 
-En todo caso, nos reservamos el derecho de decidir sobre la incorporación o no de sus datos personales y demás información a nuestras bases de datos.
+Los datos relacionados con la prestación del servicio terapéutico se conservan mientras dure la relación y, una vez finalizada, durante los plazos de conservación establecidos por la normativa sanitaria, civil, fiscal y mercantil aplicable.
 
-**#3. Destinatarios de sus Datos.**
+Los datos de facturación se conservan durante los plazos legalmente exigidos.
 
-Sus datos son confidenciales y no se cederán a terceros, salvo que exista obligación legal.
+Los datos técnicos de seguridad se conservan según la configuración de los proveedores de infraestructura y seguridad.
 
-**#4. Derechos en relación con sus Datos Personales.**
+## 5. Destinatarios y encargados del tratamiento
 
-Cualquier persona puede retirar su consentimiento en cualquier momento, cuando el mismo se haya otorgado para el tratamiento de sus datos. En ningún caso, la retirada de este consentimiento condiciona la ejecución del contrato de suscripción o las relaciones generadas con anterioridad.
+Los datos no se ceden a terceros salvo obligación legal, consentimiento de la persona interesada o cuando resulte necesario para la prestación del servicio a través de proveedores que actúan como encargados del tratamiento. Entre ellos pueden encontrarse:
 
-Igualmente, puede ejercer los siguientes derechos:
+- **Cloudflare, Inc.**, como proveedor de alojamiento, red de distribución, base de datos de contenidos y verificación anti-bot (Cloudflare Turnstile).
+- **Resend**, como proveedor de envío de correos electrónicos transaccionales generados desde el formulario de contacto.
+- **Google (Gmail)**, como proveedor del buzón de correo electrónico utilizado para gestionar las comunicaciones.
+- **WhatsApp / Meta**, cuando la persona decide contactar por WhatsApp; en ese caso el uso del servicio se rige también por las condiciones y políticas del proveedor.
+- El proveedor de la plataforma de videoconferencia que se comunique a la persona antes de la primera sesión, cuando se utilice para la atención online.
 
-- Solicitar el acceso a sus datos personales o su rectificación cuando sean inexactos.
-- Solicitar su supresión cuando, entre otros motivos, los datos ya no sean necesarios para los fines para los que fueron recogidos.
-- Solicitar la limitación de su tratamiento en determinadas circunstancias.
-- Solicitar la oposición al tratamiento de sus datos por motivos relacionados con su situación particular.
-- Solicitar la portabilidad de los datos en los casos previstos en la normativa.
-- Otros derechos reconocidos en las normativas aplicables.
+Estos proveedores pueden tratar datos fuera del Espacio Económico Europeo. En tal caso, la transferencia se ampara en una decisión de adecuación de la Comisión Europea, en las Cláusulas Contractuales Tipo de la Comisión Europea u otra garantía válida conforme al RGPD. Se puede solicitar más información sobre estas garantías escribiendo a la dirección de contacto.
 
-Dónde y cómo solicitar sus Derechos: Mediante un escrito dirigido al responsable a su dirección postal o electrónica (indicadas en el primer apartado), indicando la referencia “Datos Personales”, especificando el derecho que se quiere ejercer y respecto a qué datos personales.
+Asimismo, los datos pueden comunicarse a administraciones públicas, juzgados, tribunales u otras autoridades competentes cuando exista una obligación legal.
 
-En caso de divergencias con la empresa en relación con el tratamiento de sus datos, puede presentar una reclamación ante la Agencia de Protección de Datos (www.agpd.es).
+## 6. Derechos de las personas interesadas
 
-**#5. Seguridad de sus Datos Personales.**
+Cualquier persona puede ejercer los siguientes derechos:
 
-Con el objetivo de salvaguardar la seguridad de sus datos personales, le informamos que hemos adoptado todas las medidas de índole técnica y organizativa necesarias para garantizar la seguridad de los datos personales suministrados de su alteración, pérdida y tratamientos o accesos no autorizados.
+- Acceder a sus datos personales y solicitar una copia.
+- Rectificar los datos inexactos o completar los incompletos.
+- Solicitar la supresión de sus datos cuando, entre otros motivos, ya no sean necesarios para las finalidades para las que se recogieron.
+- Solicitar la limitación del tratamiento en los supuestos previstos en el RGPD.
+- Oponerse al tratamiento de sus datos por motivos relacionados con su situación particular.
+- Solicitar la portabilidad de sus datos en los casos previstos en la normativa.
+- Retirar en cualquier momento el consentimiento prestado, sin que ello afecte a la licitud del tratamiento realizado con anterioridad.
 
-**#6. Actualización de sus Datos.**
+Para ejercer estos derechos puede enviar una solicitud por escrito a {{ $doc.mail }} o a {{ $doc.address }}, indicando la referencia «Datos Personales», el derecho que desea ejercer y datos suficientes para identificarse. Si lo considera necesario, puede presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD), [www.aepd.es](https://www.aepd.es), u otra autoridad de control competente.
 
-Es importante que para que podamos mantener sus datos personales actualizados, nos informe siempre que haya habido alguna modificación en ellos, en caso contrario, no respondemos de la veracidad de los mismos.
+## 7. Seguridad y confidencialidad
 
-No nos hacemos responsables de la política de privacidad respecto a los datos personales que pueda facilitar a terceros por medio de los enlaces disponibles en nuestra página web.
+Hemos adoptado medidas técnicas y organizativas razonables para proteger los datos personales frente a la pérdida, alteración, acceso no autorizado o tratamiento indebido. La información compartida en el contexto de la terapia está protegida por el secreto profesional y se trata con especial confidencialidad, sin perjuicio de las obligaciones legales que puedan resultar aplicables.
 
-La presente Política de Privacidad puede ser modificada para adaptarlas a los cambios que se produzca en nuestra web, así como modificaciones legislativas o jurisprudenciales sobre datos personales que vayan apareciendo, por lo que exige su lectura, cada vez que nos facilite sus datos a través de esta Web.
+Ningún sistema es completamente seguro; si detectas un uso indebido o una vulnerabilidad, puedes comunicarlo a {{ $doc.mail }}.
+
+## 8. Obligatoriedad de los datos y consecuencias de no facilitarlos
+
+Los datos marcados como necesarios en el formulario o los solicitados para agendar una cita son necesarios para atender la solicitud o prestar el servicio. Si no se facilitan, no será posible responder a la consulta o gestionar la cita. No es obligatorio facilitar datos clínicos a través del formulario general; se recomienda no incluirlos en el primer contacto.
+
+## 9. Personas menores de edad
+
+Los servicios de Drago Psicología están dirigidos a personas adultas. No se recogen intencionadamente datos de personas menores de edad a través del sitio web. Si se detecta que se han facilitado datos de una persona menor sin base legal adecuada, se procederá a su supresión.
+
+## 10. Cambios en esta política
+
+Esta política puede actualizarse para adaptarse a cambios normativos, técnicos o en los servicios prestados. Se recomienda revisarla periódicamente. La versión vigente es la publicada en este sitio web.
+
+## Última actualización
+
+Diciembre de 2026.

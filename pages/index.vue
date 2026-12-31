@@ -25,28 +25,27 @@
         >
       </template>
     </HeroSection>
-    <SectionsTextSection
-      v-if="page.specialization"
-      v-bind="page.specialization"
-      tone="paper"
-    />
     <SectionsCardGrid
       v-if="page.situations"
       v-bind="page.situations"
+      tone="paper"
+    />
+    <SectionsTextSection
+      v-if="page.specialization"
+      v-bind="page.specialization"
       tone="cream"
     />
-    <SectionsCardGrid v-if="page.process" v-bind="page.process" tone="paper" />
+    <SectionsTextSection
+      v-if="page.therapy"
+      v-bind="page.therapy"
+      tone="paper"
+    />
     <SectionsTextSection
       v-if="page.relationships"
       v-bind="page.relationships"
       tone="aqua"
     />
-    <SectionsTextSection v-if="page.about" v-bind="page.about" tone="paper" />
-    <SectionsTextSection
-      v-if="page.therapy"
-      v-bind="page.therapy"
-      tone="cream"
-    />
+    <SectionsAboutTeaser v-if="page.about" v-bind="page.about" tone="cream" />
     <SectionsAppointment v-if="page.contact" v-bind="page.contact" />
   </div>
 </template>

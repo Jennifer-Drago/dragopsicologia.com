@@ -1,0 +1,76 @@
+<template>
+  <section class="section" :class="`section--${tone}`">
+    <div class="container">
+      <article class="contact-card about-teaser">
+        <div class="about-header">
+          <img
+            src="~/assets/img/62ed56cc3da29eeedcfded2a_profilePicture.jpg"
+            width="84"
+            height="84"
+            sizes="84px"
+            alt="Jennifer Drago, psicóloga"
+            class="about-photo"
+          >
+          <div class="about-teaser__heading">
+            <h2 class="section-title">{{ title }}</h2>
+            <p class="about-name">{{ name }}</p>
+          </div>
+        </div>
+        <div v-if="text" class="about-copy">
+          <p>{{ text }}</p>
+        </div>
+        <NuxtLink
+          v-if="action"
+          :to="action.to"
+          class="btn btn--outline about-teaser__action"
+        >
+          {{ action.label }}
+        </NuxtLink>
+      </article>
+    </div>
+  </section>
+</template>
+
+<script setup lang="ts">
+type Action = { label: string; to: string };
+
+withDefaults(
+  defineProps<{
+    title: string;
+    name?: string;
+    text?: string;
+    action?: Action;
+    tone?: 'paper' | 'cream' | 'aqua';
+  }>(),
+  {
+    name: 'Jennifer Drago',
+    text: '',
+    action: undefined,
+    tone: 'paper',
+  }
+);
+</script>
+
+<style scoped>
+.about-teaser {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 52rem;
+}
+
+.about-teaser__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.about-teaser .about-name {
+  color: var(--petrol);
+  font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+}
+
+.about-teaser__action {
+  align-self: flex-start;
+}
+</style>

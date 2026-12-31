@@ -2,40 +2,73 @@
 metaTitle: Relaciones y no monogamias
 description: 'Acompañamiento psicológico específico para personas adultas en relaciones no monógamas: poliamor, relaciones abiertas, acuerdos, límites, celos, comunicación y rupturas.'
 hero:
-  title: Relaciones y
-  accent: no monogamias
-  subtitle: Un espacio de acompañamiento psicológico específico para personas adultas que viven o exploran relaciones no monógamas.
+  title: Un espacio para comprender y cuidar tus relaciones,
+  accent: más allá de los modelos tradicionales
+  subtitle: Acompañamiento psicológico para personas adultas que desean explorar o trabajar cuestiones relacionadas con la diversidad relacional y las no monogamias.
   cta:
-    label: Reserva una primera sesión
+    label: Reservar una primera sesión
     to: /contacto
-intro:
-  title: Un espacio sin juicios para tus relaciones
-  text: El poliamor, las relaciones abiertas, la anarquía relacional y otras no monogamias abren un mundo de posibilidades, pero también de miedos, expectativas y retos. ¿Tu pareja te ha propuesto abrir la relación y no sabes si es para ti? ¿Necesitas un espacio donde hablar de tus inquietudes, miedos o celos? Te ofrezco un acompañamiento específico y sin juicios para analizar tu situación y trabajar aquello que necesites.
+situations:
+  title: ¿En qué situaciones puedo acompañarte?
+  subtitle: Un espacio sin juicios para entender lo que te pasa y cuidar tus vínculos desde tus necesidades.
+  items:
+    - title: Estás explorando una relación abierta o el poliamor
+      text: Quieres comprender mejor qué modelo relacional quieres y cómo encaja con tus necesidades y valores.
+    - title: Quieres comprender mejor tus necesidades y límites
+      text: Te cuesta identificar qué lugar quieres ocupar y qué límites necesitas poner en tus relaciones.
+    - title: Estás atravesando dificultades en una relación no monógama
+      text: Hay situaciones, desencuentros o malestares que necesitas revisar con calma y sin juicios.
+    - title: Experimentas celos o inseguridad
+      text: Quieres entender qué hay detrás de esas emociones y encontrar formas de sostenerlas sin dañarte ni dañar tus vínculos.
+    - title: Necesitas revisar acuerdos relacionales
+      text: Los acuerdos que tenías ya no funcionan o necesitas construir otros que cuiden a todas las personas implicadas.
+    - title: Hay dificultades de comunicación
+      text: Quieres expresar tus necesidades y escuchar las de los demás sin perderte en el intento.
+    - title: Estás viviendo un conflicto o una ruptura
+      text: Necesitas un espacio para atravesar el conflicto o la ruptura con cuidado y respeto.
 topics:
-  title: Qué podemos trabajar
+  title: Aspectos que podemos trabajar
   subtitle: Algunas de las cuestiones que pueden abordarse en terapia.
   items:
-    - title: Poliamor y relaciones abiertas
-      text: Acompañamiento en las particularidades y retos de cada modelo relacional.
-    - title: Exploración de modelos relacionales
-      text: Preguntarte qué tipo de relación quieres y cómo encajarla con tus necesidades y valores.
+    - title: Modelos relacionales
+      text: Exploración de necesidades, deseos y modelos de relación.
     - title: Acuerdos y límites
-      text: Negociar y revisar acuerdos que funcionen para todas las personas implicadas.
+      text: Construcción y revisión de acuerdos, expectativas y necesidades.
     - title: Celos e inseguridad
-      text: Comprender y gestionar los celos y la inseguridad desde un espacio seguro.
-    - title: Comunicación
-      text: Mejorar la comunicación para expresar necesidades y escuchar las de los demás.
-    - title: Conflictos
-      text: Abordar conflictos y desencuentros que generan malestar en tus relaciones.
-    - title: Rupturas
-      text: Acompañar rupturas y transiciones relacionales con cuidado y respeto.
-note:
-  title: Cómo se ofrece el acompañamiento
-  text: El encaje de cada caso y la modalidad de atención se valorarán individualmente. No se presenta este servicio como terapia de pareja salvo que esa modalidad se acuerde y se ofrezca efectivamente.
+      text: Comprensión de las emociones y de los factores que influyen en ellas.
+    - title: Comunicación y conflictos
+      text: Expresión de necesidades, gestión de desacuerdos y comprensión de dinámicas relacionales.
+    - title: Rupturas y cambios
+      text: Acompañamiento en procesos de separación, transición o redefinición de vínculos.
+approach:
+  title: Mi enfoque
+  text: Trabajo desde una mirada que respeta la diversidad relacional y no juzga los modelos de relación.
+  items:
+    - Respeto a la diversidad relacional
+    - Ausencia de juicios sobre los modelos de relación
+    - Atención individualizada
+    - Perspectiva de género
+    - Comprensión de las circunstancias y necesidades de cada persona
+modality:
+  title: Modalidad de atención
+  text: La atención es online y está dirigida a personas adultas. El acompañamiento se ofrece principalmente en sesiones individuales de unos 50 minutos (60 €). También se contempla la sesión conjunta o de grupo de no monogamia, de unos 60 minutos (80 €), cuando se acuerda previamente y el caso lo requiere. No se ofrece terapia de pareja generalista. La idoneidad de la modalidad se valora individualmente en la primera sesión.
+faq:
+  title: Preguntas frecuentes
+  items:
+    - question: ¿Tengo que estar en una relación no monógama para acudir?
+      answer: No. Puedes acudir si estás explorando nuevos modelos relacionales, si te estás replanteando cómo quieres relacionarte o si tienes dudas sobre tus vínculos actuales.
+    - question: ¿Puedo acudir si estoy planteándome abrir mi relación?
+      answer: Sí. Es un buen momento para explorar expectativas, miedos, necesidades y acuerdos posibles antes de tomar una decisión.
+    - question: ¿La terapia está dirigida únicamente a personas poliamorosas?
+      answer: No. La especialización incluye poliamor, relaciones abiertas, anarquía relacional y otras no monogamias, pero no es exclusiva de ninguna etiqueta.
+    - question: ¿Puedo acudir individualmente?
+      answer: Sí. La atención individual es la modalidad principal y no es necesario acudir con tu pareja o con otras personas de tu red relacional.
+    - question: ¿Puedo trabajar celos o inseguridad aunque mi relación sea monógama?
+      answer: Sí. Los celos y la inseguridad pueden trabajarse en cualquier tipo de relación si te generan malestar y quieres comprenderlos.
 cta:
   title: ¿Necesitas un espacio para hablar de tus relaciones?
-  text: Si quieres trabajar estos temas con una profesional formada en relaciones no monógamas, contacta conmigo.
+  text: Escríbeme y cuéntame brevemente tu situación. Contactar no implica compromiso de iniciar terapia y no necesitas tener claras todas las respuestas.
   action:
-    label: Contacto y reserva
+    label: Contacta conmigo
     to: /contacto
 ---

@@ -39,6 +39,14 @@
         </div>
       </div>
     </section>
+
+    <SectionsCta
+      v-if="content.cta"
+      :title="content.cta.title"
+      :text="content.cta.text"
+      :cta="content.cta.action.label"
+      :to="content.cta.action.to"
+    />
   </div>
 </template>
 
