@@ -10,10 +10,11 @@
       tone="cream"
     />
     <SectionsFaqSection v-if="page.faq" v-bind="page.faq" tone="paper" />
-    <SectionsPricing />
+    <SectionsPricing id="tarifas" />
     <SectionsAboutTeaser v-if="page.about" v-bind="page.about" tone="paper" />
     <SectionsCta
       v-if="page.cta"
+      :id="page.cta.id"
       :title="page.cta.title"
       :text="page.cta.text"
       :cta="page.cta.action.label"

@@ -9,6 +9,7 @@ hero:
     label: Reservar una primera sesión
     to: /contacto
 situations:
+  id: situaciones
   title: ¿En qué situaciones puedo acompañarte?
   subtitle: Un espacio sin juicios para entender lo que te pasa y cuidar tus vínculos desde tus necesidades.
   items:
@@ -27,6 +28,7 @@ situations:
     - title: Estás viviendo un conflicto o una ruptura
       text: Necesitas un espacio para atravesar el conflicto o la ruptura con cuidado y respeto.
 topics:
+  id: aspectos-a-trabajar
   title: Aspectos que podemos trabajar
   subtitle: Algunas de las cuestiones que pueden abordarse en terapia.
   items:
@@ -41,6 +43,7 @@ topics:
     - title: Rupturas y cambios
       text: Acompañamiento en procesos de separación, transición o redefinición de vínculos.
 approach:
+  id: mi-enfoque
   title: Mi enfoque
   text: Trabajo desde una mirada que respeta la diversidad relacional y no juzga los modelos de relación.
   items:
@@ -50,9 +53,11 @@ approach:
     - Perspectiva de género
     - Comprensión de las circunstancias y necesidades de cada persona
 modality:
+  id: modalidad-de-atencion
   title: Modalidad de atención
   text: La atención es online y está dirigida a personas adultas. El acompañamiento se ofrece principalmente en sesiones individuales de unos 50 minutos (60 €). También se contempla la sesión conjunta o de grupo de no monogamia, de unos 60 minutos (80 €), cuando se acuerda previamente y el caso lo requiere. No se ofrece terapia de pareja generalista. Los precios indicados son finales y los servicios están exentos de IVA. La idoneidad de la modalidad se valora individualmente en la primera sesión.
 faq:
+  id: preguntas-frecuentes
   title: Preguntas frecuentes
   items:
     - question: ¿Tengo que estar en una relación no monógama para acudir?
@@ -66,6 +71,7 @@ faq:
     - question: ¿Puedo trabajar celos o inseguridad aunque mi relación sea monógama?
       answer: Sí. Los celos y la inseguridad pueden trabajarse en cualquier tipo de relación si te generan malestar y quieres comprenderlos.
 cta:
+  id: hablar-de-tus-relaciones
   title: ¿Necesitas un espacio para hablar de tus relaciones?
   text: Escríbeme y cuéntame brevemente tu situación. Contactar no implica compromiso de iniciar terapia y no necesitas tener claras todas las respuestas.
   action:

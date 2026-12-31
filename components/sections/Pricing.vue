@@ -3,7 +3,7 @@
     <BrandMotifs variant="pricing" />
     <div class="container">
       <div class="section-heading">
-        <h2 class="section-title">Tarifas</h2>
+        <AnchorTitle :id="id" class="section-title">Tarifas</AnchorTitle>
       </div>
 
       <div class="pricing-grid">
@@ -50,6 +50,8 @@
 </template>
 
 <script setup lang="ts">
+withDefaults(defineProps<{ id?: string }>(), { id: undefined });
+
 const { data: pricingSection } = useAsyncData('pricingSection', () =>
   queryCollection('sections').path('/sections/tarifas').first()
 );

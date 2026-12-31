@@ -1,3 +1,6 @@
+@import 'tailwindcss';
+@plugin 'daisyui';
+
 /* ==========================================================================
    Drago Psicología — Design system
    Warm cream base, petrol/ink typography, organic blobs and soft clay cards.
@@ -442,7 +445,7 @@ main > div > :last-child {
 
 /* Buttons & small pieces ------------------------------------------------- */
 
-.btn {
+.app-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -460,55 +463,55 @@ main > div > :last-child {
     color 0.2s ease;
 }
 
-.btn .icon {
+.app-button .icon {
   width: 1.15em;
   height: 1.15em;
 }
 
-.btn--lg {
+.app-button--lg {
   padding: 1.2rem 1.9rem;
   font-size: 1.06rem;
 }
 
-.btn--primary {
+.app-button--primary {
   background: var(--mandarin);
   border-color: var(--mandarin);
   color: var(--ink);
 }
 
-.btn--primary:hover {
+.app-button--primary:hover {
   background: var(--mandarin-deep);
   border-color: var(--mandarin-deep);
 }
 
-.btn--petrol {
+.app-button--petrol {
   background: var(--petrol);
   border-color: var(--petrol);
   color: var(--cream);
 }
 
-.btn--petrol:hover {
+.app-button--petrol:hover {
   background: var(--petrol-deep);
   border-color: var(--petrol-deep);
 }
 
-.btn--outline {
+.app-button--outline {
   background: var(--paper);
   border-color: rgba(40, 103, 120, 0.45);
   color: var(--petrol);
 }
 
-.btn--outline:hover {
+.app-button--outline:hover {
   background: var(--aqua-50);
   border-color: var(--petrol);
 }
 
-.btn--sm {
+.app-button--sm {
   padding: 0.7rem 1.1rem;
   font-size: 0.94rem;
 }
 
-.btn:disabled {
+.app-button:disabled {
   cursor: progress;
   opacity: 0.65;
 }
@@ -1026,12 +1029,12 @@ main > div > :last-child {
 
 /* Breadcrumbs ------------------------------------------------------------ */
 
-.page-hero:has(+ .breadcrumbs),
-.hero:has(+ .breadcrumbs) {
+.page-hero:has(+ .app-breadcrumbs),
+.hero:has(+ .app-breadcrumbs) {
   padding-bottom: clamp(1.5rem, 2.5vw, 2.25rem);
 }
 
-.breadcrumbs {
+.app-breadcrumbs {
   position: relative;
   z-index: 1;
   width: 100%;
@@ -1042,8 +1045,8 @@ main > div > :last-child {
   line-height: 1.4;
 }
 
-.breadcrumbs + .section,
-.breadcrumbs + .pricing-section {
+.app-breadcrumbs + .section,
+.app-breadcrumbs + .pricing-section {
   padding-top: clamp(1rem, 2vw, 1.5rem);
 }
 
@@ -1175,17 +1178,17 @@ main > div > :last-child {
   color: var(--ink);
 }
 
-.service-card .btn {
+.service-card .app-button {
   align-self: flex-start;
 }
 
-.service-card--pink .btn--outline {
+.service-card--pink .app-button--outline {
   border-color: rgba(41, 61, 73, 0.4);
   background: rgba(255, 255, 255, 0.72);
   color: var(--ink);
 }
 
-.service-card--pink .btn--outline:hover {
+.service-card--pink .app-button--outline:hover {
   border-color: var(--ink);
   background: var(--paper);
 }
@@ -1352,11 +1355,28 @@ main > div > :last-child {
   padding: 0.75rem 0.95rem;
   border: 1.5px solid var(--line-strong);
   border-radius: var(--radius-sm);
-  background: #fffcf8;
+  background-color: #fffcf8;
   color: var(--ink);
   font-size: max(1rem, 1em);
   line-height: 1.4;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field select.select {
+  padding-right: 2.5rem;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--petrol) 50%),
+    linear-gradient(135deg, var(--petrol) 50%, transparent 50%);
+}
+
+.field select.select:open {
+  background-image:
+    linear-gradient(135deg, transparent 50%, var(--petrol) 50%),
+    linear-gradient(45deg, var(--petrol) 50%, transparent 50%);
+}
+
+.field select.select:focus {
+  outline: none;
 }
 
 .field textarea {
@@ -1392,7 +1412,7 @@ main > div > :last-child {
 
 .checkbox-field {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 0.65rem;
   color: var(--ink);
   font-size: 0.92rem;
@@ -1400,12 +1420,17 @@ main > div > :last-child {
   cursor: pointer;
 }
 
-.checkbox-field input {
+.checkbox-field .checkbox {
+  --input-color: var(--petrol);
   flex: 0 0 auto;
-  width: 1.25rem;
-  height: 1.25rem;
-  margin-top: 0.1rem;
-  accent-color: var(--petrol);
+  border-color: var(--line-strong);
+  background-color: var(--cream);
+  color: var(--cream);
+}
+
+.checkbox-field .checkbox:checked {
+  border-color: var(--petrol);
+  background-color: var(--petrol);
 }
 
 .checkbox-field a {
@@ -1906,11 +1931,7 @@ a.contact-info-card:hover {
 /* CTA band --------------------------------------------------------------- */
 
 .cta-band {
-  padding-block: 0 var(--section-y);
-}
-
-.pricing-section:has(+ .cta-band) {
-  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  padding-block: var(--section-y);
 }
 
 .cta-band__panel {
@@ -1922,8 +1943,7 @@ a.contact-info-card:hover {
   gap: 1.75rem 2.5rem;
   overflow: hidden;
   padding: clamp(1.5rem, 4vw, 4rem);
-  border-radius: clamp(2rem, 5vw, 3.5rem) clamp(2.75rem, 7vw, 5.5rem)
-    clamp(2rem, 5vw, 3.5rem) clamp(2.25rem, 5.5vw, 4.25rem);
+  border-radius: clamp(2rem, 5vw, 3.5rem);
   background: var(--mandarin-soft);
   color: var(--ink);
 }

@@ -26,13 +26,15 @@
       >
         {{ page.title }}
       </NuxtLink>
-      <NuxtLink
+      <AppButton
         to="/contacto"
-        class="btn btn--primary btn--sm header-cta"
+        variant="primary"
+        size="sm"
+        class="header-cta"
         :aria-current="isCurrent('/contacto') ? 'page' : undefined"
       >
         Contacta conmigo
-      </NuxtLink>
+      </AppButton>
     </nav>
 
     <button

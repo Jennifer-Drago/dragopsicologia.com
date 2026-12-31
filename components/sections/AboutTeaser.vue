@@ -15,20 +15,21 @@
             decoding="async"
           >
           <div class="about-teaser__heading">
-            <h2 class="section-title">{{ title }}</h2>
+            <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
             <p class="about-name">{{ name }}</p>
           </div>
         </div>
         <div v-if="text" class="about-copy">
           <p>{{ text }}</p>
         </div>
-        <NuxtLink
+        <AppButton
           v-if="action"
           :to="action.to"
-          class="btn btn--outline about-teaser__action"
+          variant="outline"
+          class="about-teaser__action"
         >
           {{ action.label }}
-        </NuxtLink>
+        </AppButton>
       </article>
     </div>
   </section>
@@ -39,6 +40,7 @@ type Action = { label: string; to: string };
 
 withDefaults(
   defineProps<{
+    id?: string;
     title: string;
     name?: string;
     text?: string;
@@ -46,6 +48,7 @@ withDefaults(
     tone?: 'paper' | 'cream' | 'aqua';
   }>(),
   {
+    id: undefined,
     name: 'Jennifer Drago',
     text: '',
     action: undefined,

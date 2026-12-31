@@ -11,16 +11,16 @@
         </h1>
         <p v-if="subtitle" class="page-lead">{{ subtitle }}</p>
         <div v-if="cta || secondaryCta" class="hero-actions">
-          <NuxtLink v-if="cta" :to="cta.to" class="btn btn--primary">
+          <AppButton v-if="cta" :to="cta.to" variant="primary">
             {{ cta.label }}
-          </NuxtLink>
-          <NuxtLink
+          </AppButton>
+          <AppButton
             v-if="secondaryCta"
             :to="secondaryCta.to"
-            class="btn btn--outline"
+            variant="outline"
           >
             {{ secondaryCta.label }}
-          </NuxtLink>
+          </AppButton>
         </div>
       </div>
     </div>

@@ -39,18 +39,19 @@
         >
       </div>
 
-      <div class="field">
-        <label :for="`${uid}-reason`">{{ reasonLabel }} (opcional)</label>
-        <select :id="`${uid}-reason`" name="reason">
-          <option value="">Prefiero no indicarlo</option>
-          <option value="Mujeres y cambio vital">Mujeres y cambio vital</option>
-          <option value="Terapia online">Terapia online</option>
-          <option value="Relaciones y no monogamias">
-            Relaciones y no monogamias
-          </option>
-          <option value="No lo sé todavía">No lo sé todavía</option>
-        </select>
-      </div>
+      <AppSelect
+        :id="`${uid}-reason`"
+        :label="`${reasonLabel} (opcional)`"
+        name="reason"
+      >
+        <option value="">Prefiero no indicarlo</option>
+        <option value="Mujeres y cambio vital">Mujeres y cambio vital</option>
+        <option value="Terapia online">Terapia online</option>
+        <option value="Relaciones y no monogamias">
+          Relaciones y no monogamias
+        </option>
+        <option value="No lo sé todavía">No lo sé todavía</option>
+      </AppSelect>
 
       <div class="field">
         <label :for="`${uid}-message`">Tu mensaje (opcional)</label>
@@ -62,20 +63,14 @@
         />
       </div>
 
-      <label class="checkbox-field" :for="`${uid}-privacy`">
-        <input
-          :id="`${uid}-privacy`"
-          type="checkbox"
-          name="privacy"
-          required
-        >
-        <span>
-          He leído la
-          <NuxtLink to="/politica-de-privacidad" @click.stop>política de privacidad</NuxtLink>
-          y acepto que Drago Psicología trate mis datos para responder a mi
-          consulta.
-        </span>
-      </label>
+      <AppCheckbox :id="`${uid}-privacy`" name="privacy" required>
+        He leído la
+        <NuxtLink to="/politica-de-privacidad" @click.stop>
+          política de privacidad
+        </NuxtLink>
+        y acepto que Drago Psicología trate mis datos para responder a mi
+        consulta.
+      </AppCheckbox>
       <p class="privacy-hint">
         Responsable: Jennifer Drago Gómez. Finalidad: responder a tu solicitud.
         Base jurídica: tu consentimiento y, en su caso, medidas precontractuales.
@@ -90,14 +85,15 @@
 
       <div :key="captchaId" class="cf-turnstile" :data-sitekey="siteKey" />
 
-      <button
+      <AppButton
         type="submit"
-        class="btn btn--primary form-submit"
+        variant="primary"
+        class="form-submit"
         :disabled="isSubmitting"
         :aria-busy="isSubmitting"
       >
         Enviar
-      </button>
+      </AppButton>
     </form>
 
     <p v-if="errorsInForm" class="form-error" role="alert">

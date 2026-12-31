@@ -3,7 +3,7 @@
     <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <div class="section-heading">
-        <h2 class="section-title">{{ title }}</h2>
+        <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
         <p v-if="text" class="section-lead">{{ text }}</p>
       </div>
       <ul v-if="items?.length" class="text-section__list">
@@ -12,13 +12,14 @@
       <div v-if="$slots.default" class="prose">
         <slot />
       </div>
-      <NuxtLink
+      <AppButton
         v-if="action"
         :to="action.to"
-        class="btn btn--outline text-section__action"
+        variant="outline"
+        class="text-section__action"
       >
         {{ action.label }}
-      </NuxtLink>
+      </AppButton>
     </div>
   </section>
 </template>
@@ -28,6 +29,7 @@ type Action = { label: string; to: string };
 
 withDefaults(
   defineProps<{
+    id?: string;
     title: string;
     text?: string;
     items?: string[];
@@ -35,6 +37,7 @@ withDefaults(
     tone?: 'paper' | 'cream' | 'aqua';
   }>(),
   {
+    id: undefined,
     text: '',
     items: undefined,
     action: undefined,

@@ -3,11 +3,11 @@
     <div class="container">
       <div class="cta-band__panel">
         <div class="cta-band__copy">
-          <h2 class="cta-band__title">{{ title }}</h2>
+          <AnchorTitle :id="id" class="cta-band__title">{{ title }}</AnchorTitle>
           <p class="cta-band__text">{{ text }}</p>
         </div>
         <div class="cta-band__actions">
-          <NuxtLink :to="to" class="btn btn--petrol">{{ cta }}</NuxtLink>
+          <AppButton :to="to" variant="petrol">{{ cta }}</AppButton>
         </div>
         <OrganicBlob
           class="cta-band__blob cta-band__blob--turquoise"
@@ -22,12 +22,14 @@
 <script setup lang="ts">
 withDefaults(
   defineProps<{
+    id?: string;
     title?: string;
     text?: string;
     cta?: string;
     to?: string;
   }>(),
   {
+    id: undefined,
     title: 'Estoy aquí para ayudarte.',
     text: 'Contacta conmigo y emprendamos junt@s el camino hacia tu bienestar.',
     cta: 'Contacta conmigo',
