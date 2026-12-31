@@ -9,6 +9,7 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    '/tarifas': { redirect: '/terapia-online' },
     '/servicios': { redirect: '/terapia-online' },
     '/servicios/**': { redirect: '/terapia-online' },
   },

@@ -1429,10 +1429,6 @@ main > div > :last-child {
   background: var(--cream);
 }
 
-.pricing-section--page {
-  padding-top: calc(var(--section-y) + var(--header-total));
-}
-
 .pricing-section > .container {
   position: relative;
   z-index: 1;

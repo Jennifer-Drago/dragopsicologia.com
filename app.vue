@@ -19,7 +19,6 @@ const OG_ROUTES = new Set([
   '/relaciones-y-no-monogamias',
   '/sobremi',
   '/contacto',
-  '/tarifas',
   '/aviso-legal',
   '/politica-de-cookies',
   '/politica-de-privacidad',

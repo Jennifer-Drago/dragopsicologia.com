@@ -4,3 +4,4 @@
 /servicios                /terapia-online
 /servicios/*              /terapia-online
 /servicios-copy           /terapia-online
+/tarifas                  /terapia-online
