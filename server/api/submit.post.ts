@@ -10,20 +10,40 @@ export default defineEventHandler(async (event) => {
 
     // FormData to JSON
     const {
-      name,
-      email,
+      name: rawName,
+      email: rawEmail,
       reason,
-      message,
+      message: rawMessage,
+      privacy,
       'cf-turnstile-response': turnstileToken,
     } = Object.fromEntries(body);
 
-    const token = String(turnstileToken);
+    const name = rawName?.toString().trim() ?? '';
+    const email = rawEmail?.toString().trim() ?? '';
+    const message = rawMessage?.toString() ?? '';
+
+    if (
+      !name ||
+      name.length > 256 ||
+      !email ||
+      email.length > 256 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+      message.length > 5000 ||
+      privacy?.toString() !== 'on'
+    ) {
+      return new Response('Invalid Form', { status: 400 });
+    }
+
+    const token = turnstileToken?.toString() ?? '';
 
     // Validate the token by calling the "/siteverify" API endpoint.
     const { validationApiResponse } = await validateCaptcha(event, token);
 
     // If the token is invalid, return a 422 status code
-    if (!('success' in validationApiResponse)) {
+    if (
+      !('success' in validationApiResponse) ||
+      validationApiResponse.success !== true
+    ) {
       console.log('Validation failed');
       return new Response('Validation Error', {
         status: 422,
@@ -33,10 +53,10 @@ export default defineEventHandler(async (event) => {
 
     // If the token is valid, send the email
     const mail = {
-      name: name?.toString() ?? '',
-      email: email?.toString() ?? '',
+      name,
+      email,
       reason: reason?.toString() ?? '',
-      message: message?.toString() ?? '',
+      message,
     };
 
     try {

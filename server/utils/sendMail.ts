@@ -23,7 +23,7 @@ export const sendMail = async ({
   mail: MailInfoFromForm;
   event: H3Event<EventHandlerRequest>;
 }) => {
-  const { email: configEmail } = useAppConfig();
+  const { email: configEmail, globalConfig } = useAppConfig();
   const runtimeConfig = useRuntimeConfig(event);
 
   // https://resend.com/docs/api-reference/emails/send-email
@@ -32,7 +32,7 @@ export const sendMail = async ({
     headers: { Authorization: `Bearer ${runtimeConfig.resend.apiKey}` },
     body: {
       from: `${configEmail.sender.name} <${configEmail.sender.email}>`,
-      to: ['dragopsicologia@gmail.com'],
+      to: [globalConfig.mail],
       reply_to: mail.email,
       subject: configEmail.subjectTemplate.replace('{{name}}', mail.name),
       html: `

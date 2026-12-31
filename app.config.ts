@@ -4,7 +4,7 @@ export default defineAppConfig({
   },
   globalConfig: {
     tel: '634 58 67 24',
-    mail: 'dragopsicologia@gmail.com',
+    mail: 'contacto@dragopsicologia.com',
     address: 'La Puebla de Castro, Huesca',
     addressLocality: 'La Puebla de Castro',
     addressRegion: 'Huesca',

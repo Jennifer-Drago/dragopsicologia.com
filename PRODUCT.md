@@ -38,15 +38,15 @@ The client brief `Documento maestro de estructura y arquitectura web` (v1.0, Dec
   - Relaciones y no monogamias: hero, situations, aspects to work on, approach, modality of care, FAQ and final CTA.
   - Sobre mí: hero without greeting (`Soy Jennifer Drago`), presentation, training and accreditation, professional experience, how psychology is understood, how therapy is practised and final CTA.
   - Contacto y reserva: hero introduction, contact form, WhatsApp/email contact cards and "Qué ocurre después" section including the non-urgent channel notice.
-- Current content is authored from the client brief and includes draft copy where the brief provides an idea but no final wording. Draft placeholders requiring client confirmation include: professional collegiate number and postgraduate training details, payment/cancellation specifics, response-time wording, named video-call provider and legal review.
+- Current content is authored from the client brief and includes draft copy where the brief provides an idea but no final wording. Draft placeholders requiring client confirmation include: full postal address, official health qualification, professional collegiate number and postgraduate training details, RAPS/centre authorisation data, payment/cancellation/withdrawal specifics, response-time wording, named video-call provider, complaint-sheet procedure and legal review.
 - Do not invent testimonials, clinical claims, outcomes, pricing or credentials.
 - Current routes: `/` (home), `/mujeres-y-cambio-vital`, `/terapia-online`, `/relaciones-y-no-monogamias`, `/sobremi`, `/contacto`, `/gracias`, `/aviso-legal`, `/politica-de-cookies`, `/politica-de-privacidad`, plus 404. Legacy `/servicios` routes and `/tarifas` redirect to `/terapia-online`.
 - Header navigation: Inicio, Mujeres y cambio vital, Terapia online, Relaciones y no monogamias, Sobre mí, Contacto y reserva; header CTA "Contacta conmigo".
 - Existing contact form fields, Turnstile widget and `/api/submit` behaviour must keep working. The form now includes an optional service-of-interest field and an optional message.
 - Per-page content schema lives in `content.config.ts`; new reusable content blocks include text lists, card sub-lists and numbered steps, FAQ accordions and an about teaser.
 - Per-page SEO metadata (`usePageSeo`), per-page JSON-LD graph (`WebSite`, `ProfessionalService`, `Person`, `WebPage`/`AboutPage`/`ContactPage`, `Service`, `FAQPage`), `robots.txt`, `sitemap.xml` (excludes `/gracias`), per-page Open Graph images generated with satori/sharp (`scripts/generate-og-images.mjs`), and breadcrumbs with `BreadcrumbList` JSON-LD must be preserved. Run `pnpm og` after changing page titles/heroes.
-- Fees content: individual online session 60 € (approx. 50 min); couple/non-monogamy group online session 80 € (approx. 60 min); "what's included" pricing snippet rendered inside `/terapia-online`.
-- Legal content in `content/aviso-legal.md`, `content/politica-de-privacidad.md` and `content/politica-de-cookies.md` was expanded as a thorough draft (LSSI-CE identification, RGPD/LOPDGDD purposes, bases, retention, processors, rights, AEPD, security, cookies/Turnstile) but still requires qualified legal review before publication. Do not treat it as legal advice or invent compliance claims.
+- Fees content: individual online session 60 € (approx. 50 min); joint/group non-monogamy online session 80 € (approx. 60 min); prices are final and VAT-exempt (psychological care); "what's included" pricing snippet rendered inside `/terapia-online`.
+- Legal content in `content/aviso-legal.md`, `content/politica-de-privacidad.md` and `content/politica-de-cookies.md` was audited on 31 December 2026 against LSSI-CE, RGPD/LOPDGDD, TRLGDCU, RD 1907/1996 and Aragón rules; the full legal audit is kept in the private internal Obsidian vault, not in this public repo. The drafts are improved but not launch-ready: blocking TODOs include Aragón RAPS advertising authorisation, missing professional/collegiate/address data, consumer contracting/withdrawal terms and complaint-sheet procedure. Public email is `contacto@dragopsicologia.com`; remaining mail verification is the destination mailbox provider/DPA behind Cloudflare Email Routing. Do not treat the audit as legal advice or invent compliance claims.
 - Stack: Nuxt 4 + Nuxt Content v3, Nuxt Studio, deployed on Cloudflare Workers.
 
 ## Brand Commitments
@@ -67,7 +67,8 @@ The client brief `Documento maestro de estructura y arquitectura web` (v1.0, Dec
 - Site copy in `content/` for home, mujeres-y-cambio-vital, terapia-online, relaciones-y-no-monogamias, sobremi, contacto, gracias and legal pages; reusable pricing snippet in `content/sections/tarifas.md`.
 - Professional portrait and service images in `assets/img/`; brand logo `assets/img/62aa145b82827a6d64c6b7e6_marca_basica_horizontal.svg`; favicons in `public/img/favicon/`; generated OG images in `public/img/og/`.
 - Real fees and credentials in `content/`; no testimonials, outcome data or booking calendar currently on the site.
-- Pending real data: collegiate number, postgraduate training details, concrete payment/cancellation terms, response-time commitment, video-call provider and final legal/compliance review.
+- Pending real data: full postal address, official health qualification, collegiate number, postgraduate training details, RAPS/centre authorisation data, concrete payment/cancellation/withdrawal terms, response-time commitment, video-call provider, complaint-sheet procedure and final legal/compliance sign-off.
+- Legal audit report: private internal Obsidian vault note (findings, official sources, client TODOs and applied form/privacy/cookie fixes); removed from the public repo on 31 December 2026.
 
 ## Product Principles
 
