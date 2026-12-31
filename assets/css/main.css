@@ -554,6 +554,19 @@ main > div > :last-child {
   gap: 0.5rem;
 }
 
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.contact-icon {
+  flex: 0 0 auto;
+  width: 1.15rem;
+  height: 1.15rem;
+  color: currentColor;
+}
+
 .contact-link {
   color: var(--petrol);
   font-weight: 600;

@@ -5,8 +5,8 @@ export default defineAppConfig({
   globalConfig: {
     tel: '634 58 67 24',
     mail: 'dragopsicologia@gmail.com',
-    address: 'Calle Narcís Monturiol 25, Cubelles (Barcelona)',
-    siteUrl: 'https://www.dragopsicologia.com/',
+    address: 'La Puebla de Castro, Huesca',
+    siteUrl: 'https://dragopsicologia.com/',
     cif: '46968604M',
     name: 'Jennifer Drago Gómez',
   },
