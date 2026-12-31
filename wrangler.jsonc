@@ -44,6 +44,11 @@
    * Docs: https://developers.cloudflare.com/workers/previews/configuration/
    */
   "previews": {
+    // Studio edits from Previews commit to the integration branch, not main.
+    "vars": {
+      "NUXT_STUDIO_REPOSITORY_BRANCH": "staging",
+      "NUXT_PUBLIC_STUDIO_REPOSITORY_BRANCH": "staging",
+    },
     "d1_databases": [
       {
         "binding": "D1",
