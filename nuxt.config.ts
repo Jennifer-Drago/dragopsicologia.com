@@ -128,7 +128,7 @@ export default defineNuxtConfig({
   },
   // Nuxt Studio — in-app CMS at /admin. Editors log in with GitHub and
   // commits land on the repo below; Cloudflare rebuilds on push.
-  // Credentials come from env STUDIO_GITHUB_CLIENT_ID / STUDIO_GITHUB_CLIENT_SECRET.
+  // Credentials come from env NUXT_STUDIO_AUTH_GITHUB_CLIENT_ID / NUXT_STUDIO_AUTH_GITHUB_CLIENT_SECRET.
   studio: {
     route: '/admin',
     repository: {
