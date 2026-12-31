@@ -22,13 +22,14 @@
         <div v-if="text" class="about-copy">
           <p>{{ text }}</p>
         </div>
-        <NuxtLink
+        <AppButton
           v-if="action"
           :to="action.to"
-          class="btn btn--outline about-teaser__action"
+          variant="outline"
+          class="about-teaser__action"
         >
           {{ action.label }}
-        </NuxtLink>
+        </AppButton>
       </article>
     </div>
   </section>

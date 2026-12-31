@@ -10,11 +10,16 @@
         <details
           v-for="(item, index) in items"
           :key="index"
-          class="faq-item"
+          class="collapse faq-item bg-base-100 border border-base-300"
           :class="faqTones[index % faqTones.length]"
+          :name="accordionName"
         >
-          <summary class="faq-question">{{ item.question }}</summary>
-          <p class="faq-answer">{{ item.answer }}</p>
+          <summary class="collapse-title font-semibold faq-question">
+            {{ item.question }}
+          </summary>
+          <div class="collapse-content text-sm faq-answer">
+            <p>{{ item.answer }}</p>
+          </div>
         </details>
       </div>
     </div>
@@ -23,6 +28,7 @@
 
 <script setup lang="ts">
 const faqTones = ['', 'faq-item--pink', 'faq-item--aqua'] as const;
+const accordionName = useId();
 
 withDefaults(
   defineProps<{
@@ -46,7 +52,6 @@ withDefaults(
 }
 
 .faq-item {
-  padding: 1.15rem 1.35rem;
   border: 1px solid rgba(41, 61, 73, 0.08);
   border-radius: var(--radius-md);
   background: var(--card);
@@ -66,6 +71,7 @@ withDefaults(
   align-items: flex-start;
   justify-content: space-between;
   gap: 1rem;
+  padding: 1.15rem 1.35rem;
   color: var(--petrol);
   font-weight: 600;
   line-height: 1.45;
@@ -91,9 +97,13 @@ withDefaults(
 }
 
 .faq-answer {
-  margin-top: 0.75rem;
+  padding-inline: 1.35rem;
   color: var(--ink-soft);
   font-size: 0.98rem;
   line-height: 1.65;
+}
+
+.faq-answer p {
+  margin: 0;
 }
 </style>

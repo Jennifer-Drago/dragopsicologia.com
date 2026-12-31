@@ -12,13 +12,14 @@
       <div v-if="$slots.default" class="prose">
         <slot />
       </div>
-      <NuxtLink
+      <AppButton
         v-if="action"
         :to="action.to"
-        class="btn btn--outline text-section__action"
+        variant="outline"
+        class="text-section__action"
       >
         {{ action.label }}
-      </NuxtLink>
+      </AppButton>
     </div>
   </section>
 </template>

@@ -7,7 +7,7 @@
           <p class="cta-band__text">{{ text }}</p>
         </div>
         <div class="cta-band__actions">
-          <NuxtLink :to="to" class="btn btn--petrol">{{ cta }}</NuxtLink>
+          <AppButton :to="to" variant="petrol">{{ cta }}</AppButton>
         </div>
         <OrganicBlob
           class="cta-band__blob cta-band__blob--turquoise"

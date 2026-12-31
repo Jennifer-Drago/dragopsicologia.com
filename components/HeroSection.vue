@@ -24,9 +24,9 @@
         </h1>
         <p v-if="subtitle" class="hero-subtitle">{{ subtitle }}</p>
         <div class="hero-actions">
-          <NuxtLink :to="ctaTo" class="btn btn--primary btn--lg">
+          <AppButton :to="ctaTo" variant="primary" size="lg">
             {{ cta }}
-          </NuxtLink>
+          </AppButton>
           <ContactLinks v-if="showContact" />
         </div>
       </div>

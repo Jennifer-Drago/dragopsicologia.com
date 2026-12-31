@@ -39,18 +39,19 @@
         >
       </div>
 
-      <div class="field">
-        <label :for="`${uid}-reason`">{{ reasonLabel }} (opcional)</label>
-        <select :id="`${uid}-reason`" name="reason">
-          <option value="">Prefiero no indicarlo</option>
-          <option value="Mujeres y cambio vital">Mujeres y cambio vital</option>
-          <option value="Terapia online">Terapia online</option>
-          <option value="Relaciones y no monogamias">
-            Relaciones y no monogamias
-          </option>
-          <option value="No lo sé todavía">No lo sé todavía</option>
-        </select>
-      </div>
+      <AppSelect
+        :id="`${uid}-reason`"
+        :label="`${reasonLabel} (opcional)`"
+        name="reason"
+      >
+        <option value="">Prefiero no indicarlo</option>
+        <option value="Mujeres y cambio vital">Mujeres y cambio vital</option>
+        <option value="Terapia online">Terapia online</option>
+        <option value="Relaciones y no monogamias">
+          Relaciones y no monogamias
+        </option>
+        <option value="No lo sé todavía">No lo sé todavía</option>
+      </AppSelect>
 
       <div class="field">
         <label :for="`${uid}-message`">Tu mensaje (opcional)</label>
@@ -62,29 +63,24 @@
         />
       </div>
 
-      <label class="checkbox-field" :for="`${uid}-privacy`">
-        <input
-          :id="`${uid}-privacy`"
-          type="checkbox"
-          name="checkbox"
-          required
-        >
-        <span>
-          He leído y acepto la
-          <NuxtLink to="/politica-de-privacidad" @click.stop>política de privacidad</NuxtLink>
-        </span>
-      </label>
+      <AppCheckbox :id="`${uid}-privacy`" name="checkbox" required>
+        He leído y acepto la
+        <NuxtLink to="/politica-de-privacidad" @click.stop>
+          política de privacidad
+        </NuxtLink>
+      </AppCheckbox>
 
       <div :key="captchaId" class="cf-turnstile" :data-sitekey="siteKey" />
 
-      <button
+      <AppButton
         type="submit"
-        class="btn btn--primary form-submit"
+        variant="primary"
+        class="form-submit"
         :disabled="isSubmitting"
         :aria-busy="isSubmitting"
       >
         Enviar
-      </button>
+      </AppButton>
     </form>
 
     <p v-if="errorsInForm" class="form-error" role="alert">

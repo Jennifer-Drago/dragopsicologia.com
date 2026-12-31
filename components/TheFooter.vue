@@ -4,9 +4,9 @@
     <div class="container footer-inner">
       <div class="footer-cta">
         <h2 class="footer-cta-title">Reserva tu sesión</h2>
-        <NuxtLink to="/contacto" class="btn btn--primary">
+        <AppButton to="/contacto" variant="primary">
           Contacta conmigo
-        </NuxtLink>
+        </AppButton>
       </div>
 
       <div class="footer-top">

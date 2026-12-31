@@ -1,7 +1,7 @@
 <template>
   <nav
     v-if="crumbs.length > 1"
-    class="breadcrumbs"
+    class="app-breadcrumbs"
     aria-label="Migas de pan"
   >
     <ol class="breadcrumbs-list">

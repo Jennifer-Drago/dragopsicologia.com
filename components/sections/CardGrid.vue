@@ -73,6 +73,11 @@ withDefaults(
   font-weight: 700;
 }
 
+.service-card--aqua .service-step {
+  background: var(--pink);
+  color: var(--ink);
+}
+
 .service-sublist {
   display: grid;
   gap: 0.3rem;
