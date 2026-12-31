@@ -26,7 +26,7 @@
             </span>
           </NuxtLink>
           <p class="footer-tagline">Psicóloga online</p>
-          <ContactLinks vertical class="footer-contact" />
+          <ContactLinks vertical icons class="footer-contact" />
         </div>
 
         <nav class="footer-nav" aria-label="Navegación del pie">
