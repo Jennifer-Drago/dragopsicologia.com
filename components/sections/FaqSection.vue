@@ -1,12 +1,18 @@
 <template>
   <section class="section" :class="`section--${tone}`">
+    <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <div class="section-heading">
         <h2 class="section-title">{{ title }}</h2>
         <p v-if="subtitle" class="section-lead">{{ subtitle }}</p>
       </div>
       <div class="faq-list">
-        <details v-for="(item, index) in items" :key="index" class="faq-item">
+        <details
+          v-for="(item, index) in items"
+          :key="index"
+          class="faq-item"
+          :class="faqTones[index % faqTones.length]"
+        >
           <summary class="faq-question">{{ item.question }}</summary>
           <p class="faq-answer">{{ item.answer }}</p>
         </details>
@@ -16,6 +22,8 @@
 </template>
 
 <script setup lang="ts">
+const faqTones = ['', 'faq-item--pink', 'faq-item--aqua'] as const;
+
 withDefaults(
   defineProps<{
     title: string;
@@ -43,6 +51,14 @@ withDefaults(
   border-radius: var(--radius-md);
   background: var(--card);
   box-shadow: var(--shadow-card);
+}
+
+.faq-item--pink {
+  background: var(--pink-soft);
+}
+
+.faq-item--aqua {
+  background: var(--aqua-100);
 }
 
 .faq-question {

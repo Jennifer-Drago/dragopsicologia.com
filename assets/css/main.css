@@ -332,6 +332,49 @@ main > div > :last-child {
   opacity: 0.45;
 }
 
+/* Content section motifs */
+.section-motifs--section-paper .motif--pink {
+  top: 1.5rem;
+  right: -2rem;
+  width: clamp(6rem, 12vw, 10rem);
+  opacity: 0.32;
+}
+
+.section-motifs--section-paper .motif--turquoise {
+  bottom: -3rem;
+  left: -4rem;
+  width: clamp(9rem, 17vw, 14rem);
+  opacity: 0.22;
+}
+
+.section-motifs--section-cream .motif--turquoise {
+  top: 1.5rem;
+  left: -3rem;
+  width: clamp(7rem, 13vw, 11rem);
+  opacity: 0.2;
+}
+
+.section-motifs--section-cream .motif--pink {
+  right: -3rem;
+  bottom: -2.5rem;
+  width: clamp(9rem, 16vw, 13rem);
+  opacity: 0.32;
+}
+
+.section-motifs--section-aqua .motif--pink {
+  top: -2rem;
+  right: -3rem;
+  width: clamp(7rem, 13vw, 11rem);
+  opacity: 0.45;
+}
+
+.section-motifs--section-aqua .motif--sand {
+  bottom: -2rem;
+  left: -3rem;
+  width: clamp(8rem, 14vw, 12rem);
+  opacity: 0.5;
+}
+
 /* Appointment motifs */
 .section-motifs--appointment .motif--aqua {
   top: 1.5rem;

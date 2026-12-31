@@ -44,6 +44,21 @@
       <OrganicBlob class="motif motif--sand" :variant="4" />
     </template>
 
+    <template v-else-if="variant === 'section-paper'">
+      <OrganicBlob class="motif motif--pink" :variant="1" />
+      <OrganicBlob class="motif motif--turquoise" :variant="4" />
+    </template>
+
+    <template v-else-if="variant === 'section-cream'">
+      <OrganicBlob class="motif motif--turquoise" :variant="2" />
+      <OrganicBlob class="motif motif--pink" :variant="3" />
+    </template>
+
+    <template v-else-if="variant === 'section-aqua'">
+      <OrganicBlob class="motif motif--pink" :variant="2" />
+      <OrganicBlob class="motif motif--sand" :variant="4" />
+    </template>
+
     <template v-else-if="variant === 'appointment'">
       <OrganicBlob class="motif motif--aqua" :variant="3" />
       <OrganicBlob class="motif motif--sand-soft" :variant="2" />
@@ -66,6 +81,15 @@
 
 <script setup lang="ts">
 defineProps<{
-  variant: 'page' | 'service' | 'appointment' | 'pricing' | 'footer' | 'error';
+  variant:
+    | 'page'
+    | 'service'
+    | 'section-paper'
+    | 'section-cream'
+    | 'section-aqua'
+    | 'appointment'
+    | 'pricing'
+    | 'footer'
+    | 'error';
 }>();
 </script>
