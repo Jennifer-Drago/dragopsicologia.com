@@ -18,7 +18,10 @@
 
     <section class="section contact-section">
       <div class="container contact-grid">
-        <ServicesTheForm :title="contactContent?.formTitle || 'Contáctame'" />
+        <ServicesTheForm
+          :title="contactContent?.formTitle || 'Contáctame'"
+          :reason-label="contactContent?.reasonLabel"
+        />
 
         <div class="contact-info">
           <div class="contact-info-card">
@@ -46,6 +49,12 @@
         </div>
       </div>
     </section>
+
+    <SectionsTextSection
+      v-if="contactContent?.afterContact"
+      v-bind="contactContent.afterContact"
+      tone="cream"
+    />
   </div>
 </template>
 

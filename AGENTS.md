@@ -19,11 +19,15 @@ Guidelines for agents working in this repository. Keep changes scoped and follow
 
 ## Current migration scope
 
-- Already on `staging` (do not reopen): dependency upgrade; redesign (cream/petrol brand, Manrope + Cormorant Garamond via `@nuxt/fonts`, `andrsrxn` icons via `@nuxt/icon`, `design.md`); new information architecture and section pages; per-page Open Graph images (`satori`/`sharp`); per-page SEO metadata/canonical/OG/Twitter fields, `sitemap.xml`, `/gracias` noindex; breadcrumbs with `BreadcrumbList` JSON-LD.
+- Already on `staging` (do not reopen): dependency upgrade; redesign (cream/petrol brand, Manrope + Cormorant Garamond via `@nuxt/fonts`, `andrsrxn` icons via `@nuxt/icon`, `design.md`); original new information architecture and section pages; per-page Open Graph images (`satori`/`sharp`); per-page SEO metadata/canonical/OG/Twitter fields, `sitemap.xml`, `/gracias` noindex; breadcrumbs with `BreadcrumbList` JSON-LD; tracked `AGENTS.md`/`PRODUCT.md`/`design.md` documentation.
+- Content source of truth: client brief `Documento maestro de estructura y arquitectura web` (v1.0, December 2026). `PRODUCT.md` records product context; `design.md` records visual/UX guidance. Current content update branch `feat/update-ia-content` (based on `origin/staging` `85d867e`) realigns IA and page copy with that brief, expands the legal drafts and fixes the Sobre mí page; keep it based on latest `origin/staging`.
+- Content is edited in Nuxt Studio and stored in `content/*.md`; frontmatter fields must stay declared in `content.config.ts` or Nuxt Content strips them. Reusable blocks include `TextSection` (text + list + action), `CardGrid` (cards with optional sub-items, numbering and 2/3 columns), `FaqSection`, `AboutTeaser`, hero/page hero, pricing and CTA.
+- Draft content needing client confirmation before release: collegiate number and postgraduate training details on Sobre mí; concrete payment/cancellation terms and response-time wording; named video-call provider; final legal/compliance review. Do not invent credentials, clinical claims, outcomes or prices.
+- Legal pages (`aviso-legal`, `politica-de-privacidad`, `politica-de-cookies`) contain a thorough draft aligned with LSSI-CE/RGPD/LOPDGDD and the actual processors (Cloudflare/Turnstile, Resend, Gmail, WhatsApp/Meta, video-call provider), but still require qualified legal review before publication. Do not invent compliance claims.
 - Remaining workstreams: JSON-LD beyond breadcrumbs; navigation/internal links and sitemap/robots/canonical audit; legal compliance audit and any missing legal pages; final responsive/accessibility/Studio smoke checks and release gate.
 - Future dependency bumps stay minimal: only changes required by newer versions, document compatibility fixes, leave editorial content and Studio editorial flows untouched.
 - Preserve Nuxt Content D1 configuration and Nuxt Studio `/admin` behavior unless a newer version requires a compatibility change; document any such change.
-- Legal/compliance content needs qualified legal review; do not invent compliance claims.
+- After changing page titles or hero content, run `pnpm og` so committed Open Graph images stay in sync.
 - Never put secrets or credentials in the repo.
 
 ## Cloudflare Worker Previews

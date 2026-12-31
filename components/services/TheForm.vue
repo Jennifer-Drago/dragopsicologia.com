@@ -40,13 +40,25 @@
       </div>
 
       <div class="field">
-        <label :for="`${uid}-message`">Tu mensaje</label>
+        <label :for="`${uid}-reason`">{{ reasonLabel }} (opcional)</label>
+        <select :id="`${uid}-reason`" name="reason">
+          <option value="">Prefiero no indicarlo</option>
+          <option value="Mujeres y cambio vital">Mujeres y cambio vital</option>
+          <option value="Terapia online">Terapia online</option>
+          <option value="Relaciones y no monogamias">
+            Relaciones y no monogamias
+          </option>
+          <option value="No lo sé todavía">No lo sé todavía</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label :for="`${uid}-message`">Tu mensaje (opcional)</label>
         <textarea
           :id="`${uid}-message`"
           name="message"
           maxlength="5000"
-          placeholder="Tu mensaje..."
-          required
+          placeholder="Cuéntame brevemente tu situación (opcional)"
         />
       </div>
 
@@ -83,11 +95,13 @@
 withDefaults(
   defineProps<{
     title?: string;
+    reasonLabel?: string;
     centredTitle?: boolean;
     buttonVariant?: 'yellow' | 'green';
   }>(),
   {
     title: '¡Contacta conmigo!',
+    reasonLabel: 'Servicio de interés',
     centredTitle: true,
     buttonVariant: 'yellow',
   }

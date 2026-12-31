@@ -12,6 +12,7 @@ export default defineEventHandler(async (event) => {
     const {
       name,
       email,
+      reason,
       message,
       'cf-turnstile-response': turnstileToken,
     } = Object.fromEntries(body);
@@ -34,6 +35,7 @@ export default defineEventHandler(async (event) => {
     const mail = {
       name: name?.toString() ?? '',
       email: email?.toString() ?? '',
+      reason: reason?.toString() ?? '',
       message: message?.toString() ?? '',
     };
 

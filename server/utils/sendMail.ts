@@ -3,6 +3,7 @@ import type { H3Event, EventHandlerRequest } from 'h3';
 type MailInfoFromForm = {
   name: string;
   email: string;
+  reason?: string;
   message: string;
 };
 
@@ -37,6 +38,7 @@ export const sendMail = async ({
       html: `
         <p>Nombre: ${escapeHtml(mail.name)}</p>
         <p>Email: ${escapeHtml(mail.email)}</p>
+        ${mail.reason ? `<p>Servicio de interés: ${escapeHtml(mail.reason)}</p>` : ''}
         <p>Mensaje: ${escapeHtml(mail.message)}</p>
       `,
     },
