@@ -60,8 +60,9 @@ Nuxt Content no puede usar su SQLite local ahí).
    `wrangler.jsonc` (o exporta `CLOUDFLARE_ACCOUNT_ID`).
 3. Configura los secretos en el dashboard de Cloudflare (o con
    `wrangler secret put <NOMBRE>`): `RESEND_API_KEY`, `TURNSTILE_SECRET_KEY`,
-   `STUDIO_GITHUB_CLIENT_ID`, `STUDIO_GITHUB_CLIENT_SECRET` y, si quieres
-   restringir el acceso a Studio, `STUDIO_GITHUB_MODERATORS`.
+   `NUXT_STUDIO_AUTH_GITHUB_CLIENT_ID`, `NUXT_STUDIO_AUTH_GITHUB_CLIENT_SECRET`
+   y, si quieres restringir el acceso a Studio,
+   `NUXT_STUDIO_AUTH_GITHUB_MODERATORS`.
    Los Previews no heredan los secretos de producción: configura los suyos
    con `wrangler preview base-config secret put <NOMBRE>` para nuevos
    Previews o `wrangler preview secret put <NOMBRE> --name staging` para uno
