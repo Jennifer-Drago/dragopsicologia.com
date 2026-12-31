@@ -1,5 +1,6 @@
 <template>
   <section class="section" :class="`section--${tone}`">
+    <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <div class="section-heading">
         <h2 class="section-title">{{ title }}</h2>
@@ -10,7 +11,12 @@
         class="services-grid"
         :class="`services-grid--cols-${columns}`"
       >
-        <li v-for="(item, index) in items" :key="index" class="service-card">
+        <li
+          v-for="(item, index) in items"
+          :key="index"
+          class="service-card"
+          :class="cardTones[index % cardTones.length]"
+        >
           <div class="service-body">
             <div class="service-copy">
               <span v-if="numbered" class="service-step" aria-hidden="true">
@@ -32,6 +38,8 @@
 </template>
 
 <script setup lang="ts">
+const cardTones = ['', 'service-card--pink', 'service-card--aqua'] as const;
+
 withDefaults(
   defineProps<{
     title: string;

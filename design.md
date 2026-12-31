@@ -98,14 +98,23 @@ colour without reason.
   text. Use to highlight specific content or services.
 - **CTA cards/modules:** soft mandarin, used sparingly, with sufficient text
   contrast. They should stand out without breaking visual harmony.
+- **Reusable card grids and FAQ lists:** alternate standard, dusty-pink and
+  light-turquoise cards in a repeating neutral/pink/aqua cycle. Keep the
+  rotation automatic and consistent across pages rather than styling
+  individual cards.
 
 ### Consistency criteria
 
 - Turquoise and pink may appear as light backgrounds derived from the main
   colours.
+- Reusable content sections carry tone-specific organic blob motifs
+  (`section-paper`, `section-cream`, `section-aqua`) at the edges and at low
+  opacity, keeping content legible.
 - Cards of the same type must keep identical structure, spacing and hierarchy
   even when backgrounds alternate.
-- Do not use all colours at once in the same section.
+- Keep card rotations to neutral, pink and light turquoise; do not mix
+  mandarin card backgrounds with the pink/turquoise rotation in the same
+  section.
 - Buttons have moderately rounded shapes; avoid excessive pills and exaggerated
   shadows.
 - Design hover, focus, active and disabled states with accessible contrast.
@@ -128,6 +137,8 @@ Final selection should prioritise:
 ## 5. Graphic Resources & Photography
 
 - Abstract organic shapes, curves and colour overlaps with intention.
+- Section-level organic blobs live in the reusable `BrandMotifs` component so
+  new content sections inherit the visual language automatically.
 - Abstract illustrations representing transition, identity, connection,
   movement or openness.
 - Very subtle textures if they add warmth.

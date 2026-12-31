@@ -1,5 +1,6 @@
 <template>
   <section class="section" :class="`section--${tone}`">
+    <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <div class="section-heading">
         <h2 class="section-title">{{ title }}</h2>

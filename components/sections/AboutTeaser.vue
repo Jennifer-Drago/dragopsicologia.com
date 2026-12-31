@@ -1,5 +1,6 @@
 <template>
   <section class="section" :class="`section--${tone}`">
+    <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <article class="contact-card about-teaser">
         <div class="about-header">
