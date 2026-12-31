@@ -15,7 +15,7 @@
             decoding="async"
           >
           <div class="about-teaser__heading">
-            <h2 class="section-title">{{ title }}</h2>
+            <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
             <p class="about-name">{{ name }}</p>
           </div>
         </div>
@@ -40,6 +40,7 @@ type Action = { label: string; to: string };
 
 withDefaults(
   defineProps<{
+    id?: string;
     title: string;
     name?: string;
     text?: string;
@@ -47,6 +48,7 @@ withDefaults(
     tone?: 'paper' | 'cream' | 'aqua';
   }>(),
   {
+    id: undefined,
     name: 'Jennifer Drago',
     text: '',
     action: undefined,

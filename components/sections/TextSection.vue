@@ -3,7 +3,7 @@
     <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <div class="section-heading">
-        <h2 class="section-title">{{ title }}</h2>
+        <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
         <p v-if="text" class="section-lead">{{ text }}</p>
       </div>
       <ul v-if="items?.length" class="text-section__list">
@@ -29,6 +29,7 @@ type Action = { label: string; to: string };
 
 withDefaults(
   defineProps<{
+    id?: string;
     title: string;
     text?: string;
     items?: string[];
@@ -36,6 +37,7 @@ withDefaults(
     tone?: 'paper' | 'cream' | 'aqua';
   }>(),
   {
+    id: undefined,
     text: '',
     items: undefined,
     action: undefined,

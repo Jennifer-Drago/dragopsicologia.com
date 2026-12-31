@@ -3,7 +3,7 @@
     <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <div class="section-heading">
-        <h2 class="section-title">{{ title }}</h2>
+        <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
         <p v-if="subtitle" class="section-lead">{{ subtitle }}</p>
       </div>
       <div class="faq-list">
@@ -32,12 +32,14 @@ const accordionName = useId();
 
 withDefaults(
   defineProps<{
+    id?: string;
     title: string;
     subtitle?: string;
     items: { question: string; answer: string }[];
     tone?: 'paper' | 'cream' | 'aqua';
   }>(),
   {
+    id: undefined,
     subtitle: '',
     tone: 'paper',
   }

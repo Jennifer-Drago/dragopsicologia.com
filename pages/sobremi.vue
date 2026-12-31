@@ -32,7 +32,7 @@
     <section class="section about-section">
       <div class="container about-layout">
         <div class="about-heading">
-          <h2>{{ content.title }}</h2>
+          <AnchorTitle id="sobre-mi">{{ content.title }}</AnchorTitle>
         </div>
         <div class="prose about-bio">
           <ContentRenderer :value="content" />
@@ -42,6 +42,7 @@
 
     <SectionsCta
       v-if="content.cta"
+      :id="content.cta.id"
       :title="content.cta.title"
       :text="content.cta.text"
       :cta="content.cta.action.label"

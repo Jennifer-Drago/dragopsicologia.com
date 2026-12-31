@@ -14,6 +14,7 @@ const heroSchema = z.object({
 });
 
 const sectionSchema = z.object({
+  id: z.string().optional(),
   title: z.string(),
   text: z.string().optional(),
   items: z.array(z.string()).optional(),
@@ -27,6 +28,7 @@ const cardSchema = z.object({
 });
 
 const cardSectionSchema = z.object({
+  id: z.string().optional(),
   title: z.string(),
   subtitle: z.string().optional(),
   numbered: z.boolean().optional(),
@@ -35,6 +37,7 @@ const cardSectionSchema = z.object({
 });
 
 const faqSchema = z.object({
+  id: z.string().optional(),
   title: z.string(),
   subtitle: z.string().optional(),
   items: z.array(
@@ -46,6 +49,7 @@ const faqSchema = z.object({
 });
 
 const ctaSchema = z.object({
+  id: z.string().optional(),
   title: z.string(),
   text: z.string(),
   action: actionSchema,

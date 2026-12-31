@@ -9,6 +9,7 @@ hero:
     label: Reservar una primera sesión
     to: /contacto
 motives:
+  id: situaciones
   title: ¿En qué situaciones puedo acompañarte?
   subtitle: Algunos motivos de consulta que pueden trabajarse en terapia. La lista es orientativa y no exhaustiva; la idoneidad de la atención se valorará individualmente.
   items:
@@ -29,9 +30,11 @@ motives:
     - title: Bloqueo e incertidumbre
       text: Momentos en los que cuesta identificar qué necesitas, tomar decisiones o encontrar una dirección.
 note:
+  id: atencion-individual
   title: Una atención que se valora individualmente
   text: La idoneidad de la atención online y el encaje de cada caso con mi formación y competencias profesionales se valorarán individualmente. La terapia online no es adecuada para todas las situaciones; cuando sea necesario, se recomendará otra modalidad de atención o una derivación adecuada.
 functioning:
+  id: como-funciona-la-terapia
   title: ¿Cómo funciona la terapia?
   subtitle: Tres pasos sencillos para empezar con calma y saber qué puedes esperar.
   numbered: true
@@ -43,6 +46,7 @@ functioning:
     - title: Proceso terapéutico
       text: Establecemos un trabajo individualizado, revisando periódicamente la evolución y las necesidades.
 faq:
+  id: preguntas-frecuentes
   title: Lo que necesitas saber
   items:
     - question: Duración y frecuencia
@@ -58,12 +62,14 @@ faq:
     - question: Cancelaciones y cambios de cita
       answer: Puedes cancelar o cambiar una cita comunicándolo con la antelación acordada al inicio del proceso. Las condiciones aplicables se explican antes de reservar la primera sesión.
 about:
+  id: quien-soy
   title: Quién soy
   text: Soy Jennifer Drago, psicóloga sanitaria licenciada por la Universidad de Barcelona en 2011. Acompaño a personas adultas desde hace más de diez años con un enfoque cercano, riguroso y con perspectiva de género. Si quieres conocer más sobre mi formación y mi forma de trabajar, puedes visitar la página Sobre mí.
   action:
     label: Conoce mi trayectoria
     to: /sobremi
 cta:
+  id: empezar-terapia-online
   title: ¿Quieres empezar terapia online?
   text: Escríbeme y valoramos si este es el espacio y el momento adecuado para ti. Contactar no implica compromiso de iniciar terapia.
   action:

@@ -3,7 +3,7 @@
     <BrandMotifs :variant="`section-${tone}`" />
     <div class="container">
       <div class="section-heading">
-        <h2 class="section-title">{{ title }}</h2>
+        <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
         <p v-if="subtitle" class="section-lead">{{ subtitle }}</p>
       </div>
       <component
@@ -42,6 +42,7 @@ const cardTones = ['', 'service-card--pink', 'service-card--aqua'] as const;
 
 withDefaults(
   defineProps<{
+    id?: string;
     title: string;
     subtitle?: string;
     items: { title: string; text: string; items?: string[] }[];
@@ -50,6 +51,7 @@ withDefaults(
     tone?: 'paper' | 'cream' | 'aqua';
   }>(),
   {
+    id: undefined,
     subtitle: '',
     numbered: false,
     columns: 3,

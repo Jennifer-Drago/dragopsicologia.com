@@ -1,6 +1,12 @@
 ---
 title: Sobre mí
-metaTitle: Sobre mí
+cta:
+  id: conocer-como-puedo-acompanarte
+  title: ¿Quieres conocer cómo puedo acompañarte?
+  text: Puedes conocer los servicios de terapia online o escribirme para resolver tus dudas sin compromiso.
+  action:
+    label: Conocer la terapia online
+    to: /terapia-online
 description: Psicóloga sanitaria licenciada por la Universidad de Barcelona en 2011. Acompaño a mujeres en procesos de cambio vital y ofrezco terapia individual online.
 hero:
   title: Soy Jennifer Drago
@@ -8,12 +14,7 @@ hero:
   cta:
     label: Contacta conmigo
     to: /contacto
-cta:
-  title: ¿Quieres conocer cómo puedo acompañarte?
-  text: Puedes conocer los servicios de terapia online o escribirme para resolver tus dudas sin compromiso.
-  action:
-    label: Conocer la terapia online
-    to: /terapia-online
+metaTitle: Sobre mí
 ---
 
 **Soy psicóloga desde hace más de diez años. Me apasiona entender la complejidad de las personas y acompañarlas en el camino hacia su bienestar.**
