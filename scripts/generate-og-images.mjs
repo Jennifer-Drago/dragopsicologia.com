@@ -34,7 +34,7 @@ const COLORS = {
 
 const CONTACT = {
   phone: '634 58 67 24',
-  email: 'dragopsicologia@gmail.com',
+  email: 'contacto@dragopsicologia.com',
 };
 
 // ── Minimal frontmatter parser ─────────────────────────────────────────────
