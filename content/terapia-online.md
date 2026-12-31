@@ -58,7 +58,7 @@ faq:
     - question: Idoneidad de la modalidad online
       answer: No todas las situaciones son necesariamente adecuadas para la terapia online. Valoraremos individualmente si esta modalidad es apropiada para ti y, si no lo es, te orientaremos sobre otras opciones.
     - question: Tarifas y pagos
-      answer: La sesión individual online tiene un precio de 60 € (aproximadamente 50 minutos). El pago se realiza según la forma y el momento acordados al inicio del proceso. Puedes consultar las tarifas completas en esta página.
+      answer: La sesión individual online tiene un precio de 60 € (aproximadamente 50 minutos; precio final, exento de IVA). El pago se realiza según la forma y el momento acordados al inicio del proceso. Puedes consultar las tarifas completas en esta página.
     - question: Cancelaciones y cambios de cita
       answer: Puedes cancelar o cambiar una cita comunicándolo con la antelación acordada al inicio del proceso. Las condiciones aplicables se explican antes de reservar la primera sesión.
 about:

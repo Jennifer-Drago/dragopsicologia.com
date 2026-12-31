@@ -26,15 +26,21 @@
             <span class="icon-badge icon-badge--pink" aria-hidden="true">
               <Icon name="andrsrxn:heart-handshake" />
             </span>
-            <h3>Terapia Pareja</h3>
+            <h3>Sesión conjunta o de grupo</h3>
           </div>
           <p class="price-tag">Online: 80€</p>
           <p class="pricing-card-text">
-            Sesión de terapia de pareja o grupo de no-monogamia. Tienen una
-            duración aproximada de 60 minutos.
+            Sesión conjunta o de grupo de no monogamia, cuando se acuerda
+            previamente y el caso lo requiere. Duración aproximada de 60
+            minutos.
           </p>
         </article>
       </div>
+
+      <p class="pricing-tax">
+        Precios finales. Los servicios de asistencia psicológica están exentos
+        de IVA.
+      </p>
 
       <div class="pricing-info">
         <ContentRenderer :value="pricingSection || {}" />
@@ -50,3 +56,12 @@ const { data: pricingSection } = useAsyncData('pricingSection', () =>
   queryCollection('sections').path('/sections/tarifas').first()
 );
 </script>
+
+<style scoped>
+.pricing-tax {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+</style>

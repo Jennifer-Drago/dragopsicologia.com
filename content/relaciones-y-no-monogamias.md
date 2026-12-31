@@ -55,7 +55,7 @@ approach:
 modality:
   id: modalidad-de-atencion
   title: Modalidad de atención
-  text: La atención es online y está dirigida a personas adultas. El acompañamiento se ofrece principalmente en sesiones individuales de unos 50 minutos (60 €). También se contempla la sesión conjunta o de grupo de no monogamia, de unos 60 minutos (80 €), cuando se acuerda previamente y el caso lo requiere. No se ofrece terapia de pareja generalista. La idoneidad de la modalidad se valora individualmente en la primera sesión.
+  text: La atención es online y está dirigida a personas adultas. El acompañamiento se ofrece principalmente en sesiones individuales de unos 50 minutos (60 €). También se contempla la sesión conjunta o de grupo de no monogamia, de unos 60 minutos (80 €), cuando se acuerda previamente y el caso lo requiere. No se ofrece terapia de pareja generalista. Los precios indicados son finales y los servicios están exentos de IVA. La idoneidad de la modalidad se valora individualmente en la primera sesión.
 faq:
   id: preguntas-frecuentes
   title: Preguntas frecuentes

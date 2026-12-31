@@ -63,12 +63,25 @@
         />
       </div>
 
-      <AppCheckbox :id="`${uid}-privacy`" name="checkbox" required>
-        He leído y acepto la
+      <AppCheckbox :id="`${uid}-privacy`" name="privacy" required>
+        He leído la
         <NuxtLink to="/politica-de-privacidad" @click.stop>
           política de privacidad
         </NuxtLink>
+        y acepto que Drago Psicología trate mis datos para responder a mi
+        consulta.
       </AppCheckbox>
+      <p class="privacy-hint">
+        Responsable: Jennifer Drago Gómez. Finalidad: responder a tu solicitud.
+        Base jurídica: tu consentimiento y, en su caso, medidas precontractuales.
+        Puedes ejercer tus derechos de acceso, rectificación, supresión,
+        oposición, limitación y portabilidad escribiendo a
+        {{ globalConfig.mail }}. Más información en la política de privacidad.
+      </p>
+      <p class="privacy-hint">
+        Este formulario no es un canal de urgencia. Si necesitas atención
+        inmediata, acude a los servicios de emergencia o a tu centro sanitario.
+      </p>
 
       <div :key="captchaId" class="cf-turnstile" :data-sitekey="siteKey" />
 
@@ -106,6 +119,7 @@ withDefaults(
   }
 );
 
+const { globalConfig } = useAppConfig();
 const uid = useId();
 const errorsInForm = ref(false);
 const isSubmitting = ref(false);
@@ -152,3 +166,11 @@ const submitForm = async (event: SubmitEvent) => {
   }
 };
 </script>
+
+<style scoped>
+.privacy-hint {
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+</style>
