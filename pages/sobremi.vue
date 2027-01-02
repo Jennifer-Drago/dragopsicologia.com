@@ -27,7 +27,7 @@
       </template>
     </HeroSection>
 
-    <AppBreadcrumbs :label="content.metaTitle || 'Sobre mí'" />
+    <AppBreadcrumbs :label="content.title || 'Sobre mí'" />
 
     <section class="section about-section">
       <div class="container about-layout">
@@ -47,6 +47,7 @@
       :text="content.cta.text"
       :cta="content.cta.action.label"
       :to="content.cta.action.to"
+      :links="content.cta.links"
     />
   </div>
 </template>

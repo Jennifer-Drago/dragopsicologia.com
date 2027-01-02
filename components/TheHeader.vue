@@ -66,7 +66,7 @@
           </NuxtLink>
         </nav>
         <div class="mobile-menu__contact">
-          <ContactLinks vertical />
+          <ContactLinks vertical icons />
         </div>
       </div>
     </Transition>

@@ -1,15 +1,5 @@
-### [¿Qué incluye el precio de la sesión?]{.heading}
+### Una intervención adaptada a tus necesidades
 
-[Mi trabajo como Psicóloga va mucho más allá del tiempo que estamos en sesión. Cada sesión requiere de trabajo previo y posterior análisis, entre otras cuestiones. En el precio que se abona por sesión está incluido:]{.pricing-description}
+El proceso terapéutico incluye la preparación y el seguimiento de las sesiones, la revisión de los objetivos y, cuando resulte adecuado, la utilización de instrumentos de evaluación psicológica y propuestas de trabajo entre sesiones.
 
-::ul{class="list-2"}
-
-  <li>El tiempo de la sesión, 50 minutos para sesión individual o 60 minutos para sesión en grupo.</li>
-  <li>Preparación de tu caso entre visitas.</li>
-  <li>Tareas específicas para tu caso.</li>
-  <li>Aplicación de test psicológicos cuando sea necesario.</li>
-  <li>Comunicación entre sesiones vía email cuando sea necesario.</li>
-  <li>Supervisión de tu caso siempre que sea necesario.</li>
-  <li>Formación continuada para poder atenderte adecuadamente.</li>
-  <li>Seguro de responsabilidad civil.</li>
-::
+La intervención se ajusta a las características y necesidades de cada persona y a la evolución del proceso.

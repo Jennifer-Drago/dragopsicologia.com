@@ -14,8 +14,14 @@ export default defineEventHandler(async (event) => {
   const siteUrl = globalConfig.siteUrl.replace(/\/$/, '');
 
   const pages = await queryCollection(event, 'content').select('path').all();
-  // /gracias is a noindex confirmation page, not for search results.
-  const excluded = new Set(['/gracias']);
+  // /gracias and the legal pages are noindex,follow, so they stay out of the
+  // sitemap while remaining reachable from the footer.
+  const excluded = new Set([
+    '/gracias',
+    '/aviso-legal',
+    '/politica-de-privacidad',
+    '/politica-de-cookies',
+  ]);
   const paths = pages
     .map((page) => page.path)
     .filter((path) => !excluded.has(path))

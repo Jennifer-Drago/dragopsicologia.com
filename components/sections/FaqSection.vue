@@ -18,7 +18,7 @@
             {{ item.question }}
           </summary>
           <div class="collapse-content text-sm faq-answer">
-            <p>{{ item.answer }}</p>
+            <CopyText :text="item.answer" />
           </div>
         </details>
       </div>
@@ -105,7 +105,11 @@ withDefaults(
   line-height: 1.65;
 }
 
-.faq-answer p {
+.faq-answer :deep(p) {
   margin: 0;
+}
+
+.faq-answer :deep(p + p) {
+  margin-top: 0.65rem;
 }
 </style>

@@ -9,7 +9,7 @@
       </div>
     </section>
 
-    <AppBreadcrumbs :label="content?.title || 'Aviso legal'" />
+    <AppBreadcrumbs :label="content?.title || 'Aviso Legal'" />
 
     <section class="section legal-section">
       <div class="container container--narrow">
@@ -26,7 +26,7 @@ const { data: content } = useAsyncData('legal', () =>
   queryCollection('content').path('/aviso-legal').first()
 );
 
-usePageSeo(content);
+usePageSeo(content, { noindex: true });
 
 const data = computed(() => useAppConfig().globalConfig);
 </script>

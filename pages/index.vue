@@ -4,9 +4,9 @@
       :title1="page.hero?.title"
       :title2="page.hero?.accent"
       :subtitle="page.hero?.subtitle"
+      :byline="page.hero?.byline"
       :cta="page.hero?.cta?.label"
       :cta-to="page.hero?.cta?.to"
-      show-contact
     >
       <template #photo>
         <img
@@ -46,7 +46,13 @@
       tone="aqua"
     />
     <SectionsAboutTeaser v-if="page.about" v-bind="page.about" tone="cream" />
-    <SectionsAppointment v-if="page.contact" v-bind="page.contact" />
+    <SectionsCta
+      v-if="page.cta"
+      :title="page.cta.title"
+      :text="page.cta.text"
+      :cta="page.cta.action.label"
+      :to="page.cta.action.to"
+    />
   </div>
 </template>
 

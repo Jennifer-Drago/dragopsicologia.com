@@ -1,12 +1,46 @@
 <template>
   <section class="section" :class="`section--${tone}`">
     <BrandMotifs :variant="`section-${tone}`" />
-    <div class="container">
+    <div v-if="layout === 'prose'" class="container about-layout">
+      <div class="about-heading">
+        <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
+      </div>
+      <div class="prose about-bio text-section__prose">
+        <CopyText v-if="text" :text="text" />
+        <ol
+          v-if="items?.length && numbered"
+          class="text-section__list text-section__list--numbered"
+        >
+          <li v-for="(item, index) in items" :key="index">{{ item }}</li>
+        </ol>
+        <ul v-else-if="items?.length" class="text-section__list">
+          <li v-for="(item, index) in items" :key="index">{{ item }}</li>
+        </ul>
+        <div v-if="$slots.default">
+          <slot />
+        </div>
+        <AppButton
+          v-if="action"
+          :to="action.to"
+          variant="outline"
+          class="text-section__action"
+        >
+          {{ action.label }}
+        </AppButton>
+      </div>
+    </div>
+    <div v-else class="container">
       <div class="section-heading">
         <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
-        <p v-if="text" class="section-lead">{{ text }}</p>
+        <CopyText v-if="text" :text="text" class="section-lead" />
       </div>
-      <ul v-if="items?.length" class="text-section__list">
+      <ol
+        v-if="items?.length && numbered"
+        class="text-section__list text-section__list--numbered"
+      >
+        <li v-for="(item, index) in items" :key="index">{{ item }}</li>
+      </ol>
+      <ul v-else-if="items?.length" class="text-section__list">
         <li v-for="(item, index) in items" :key="index">{{ item }}</li>
       </ul>
       <div v-if="$slots.default" class="prose">
@@ -33,15 +67,19 @@ withDefaults(
     title: string;
     text?: string;
     items?: string[];
+    numbered?: boolean;
     action?: Action;
     tone?: 'paper' | 'cream' | 'aqua';
+    layout?: 'default' | 'prose';
   }>(),
   {
     id: undefined,
     text: '',
     items: undefined,
+    numbered: false,
     action: undefined,
     tone: 'paper',
+    layout: 'default',
   }
 );
 </script>
@@ -73,7 +111,30 @@ withDefaults(
   background: var(--turquoise-dark);
 }
 
+.text-section__list--numbered {
+  gap: 0.75rem;
+  padding-left: 1.35rem;
+  list-style: decimal;
+}
+
+.text-section__list--numbered li {
+  padding-left: 0.25rem;
+}
+
+.text-section__list--numbered li::before {
+  display: none;
+}
+
+.text-section__list--numbered li::marker {
+  color: var(--turquoise-dark);
+  font-weight: 700;
+}
+
 .text-section__action {
+  margin-top: 1.5rem;
+}
+
+.text-section__prose :deep(.app-button) {
   margin-top: 1.5rem;
 }
 </style>

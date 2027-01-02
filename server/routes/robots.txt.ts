@@ -8,6 +8,7 @@ export default defineEventHandler((event) => {
     'User-agent: *',
     'Allow: /',
     'Disallow: /admin',
+    'Disallow: /__nuxt_studio/',
     '',
     `Sitemap: ${siteUrl}/sitemap.xml`,
     '',

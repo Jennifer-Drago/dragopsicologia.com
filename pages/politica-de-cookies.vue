@@ -9,7 +9,7 @@
       </div>
     </section>
 
-    <AppBreadcrumbs :label="content?.title || 'Política de cookies'" />
+    <AppBreadcrumbs :label="content?.title || 'Política de Cookies'" />
 
     <section class="section legal-section">
       <div class="container container--narrow">
@@ -26,7 +26,7 @@ const { data: content } = await useAsyncData('politicaDeCookies', () =>
   queryCollection('content').path('/politica-de-cookies').first()
 );
 
-usePageSeo(content);
+usePageSeo(content, { noindex: true });
 
 const data = computed(() => useAppConfig().globalConfig);
 </script>

@@ -1,5 +1,6 @@
 ---
 title: Gracias
+metaTitle: Gracias | Drago Psicología
 description: Gracias por escribir a Drago Psicología. Me pondré en contacto contigo lo antes posible.
 hero:
   title: ¡Gracias por tu mensaje!

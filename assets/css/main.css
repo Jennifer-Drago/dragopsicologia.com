@@ -543,11 +543,17 @@ main > div > :last-child {
   background: var(--pink-soft);
 }
 
+.icon-badge--alert {
+  background: var(--mandarin);
+  color: var(--ink);
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.4rem 0.75rem;
+  color: var(--petrol);
   font-size: 0.98rem;
 }
 
@@ -571,7 +577,7 @@ main > div > :last-child {
 }
 
 .contact-link {
-  color: var(--petrol);
+  color: currentColor;
   font-weight: 600;
   text-decoration: underline;
   text-decoration-color: rgba(40, 103, 120, 0.35);
@@ -589,8 +595,12 @@ main > div > :last-child {
   font-weight: 700;
 }
 
-.on-dark .contact-link {
+.on-dark .contact-links {
   color: var(--cream);
+}
+
+.on-dark .contact-link {
+  color: currentColor;
   text-decoration-color: rgba(255, 247, 240, 0.35);
 }
 
@@ -842,6 +852,17 @@ main > div > :last-child {
   line-height: 1.6;
 }
 
+.hero-subtitle + .hero-subtitle {
+  margin-top: 0.85rem;
+}
+
+.hero-byline {
+  margin-top: 1.1rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1021,10 +1042,24 @@ main > div > :last-child {
   font-weight: 400;
 }
 
+.page-eyebrow {
+  color: var(--turquoise-dark);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .page-lead {
   max-width: 54ch;
   font-size: 1.08rem;
   line-height: 1.6;
+}
+
+.page-byline {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 /* Breadcrumbs ------------------------------------------------------------ */
@@ -1520,6 +1555,14 @@ main > div > :last-child {
   line-height: 1.6;
 }
 
+.pricing-card-text + .pricing-card-text {
+  margin-top: 0.7rem;
+}
+
+.pricing-card .app-button {
+  align-self: flex-start;
+}
+
 .pricing-info {
   margin-top: clamp(2.5rem, 5vw, 4rem);
   padding-top: clamp(2rem, 4vw, 3rem);
@@ -1541,7 +1584,7 @@ main > div > :last-child {
 }
 
 .pricing-info p {
-  grid-column: 1;
+  grid-column: 2;
   font-size: 1rem;
   line-height: 1.6;
 }
@@ -1581,6 +1624,10 @@ main > div > :last-child {
 
   .pricing-info > div {
     grid-template-columns: 1fr;
+  }
+
+  .pricing-info p {
+    grid-column: 1;
   }
 
   .pricing-info ul {
@@ -1732,7 +1779,7 @@ main > div > :last-child {
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  align-items: start;
+  align-items: stretch;
   gap: clamp(1.75rem, 4vw, 3rem);
 }
 
@@ -1740,6 +1787,7 @@ main > div > :last-child {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  height: 100%;
 }
 
 .contact-info-card {
@@ -1759,17 +1807,56 @@ main > div > :last-child {
   background: var(--pink-soft);
 }
 
-.contact-info-card p {
+.contact-info-card--alert {
+  background: var(--mandarin-soft);
+  border-color: rgba(255, 170, 85, 0.38);
+}
+
+.contact-info-card--alert strong {
+  color: var(--ink);
+}
+
+.contact-info__emergency {
+  margin-top: auto;
+}
+
+.contact-info__title {
+  color: var(--petrol);
+  font-size: clamp(1.45rem, 1.25rem + 0.8vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.contact-info-card {
+  align-items: flex-start;
+}
+
+.contact-info-card__body {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.25rem 0.4rem;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.contact-info-card p {
+  display: block;
   font-size: 1rem;
+  line-height: 1.5;
+}
+
+.contact-info-card__label {
+  margin-bottom: 0.1rem;
 }
 
 .contact-info-card strong {
   color: var(--petrol);
   font-weight: 700;
+}
+
+.contact-info__note {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
 
 .contact-info-card a {
@@ -1969,6 +2056,10 @@ a.contact-info-card:hover {
   line-height: 1.6;
 }
 
+.cta-band__text + .cta-band__text {
+  margin-top: 0.85rem;
+}
+
 .cta-band__blob {
   position: absolute;
   z-index: 0;
@@ -2037,7 +2128,7 @@ a.contact-info-card:hover {
 
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, 0.7fr);
+  grid-template-columns: minmax(0, 1.25fr) repeat(3, minmax(0, 0.75fr));
   gap: clamp(2rem, 5vw, 4rem);
   padding-block: clamp(2rem, 4.5vw, 3.5rem);
 }

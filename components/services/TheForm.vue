@@ -24,7 +24,7 @@
       </div>
 
       <div class="field">
-        <label :for="`${uid}-email`">Email</label>
+        <label :for="`${uid}-email`">Correo electrónico</label>
         <input
           :id="`${uid}-email`"
           name="email"
@@ -33,7 +33,7 @@
           autocapitalize="none"
           autocorrect="off"
           spellcheck="false"
-          placeholder="Email"
+          placeholder="Correo electrónico"
           maxlength="256"
           required
         >
@@ -44,7 +44,7 @@
         :label="`${reasonLabel} (opcional)`"
         name="reason"
       >
-        <option value="">Prefiero no indicarlo</option>
+        <option value="">Selecciona una opción</option>
         <option value="Mujeres y cambio vital">Mujeres y cambio vital</option>
         <option value="Terapia online">Terapia online</option>
         <option value="Relaciones y no monogamias">
@@ -54,35 +54,40 @@
       </AppSelect>
 
       <div class="field">
-        <label :for="`${uid}-message`">Tu mensaje (opcional)</label>
+        <label :for="`${uid}-message`">Mensaje</label>
         <textarea
           :id="`${uid}-message`"
+          required
           name="message"
           maxlength="5000"
-          placeholder="Cuéntame brevemente tu situación (opcional)"
+          placeholder="Déjame tu mensaje"
         />
       </div>
 
       <AppCheckbox :id="`${uid}-privacy`" name="privacy" required>
         He leído la
         <NuxtLink to="/politica-de-privacidad" @click.stop>
-          política de privacidad
-        </NuxtLink>
-        y acepto que Drago Psicología trate mis datos para responder a mi
-        consulta.
+          información sobre protección de datos
+        </NuxtLink>.
       </AppCheckbox>
       <p class="privacy-hint">
-        Responsable: Jennifer Drago Gómez. Finalidad: responder a tu solicitud.
+        Por tu privacidad, evita incluir diagnósticos, antecedentes sanitarios u
+        otra información sensible en este formulario.
+      </p>
+      <p class="privacy-hint">
+        Responsable: Jennifer Drago. Finalidad: gestionar tu consulta. Puedes
+        consultar la información sobre el tratamiento de tus datos y el
+        ejercicio de tus derechos en la
+        <NuxtLink to="/politica-de-privacidad">
+          Política de privacidad
+        </NuxtLink>.
+      </p>
+      <p class="privacy-hint">
         Base jurídica: tu consentimiento y, en su caso, medidas precontractuales.
         Puedes ejercer tus derechos de acceso, rectificación, supresión,
         oposición, limitación y portabilidad escribiendo a
-        {{ globalConfig.mail }}. Más información en la política de privacidad.
+        {{ globalConfig.mail }}.
       </p>
-      <p class="privacy-hint">
-        Este formulario no es un canal de urgencia. Si necesitas atención
-        inmediata, acude a los servicios de emergencia o a tu centro sanitario.
-      </p>
-
       <div :key="captchaId" class="cf-turnstile" :data-sitekey="siteKey" />
 
       <AppButton
@@ -92,7 +97,7 @@
         :disabled="isSubmitting"
         :aria-busy="isSubmitting"
       >
-        Enviar
+        Enviar consulta
       </AppButton>
     </form>
 

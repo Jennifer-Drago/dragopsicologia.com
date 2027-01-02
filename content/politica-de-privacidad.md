@@ -1,6 +1,6 @@
 ---
-title: 'Política de Privacidad'
-metaTitle: Política de privacidad
+title: Política de privacidad
+metaTitle: Política de privacidad | Drago Psicología
 description: Información sobre la política de privacidad de Drago Psicología y el tratamiento de los datos personales facilitados a través de la web.
 ---
 

@@ -22,13 +22,14 @@
             <br ><em class="hero-accent">{{ title2 }}</em>
           </template>
         </h1>
-        <p v-if="subtitle" class="hero-subtitle">{{ subtitle }}</p>
+        <CopyText v-if="subtitle" :text="subtitle" class="hero-subtitle" />
         <div class="hero-actions">
           <AppButton :to="ctaTo" variant="primary" size="lg">
             {{ cta }}
           </AppButton>
           <ContactLinks v-if="showContact" />
         </div>
+        <p v-if="byline" class="hero-byline">{{ byline }}</p>
       </div>
 
       <div class="hero-media">
@@ -89,6 +90,7 @@ withDefaults(
     title1?: string;
     title2?: string;
     subtitle?: string;
+    byline?: string;
     cta?: string;
     ctaTo?: string;
     showContact?: boolean;
@@ -97,6 +99,7 @@ withDefaults(
     title1: '',
     title2: '',
     subtitle: '',
+    byline: '',
     cta: '',
     ctaTo: '/contacto',
     showContact: false,

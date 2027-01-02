@@ -25,15 +25,32 @@
               >
             </span>
           </NuxtLink>
-          <p class="footer-tagline">Psicóloga online</p>
+          <p class="footer-tagline">
+            Psicología online para mujeres en procesos de cambio vital.
+          </p>
           <ContactLinks vertical icons class="footer-contact" />
         </div>
 
-        <nav class="footer-nav" aria-label="Navegación del pie">
-          <span class="footer-heading">Navegación</span>
+        <nav class="footer-nav" aria-label="Servicios">
+          <span class="footer-heading">Servicios</span>
           <div class="footer-links">
             <NuxtLink
-              v-for="page in navLinks"
+              v-for="page in serviceLinks"
+              :key="page.link"
+              :to="page.link"
+              class="footer-link"
+              :aria-current="isCurrent(page.link) ? 'page' : undefined"
+            >
+              {{ page.title }}
+            </NuxtLink>
+          </div>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Información">
+          <span class="footer-heading">Información</span>
+          <div class="footer-links">
+            <NuxtLink
+              v-for="page in infoLinks"
               :key="page.link"
               :to="page.link"
               class="footer-link"
@@ -61,8 +78,8 @@
       </div>
 
       <div class="footer-bottom">
-        <p>Drago Psicología</p>
-        <p>Psicóloga online</p>
+        <p>Jennifer Drago · Psicóloga sanitaria</p>
+        <p>© 2027 Drago Psicología</p>
       </div>
     </div>
   </footer>
@@ -72,7 +89,8 @@
 const router = useRouter();
 const { links } = useAppConfig();
 
-const navLinks = links.header || [];
+const serviceLinks = links.footerServices || [];
+const infoLinks = links.footerInfo || [];
 const legalLinks = links.footer || [];
 
 const isCurrent = (routePath: string) => {

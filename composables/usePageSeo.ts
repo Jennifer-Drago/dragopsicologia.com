@@ -7,24 +7,63 @@ type PageSeo = {
   faq?: { items?: FaqItem[] | null } | null;
 };
 
+type OfferSchema = {
+  name: string;
+  price: string;
+  description?: string;
+};
+
 type ServiceSchema = {
   serviceType: string;
   audience: string;
+  offers?: OfferSchema[];
 };
 
 const SERVICES: Record<string, ServiceSchema> = {
   '/mujeres-y-cambio-vital': {
     serviceType:
-      'Acompañamiento psicológico para mujeres en procesos de cambio vital',
-    audience: 'Mujeres en procesos de cambio vital',
+      'Terapia psicológica online para mujeres en etapas de cambio vital',
+    audience: 'Mujeres en etapas de cambio vital',
+    offers: [
+      {
+        name: 'Sesión individual online',
+        price: '60',
+        description: '50 minutos · Online',
+      },
+    ],
   },
   '/terapia-online': {
     serviceType: 'Terapia psicológica individual online',
     audience: 'Personas adultas',
+    offers: [
+      {
+        name: 'Terapia individual online',
+        price: '60',
+        description: '50 minutos',
+      },
+      {
+        name: 'Sesiones conjuntas en no monogamias',
+        price: '80',
+        description: '60 minutos',
+      },
+    ],
   },
   '/relaciones-y-no-monogamias': {
-    serviceType: 'Acompañamiento psicológico en relaciones y no monogamias',
+    serviceType:
+      'Terapia psicológica online para poliamor, relaciones abiertas y otras no monogamias',
     audience: 'Personas adultas',
+    offers: [
+      {
+        name: 'Terapia individual',
+        price: '60',
+        description: '50 minutos · Online',
+      },
+      {
+        name: 'Sesiones conjuntas',
+        price: '80',
+        description: '60 minutos · Online',
+      },
+    ],
   },
 };
 
@@ -50,43 +89,30 @@ export function usePageSeo(
 
   const organizationId = `${siteUrl}/#organization`;
   const websiteId = `${siteUrl}/#website`;
-  const personId = `${siteUrl}/#person`;
+  const personId = `${siteUrl}/#jennifer-drago`;
 
   const schemaGraph = computed<Record<string, unknown>[]>(() => {
     const url = canonical.value;
     const path = pagePath.value;
     const siteGraph: Record<string, unknown>[] = [
       {
-        '@type': 'WebSite',
-        '@id': websiteId,
-        url: `${siteUrl}/`,
-        name: seo.siteName,
-        inLanguage: 'es',
-        publisher: { '@id': organizationId },
-      },
-      {
-        '@type': 'ProfessionalService',
+        '@type': 'Organization',
         '@id': organizationId,
         name: seo.siteName,
         url: `${siteUrl}/`,
-        image: `${siteUrl}/img/og/home.png`,
+        description:
+          'Consulta de psicología online para personas adultas, con especial atención a mujeres en procesos de cambio vital.',
         logo: `${siteUrl}/img/favicon/android-chrome-512x512.png`,
+        image: `${siteUrl}/img/og/home.png`,
         telephone,
         email: globalConfig.mail,
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: globalConfig.addressLocality,
-          addressRegion: globalConfig.addressRegion,
-          postalCode: globalConfig.postalCode,
-          addressCountry: globalConfig.addressCountry,
-        },
         founder: { '@id': personId },
       },
       {
         '@type': 'Person',
         '@id': personId,
-        name: globalConfig.name,
-        alternateName: 'Jennifer Drago',
+        name: 'Jennifer Drago',
+        alternateName: globalConfig.name,
         jobTitle: 'Psicóloga sanitaria',
         url: `${siteUrl}/sobremi`,
         worksFor: { '@id': organizationId },
@@ -101,29 +127,34 @@ export function usePageSeo(
           'Perspectiva de género',
         ],
       },
+      {
+        '@type': 'WebSite',
+        '@id': websiteId,
+        url: `${siteUrl}/`,
+        name: seo.siteName,
+        inLanguage: 'es-ES',
+        publisher: { '@id': organizationId },
+      },
     ];
 
     if (!title.value) {
       return siteGraph;
     }
 
+    const isProfile = path === '/sobremi';
+    const isContact = path === '/contacto';
     const service = SERVICES[path];
     const pageNode: Record<string, unknown> = {
-      '@type':
-        path === '/sobremi'
-          ? 'AboutPage'
-          : path === '/contacto'
-            ? 'ContactPage'
-            : 'WebPage',
+      '@type': isProfile ? 'ProfilePage' : isContact ? 'ContactPage' : 'WebPage',
       '@id': `${url}#webpage`,
       url,
       name: title.value,
       ...(description.value ? { description: description.value } : {}),
-      inLanguage: 'es',
+      inLanguage: 'es-ES',
       isPartOf: { '@id': websiteId },
-      about: { '@id': organizationId },
+      about: { '@id': isProfile ? personId : organizationId },
       publisher: { '@id': organizationId },
-      mainEntity: { '@id': path === '/sobremi' ? personId : organizationId },
+      mainEntity: { '@id': isProfile ? personId : organizationId },
     };
     const graph = [...siteGraph, pageNode];
 
@@ -142,6 +173,21 @@ export function usePageSeo(
           '@type': 'PeopleAudience',
           audienceType: service.audience,
         },
+        ...(service.offers?.length
+          ? {
+              offers: service.offers.map((offer) => ({
+                '@type': 'Offer',
+                name: offer.name,
+                price: offer.price,
+                priceCurrency: 'EUR',
+                availability: 'https://schema.org/InStock',
+                url,
+                ...(offer.description
+                  ? { description: offer.description }
+                  : {}),
+              })),
+            }
+          : {}),
       });
     }
 
@@ -154,7 +200,7 @@ export function usePageSeo(
         '@id': faqId,
         url,
         name: title.value,
-        inLanguage: 'es',
+        inLanguage: 'es-ES',
         isPartOf: { '@id': websiteId },
         mainEntity: faqItems.map((item) => ({
           '@type': 'Question',
