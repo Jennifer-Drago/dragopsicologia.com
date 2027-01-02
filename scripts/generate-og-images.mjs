@@ -68,7 +68,28 @@ function parseFrontmatter(md) {
       const key = match[2];
       let value = (match[3] ?? '').trim();
       index++;
-      if (value === '') {
+      if (/^[|>][+-]?$/.test(value)) {
+        const folded = value.startsWith('>');
+        const blockLines = [];
+        let blockIndent = null;
+        while (index < lines.length) {
+          const nextLine = lines[index];
+          if (!nextLine.trim()) {
+            blockLines.push('');
+            index++;
+            continue;
+          }
+          const nextIndent = nextLine.match(/^(\s*)/)[1].length;
+          if (nextIndent <= lineIndent) break;
+          if (blockIndent === null) blockIndent = nextIndent;
+          blockLines.push(nextLine.slice(Math.min(blockIndent, nextIndent)));
+          index++;
+        }
+        while (blockLines.length && blockLines[blockLines.length - 1] === '') {
+          blockLines.pop();
+        }
+        out[key] = blockLines.join(folded ? ' ' : '\n');
+      } else if (value === '') {
         let next = index;
         while (next < lines.length && !lines[next].trim()) next++;
         const nextIndent = lines[next]?.match(/^(\s+)/)?.[1].length ?? 0;
@@ -375,7 +396,10 @@ function titleFontSize(title) {
   if (title.length <= 12) return 104;
   if (title.length <= 20) return 88;
   if (title.length <= 28) return 74;
-  return 62;
+  if (title.length <= 40) return 62;
+  if (title.length <= 55) return 54;
+  if (title.length <= 70) return 48;
+  return 42;
 }
 
 function splitTitleFontSize(title1, title2) {
@@ -568,7 +592,7 @@ async function buildPages() {
     home: true,
     title1: hero.title || 'Psicología online para',
     title2: hero.accent || 'mujeres en procesos de cambio vital',
-    subtitle: hero.subtitle || '',
+    subtitle: (hero.subtitle || '').split(/\n\s*\n/)[0] || '',
     cta: hero.cta?.label || '',
   });
 
@@ -581,6 +605,10 @@ async function buildPages() {
     },
     { out: 'sobremi.png', content: 'content/sobremi.md' },
     { out: 'contacto.png', content: 'content/contacto.md' },
+    {
+      out: 'servicios/psicologa-feminista.png',
+      content: 'content/servicios/psicologa-feminista.md',
+    },
     { out: 'aviso-legal.png', content: 'content/aviso-legal.md' },
     { out: 'politica-de-cookies.png', content: 'content/politica-de-cookies.md' },
     {
@@ -591,21 +619,21 @@ async function buildPages() {
 
   for (const page of innerPages) {
     const fm = await readFrontmatter(page.content);
-    const pageTitle = fm.metaTitle || fm.title || fm.hero?.title;
+    const hero = fm.hero || {};
+    if (hero.title && hero.accent) {
+      pages.push({
+        out: page.out,
+        title1: hero.title,
+        title2: hero.accent,
+      });
+      continue;
+    }
+    const pageTitle = hero.title || fm.metaTitle || fm.title;
     if (!pageTitle) {
       console.warn(`⚠ skipping ${page.content} — no title in frontmatter`);
       continue;
     }
-    const hero = fm.hero || {};
-    const splitTitle =
-      hero.title &&
-      hero.accent &&
-      `${hero.title} ${hero.accent}` === pageTitle;
-    pages.push(
-      splitTitle
-        ? { out: page.out, title1: hero.title, title2: hero.accent }
-        : { out: page.out, title: pageTitle }
-    );
+    pages.push({ out: page.out, title: pageTitle });
   }
 
   return pages;

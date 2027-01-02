@@ -1,6 +1,6 @@
 ---
-title: 'Política de Cookies'
-metaTitle: Política de cookies
+title: Política de cookies
+metaTitle: Política de cookies | Drago Psicología
 description: Información sobre el uso de cookies y tecnologías similares en el sitio web de Drago Psicología.
 ---
 

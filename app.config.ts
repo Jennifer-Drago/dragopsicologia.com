@@ -41,10 +41,20 @@ export default defineAppConfig({
         title: 'Contacto y reserva',
       },
     ],
+    footerServices: [
+      { link: '/mujeres-y-cambio-vital', title: 'Mujeres y cambio vital' },
+      { link: '/terapia-online', title: 'Terapia online' },
+      { link: '/relaciones-y-no-monogamias', title: 'Relaciones y no monogamias' },
+    ],
+    footerInfo: [
+      { link: '/sobremi', title: 'Sobre mí' },
+      { link: '/servicios/psicologa-feminista', title: 'Perspectiva de género' },
+      { link: '/contacto', title: 'Contacto' },
+    ],
     footer: [
       { link: '/aviso-legal', title: 'Aviso legal' },
-      { link: '/politica-de-cookies', title: 'Política de cookies' },
       { link: '/politica-de-privacidad', title: 'Política de privacidad' },
+      { link: '/politica-de-cookies', title: 'Política de cookies' },
     ],
   },
   email: {

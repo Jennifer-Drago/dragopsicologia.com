@@ -3,13 +3,14 @@
     <BrandMotifs variant="page" />
     <div class="container">
       <div class="page-hero-content">
+        <p v-if="eyebrow" class="page-eyebrow">{{ eyebrow }}</p>
         <h1 class="page-title">
           {{ title }}
           <template v-if="accent">
             <br ><em>{{ accent }}</em>
           </template>
         </h1>
-        <p v-if="subtitle" class="page-lead">{{ subtitle }}</p>
+        <CopyText v-if="subtitle" :text="subtitle" class="page-lead" />
         <div v-if="cta || secondaryCta" class="hero-actions">
           <AppButton v-if="cta" :to="cta.to" variant="primary">
             {{ cta.label }}
@@ -22,6 +23,7 @@
             {{ secondaryCta.label }}
           </AppButton>
         </div>
+        <p v-if="byline" class="page-byline">{{ byline }}</p>
       </div>
     </div>
   </section>
@@ -32,8 +34,10 @@ type Action = { label: string; to: string };
 
 defineProps<{
   title: string;
+  eyebrow?: string;
   accent?: string;
   subtitle?: string;
+  byline?: string;
   cta?: Action;
   secondaryCta?: Action;
 }>();

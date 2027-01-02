@@ -1,6 +1,6 @@
 ---
-title: Aviso Legal
-metaTitle: Aviso legal
+title: Aviso legal
+metaTitle: Aviso legal | Drago Psicología
 description: Información legal sobre la titularidad del sitio web de Drago Psicología y las condiciones de uso.
 ---
 
@@ -18,7 +18,7 @@ La titular ejerce como psicóloga sanitaria, licenciada en Psicología por la Un
 
 ## Objeto y condiciones de uso
 
-Este sitio web tiene carácter informativo y tiene como finalidad presentar los servicios de psicología online de Drago Psicología, facilitar información sobre la profesional y permitir el contacto con las personas interesadas.
+Este sitio web tiene carácter informativo y tiene como finalidad presentar los servicios de atención psicológica sanitaria de Drago Psicología, facilitar información sobre la profesional y permitir el contacto o la solicitud de cita por parte de las personas interesadas.
 
 El acceso y la navegación por el sitio web atribuyen la condición de persona usuaria e implican la aceptación de las presentes condiciones de uso. La persona usuaria se compromete a utilizar el sitio y sus contenidos de forma lícita, diligente y respetuosa, y a no realizar actividades que puedan dañar el sitio, impedir su funcionamiento o vulnerar los derechos de la titular o de terceras personas.
 
@@ -26,7 +26,7 @@ El contenido de esta web no constituye, por sí solo, un diagnóstico ni sustitu
 
 ## Precios
 
-Los precios publicados en este sitio (60 € la sesión individual online y 80 € la sesión conjunta o de grupo online) son precios finales y los servicios de asistencia psicológica están exentos de IVA.
+Las sesiones individuales online tienen una duración aproximada de 50 minutos y las sesiones conjuntas o de grupo online, de 60 minutos. Los precios publicados en este sitio (60 € la sesión individual online y 80 € la sesión conjunta o de grupo online) son precios finales y los servicios de asistencia psicológica están exentos de IVA.
 
 ## Atención al cliente y hojas de reclamaciones
 
@@ -47,6 +47,8 @@ Este sitio web puede incluir enlaces a páginas o servicios de terceros con la f
 ## Responsabilidad
 
 La titular procura que la información publicada esté actualizada y sea correcta, pero no garantiza la ausencia de errores, la disponibilidad permanente del sitio ni la continuidad de todos sus contenidos y servicios. La titular no será responsable de los daños o perjuicios derivados del uso del sitio web o de la imposibilidad de acceder a él, salvo los que resulten de su actuación dolosa o negligente conforme a la normativa aplicable.
+
+La información publicada en este sitio web tiene carácter informativo y no constituye por sí misma prestación de servicios psicológicos. La responsabilidad profesional derivada de la atención psicológica se rige por la normativa aplicable y no queda excluida por lo dispuesto en este apartado.
 
 ## Protección de datos y cookies
 

@@ -1,61 +1,95 @@
 ---
 title: Sobre mí
-cta:
-  id: conocer-como-puedo-acompanarte
-  title: ¿Quieres conocer cómo puedo acompañarte?
-  text: Puedes conocer los servicios de terapia online o escribirme para resolver tus dudas sin compromiso.
-  action:
-    label: Conocer la terapia online
-    to: /terapia-online
-description: Psicóloga sanitaria licenciada por la Universidad de Barcelona en 2011. Acompaño a mujeres en procesos de cambio vital y ofrezco terapia individual online.
+metaTitle: Jennifer Drago, psicóloga sanitaria | Drago Psicología
+description: Conoce a Jennifer Drago, psicóloga licenciada en 2011. Formación, trayectoria profesional y enfoque psicológico con perspectiva de género.
 hero:
-  title: Soy Jennifer Drago
-  subtitle: Psicóloga sanitaria licenciada por la Universidad de Barcelona en 2011. Acompaño a mujeres en procesos de cambio vital y ofrezco terapia individual online.
+  title: Soy Jennifer Drago, psicóloga sanitaria
+  subtitle: Mi trabajo se centra en la atención psicológica a personas adultas, especialmente a mujeres que atraviesan etapas de cambio vital, y en el abordaje de dificultades personales y relacionales desde una perspectiva de género.
   cta:
     label: Contacta conmigo
     to: /contacto
-metaTitle: Sobre mí
+cta:
+  id: areas-de-atencion
+  title: ¿En qué podemos trabajar?
+  text: Ofrezco atención psicológica individual online a personas adultas y he orientado una parte importante de mi actividad a los procesos de cambio vital de las mujeres y a la diversidad relacional.
+  links:
+    - label: Mujeres y cambio vital
+      to: /mujeres-y-cambio-vital
+    - label: Terapia psicológica online
+      to: /terapia-online
+    - label: Relaciones y no monogamias
+      to: /relaciones-y-no-monogamias
+  action:
+    label: Contacta conmigo
+    to: /contacto
 ---
 
-**Soy psicóloga desde hace más de diez años. Me apasiona entender la complejidad de las personas y acompañarlas en el camino hacia su bienestar.**
+## Mi manera de entender la psicología
 
-## Presentación profesional
+Creo que para comprender lo que le ocurre a una persona no basta con conocer sus síntomas o sus dificultades. También necesitamos entender su historia, sus relaciones, sus circunstancias y el contexto social en el que vive.
 
-Desde que tenía apenas 11 años supe que quería ser psicóloga y, a medida que crecía y aprendía más sobre el tema, más claro veía que ese era el camino que quería para mí.
+Mi trabajo como psicóloga parte de esa mirada. Me interesa comprender qué factores influyen en el malestar psicológico y cómo podemos abordarlos mediante una intervención adaptada a cada persona.
 
-Me licencié en Psicología en 2011 por la Universidad de Barcelona y estoy acreditada como Psicóloga Sanitaria. Tras la licenciatura he seguido actualizándome y formándome de forma continua para poder darte la mejor atención posible.
+Me licencié en Psicología en 2011 por la Universidad de Barcelona y cuento con habilitación para el ejercicio de actividades sanitarias.
+
+En Drago Psicología he querido dar un lugar especialmente importante a los procesos de cambio vital de las mujeres: esos momentos en los que empiezan a cuestionarse quiénes son, qué necesitan o cómo quieren vivir.
+
+También forma parte de mi trabajo la diversidad relacional y la atención psicológica a personas que viven o exploran relaciones no monógamas.
 
 ## Formación y acreditación
 
-- **Titulación universitaria:** Licenciatura en Psicología por la Universidad de Barcelona (2011).
-- **Habilitación sanitaria:** Psicóloga Sanitaria acreditada.
-- **Colegiación:** Información de colegiación y número de colegiada pendientes de completar.
-- **Formación de posgrado:** Información pendiente de completar.
-- **Formación complementaria:** Formación continua en terapia con perspectiva de género, relaciones no monógamas y acompañamiento a mujeres en procesos de cambio vital.
+### Titulación universitaria
 
-## Experiencia profesional
+Licenciatura en Psicología — Universidad de Barcelona, 2011.
 
-Más de diez años de experiencia clínica acompañando a personas adultas en procesos de malestar emocional, cambios vitales y relaciones.
+### Acreditación profesional
+
+Habilitación sanitaria: \[denominación exacta de tu acreditación\].
+
+Colegiada en \[colegio profesional\], número \[número de colegiada\].
+
+### Formación de posgrado
+
+\[Titulaciones, instituciones y fechas\].
+
+### Formación complementaria
+
+\[Formaciones relevantes para la intervención psicológica, perspectiva de género y diversidad relacional\].
+
+## Mi trayectoria profesional
+
+Desde que finalicé mis estudios de Psicología en 2011 he continuado formándome y desarrollando mi práctica profesional.
+
+A lo largo de mi trayectoria he trabajado en \[ámbitos profesionales\], realizando \[tipo de funciones e intervenciones\] con \[población atendida\].
+
+Mi experiencia en \[ámbitos relevantes\] ha contribuido a desarrollar una manera de entender la psicología que incorpora tanto las dificultades individuales como los factores relacionales y sociales que influyen en ellas.
+
+Actualmente, a través de Drago Psicología, centro mi actividad en la atención psicológica online a personas adultas.
 
 ## Cómo entiendo la psicología
 
-Trabajo desde una relación terapéutica de confianza, empatía y aceptación, integrando una comprensión del contexto social y de género en la que se produce el malestar. Mis principios de trabajo son:
+### Rigor psicológico
 
-- **Atención individualizada:** cada persona y cada momento vital son distintos.
-- **Rigor científico y profesional:** una práctica fundamentada y actualizada, con formación continua.
-- **Respeto a los tiempos y decisiones de cada persona:** avanzamos a tu ritmo, sin imponer un camino único.
-- **Importancia de la relación terapéutica:** un espacio seguro y de confianza es la base del trabajo.
-- **Comprensión del contexto personal y social:** el malestar no se entiende aislado de la historia y las circunstancias de cada persona.
-- **Perspectiva de género:** comprender cómo los mandatos sociales y las desigualdades influyen en tu experiencia, sin decirte cómo debes vivir.
+La intervención debe partir de una valoración adecuada, utilizar herramientas psicológicas fundamentadas y ajustarse a las características de cada persona.
 
-## Cómo trabajo
+### Comprender a la persona dentro de su contexto
 
-1. Escucha y exploración de la situación.
-2. Valoración de necesidades.
-3. Definición conjunta de objetivos.
-4. Intervención psicológica fundamentada.
-5. Revisión del proceso y evolución.
+Nuestra historia, nuestras relaciones y las condiciones sociales en las que vivimos influyen en cómo pensamos, sentimos y actuamos. La [perspectiva feminista y de género](/servicios/psicologa-feminista) forma parte de esta comprensión.
 
-Las sesiones son individuales y online, con una duración aproximada de 50 minutos. Habitualmente nos encontramos una vez por semana, aunque la frecuencia se adapta a tus necesidades.
+### Respeto a la autonomía y la diversidad
 
-Estoy aquí para ayudarte. Si quieres dar el primer paso, contacta conmigo y empecemos a trabajar en tu bienestar.
+Mi función no es establecer cómo deberías vivir, qué relaciones deberías mantener ni qué decisiones debes tomar.
+
+### Un proceso terapéutico colaborativo
+
+Los objetivos de la intervención se establecen conjuntamente y se revisan a lo largo del proceso, teniendo en cuenta tus necesidades y circunstancias.
+
+## Qué puedes esperar de mí como psicóloga
+
+Mi forma de trabajar parte de la escucha y la comprensión de tu experiencia, pero también de la necesidad de establecer objetivos y abordar de manera activa las dificultades que te han llevado a terapia.
+
+A lo largo del proceso podemos identificar patrones de funcionamiento, explorar diferentes formas de afrontar las situaciones que te generan malestar y utilizar herramientas psicológicas adaptadas a tus necesidades.
+
+Cuando resulte adecuado, podemos incorporar instrumentos de evaluación y propuestas de trabajo entre sesiones.
+
+Revisaremos conjuntamente el proceso para valorar si la intervención está respondiendo a los objetivos establecidos.

@@ -33,7 +33,12 @@ const route = useRoute();
 const { globalConfig, links } = useAppConfig();
 
 const routeLabels = new Map<string, string>();
-for (const link of [...(links.header ?? []), ...(links.footer ?? [])]) {
+for (const link of [
+  ...(links.header ?? []),
+  ...(links.footerServices ?? []),
+  ...(links.footerInfo ?? []),
+  ...(links.footer ?? []),
+]) {
   routeLabels.set(link.link.replace(/\/+$/, '') || '/', link.title);
 }
 

@@ -16,11 +16,11 @@
           >
           <div class="about-teaser__heading">
             <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
-            <p class="about-name">{{ name }}</p>
+            <p v-if="name" class="about-name">{{ name }}</p>
           </div>
         </div>
         <div v-if="text" class="about-copy">
-          <p>{{ text }}</p>
+          <CopyText :text="text" />
         </div>
         <AppButton
           v-if="action"
@@ -49,7 +49,7 @@ withDefaults(
   }>(),
   {
     id: undefined,
-    name: 'Jennifer Drago',
+    name: '',
     text: '',
     action: undefined,
     tone: 'paper',

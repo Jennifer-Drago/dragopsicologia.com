@@ -4,7 +4,7 @@
     <div class="container">
       <div class="section-heading">
         <AnchorTitle :id="id" class="section-title">{{ title }}</AnchorTitle>
-        <p v-if="subtitle" class="section-lead">{{ subtitle }}</p>
+        <CopyText v-if="subtitle" :text="subtitle" class="section-lead" />
       </div>
       <component
         :is="numbered ? 'ol' : 'ul'"
@@ -23,16 +23,26 @@
                 {{ index + 1 }}
               </span>
               <h3>{{ item.title }}</h3>
-              <p>{{ item.text }}</p>
+              <CopyText :text="item.text" />
               <ul v-if="item.items?.length" class="service-sublist">
                 <li v-for="(subitem, subindex) in item.items" :key="subindex">
                   {{ subitem }}
                 </li>
               </ul>
             </div>
+            <AppButton
+              v-if="item.action"
+              :to="item.action.to"
+              variant="outline"
+            >
+              {{ item.action.label }}
+            </AppButton>
           </div>
         </li>
       </component>
+      <div v-if="note" class="section-note">
+        <CopyText :text="note" />
+      </div>
     </div>
   </section>
 </template>
@@ -45,7 +55,13 @@ withDefaults(
     id?: string;
     title: string;
     subtitle?: string;
-    items: { title: string; text: string; items?: string[] }[];
+    note?: string;
+    items: {
+      title: string;
+      text: string;
+      items?: string[];
+      action?: { label: string; to: string };
+    }[];
     numbered?: boolean;
     columns?: 2 | 3;
     tone?: 'paper' | 'cream' | 'aqua';
@@ -53,6 +69,7 @@ withDefaults(
   {
     id: undefined,
     subtitle: '',
+    note: '',
     numbered: false,
     columns: 3,
     tone: 'cream',
@@ -93,5 +110,17 @@ withDefaults(
 
 .service-sublist li::marker {
   color: var(--turquoise-dark);
+}
+
+.section-note {
+  max-width: 62ch;
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+.section-note :deep(p + p) {
+  margin-top: 0.85em;
 }
 </style>

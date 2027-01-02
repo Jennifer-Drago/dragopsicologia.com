@@ -25,9 +25,26 @@ export default defineNuxtConfig({
     '/servicios-copy': {
       redirect: { to: '/terapia-online', statusCode: 301 },
     },
-    '/tarifas': { redirect: { to: '/terapia-online', statusCode: 301 } },
+    '/tarifas': {
+      redirect: { to: '/terapia-online#tarifas', statusCode: 301 },
+    },
     '/servicios': { redirect: { to: '/terapia-online', statusCode: 301 } },
-    '/servicios/**': {
+    '/servicios/poliamor-y-no-monogamia': {
+      redirect: { to: '/relaciones-y-no-monogamias', statusCode: 301 },
+    },
+    '/servicios/psicologia-feminista': {
+      redirect: { to: '/servicios/psicologa-feminista', statusCode: 301 },
+    },
+    '/servicios/estres-y-ansiedad': {
+      redirect: { to: '/terapia-online', statusCode: 301 },
+    },
+    '/servicios/depresion': {
+      redirect: { to: '/terapia-online', statusCode: 301 },
+    },
+    '/servicios/dependencia-emocional': {
+      redirect: { to: '/terapia-online', statusCode: 301 },
+    },
+    '/servicios/otros': {
       redirect: { to: '/terapia-online', statusCode: 301 },
     },
     '/admin': { headers: { 'x-robots-tag': 'noindex' } },
@@ -176,6 +193,7 @@ export default defineNuxtConfig({
         'andrsrxn:menu',
         'andrsrxn:message-dots',
         'andrsrxn:sparkles',
+        'andrsrxn:warning-circle',
         'andrsrxn:waves',
       ],
     },

@@ -28,6 +28,7 @@ export default defineEventHandler(async (event) => {
       !email ||
       email.length > 256 ||
       !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+      !message.trim() ||
       message.length > 5000 ||
       privacy?.toString() !== 'on'
     ) {

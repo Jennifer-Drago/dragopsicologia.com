@@ -19,6 +19,7 @@ const OG_ROUTES = new Set([
   '/relaciones-y-no-monogamias',
   '/sobremi',
   '/contacto',
+  '/servicios/psicologa-feminista',
   '/aviso-legal',
   '/politica-de-cookies',
   '/politica-de-privacidad',
@@ -33,8 +34,6 @@ const ogImage = computed(() => {
     : 'home';
   return `${siteUrl}/img/og/${file}.png`;
 });
-
-useHead({ titleTemplate: `%s - ${seo?.siteName}` });
 
 useSeoMeta({
   ogSiteName: seo.siteName,

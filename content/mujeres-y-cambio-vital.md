@@ -1,119 +1,136 @@
 ---
-metaTitle: Mujeres y cambio vital
-description: 'Psicología online para mujeres en procesos de cambio vital: identidad, maternidad, sobrecarga, autoexigencia, culpa, límites y decisiones importantes.'
+metaTitle: Psicóloga para crisis y cambios vitales en mujeres | Drago
+description: Terapia online para mujeres que atraviesan cambios vitales, crisis de identidad, sobrecarga o decisiones importantes. Psicología con perspectiva de género.
 hero:
-  title: Cuando tu vida cambia,
-  accent: también puedes necesitar volver a encontrarte
-  subtitle: Acompañamiento psicológico para las etapas de cambio, el cuestionamiento de la identidad, las necesidades personales y las decisiones que aparecen cuando la vida que tenías deja de encajar.
+  eyebrow: MUJERES Y CAMBIO VITAL
+  title: Terapia psicológica para mujeres en etapas de cambio vital
+  subtitle: |-
+    Cuando la vida que llevas ya no encaja con quien eres.
+
+    Quizá estás atravesando una separación, un cambio profesional, una nueva etapa familiar o simplemente has empezado a cuestionarte cómo estás viviendo.
+
+    La terapia puede ayudarte a comprender ese malestar, revisar lo que necesitas y afrontar los cambios y decisiones que tienes por delante.
   cta:
-    label: Quiero saber cómo puede ayudarme la terapia
+    label: Solicita una primera cita
     to: /contacto
-situations:
-  title: ¿Te reconoces en alguna de estas situaciones?
-  subtitle: No hace falta estar en crisis para empezar terapia. A veces basta con sentir que algo ya no encaja.
-  items:
-    - title: Has cambiado y la vida que antes encajaba contigo ya no lo hace
-      text: Sientes que algo se ha movido en ti y que necesitas escucharte desde otro lugar.
-    - title: No sabes qué quieres, pero tienes claro que no quieres seguir igual
-      text: Puedes identificar lo que no deseas, aunque todavía no sepas hacia dónde quieres ir.
-    - title: Has dejado tus necesidades en segundo plano
-      text: Llevas mucho tiempo atendiendo las necesidades de otras personas y apenas te queda espacio para las tuyas.
-    - title: Te cuesta identificar tus deseos y necesidades
-      text: A veces es más fácil saber qué esperan los demás que reconocer qué quieres tú.
-    - title: Sientes culpa cuando intentas priorizarte
-      text: Cuidarte o decir que no puede hacerte sentir que estás siendo egoísta o fallando a alguien.
-    - title: Te exiges demasiado y te cuesta permitirte descansar
-      text: Sientes que nunca es suficiente o que siempre hay algo más que deberías estar haciendo.
-    - title: Estás en un momento de cambio
-      text: Tu maternidad, tu pareja, tu trayectoria profesional o tus responsabilidades están cambiando.
-    - title: Necesitas tomar decisiones importantes y no sabes por dónde empezar
-      text: Hay elecciones vitales pendientes y te sientes bloqueada o dividida entre opciones.
+recognition:
+  title: Cuando empiezas a preguntarte qué quieres para ti
+  text: |-
+    Quizá durante años has ido tomando decisiones en función de las necesidades de otras personas, de lo que se esperaba de ti o de lo que considerabas que debías hacer.
+
+    Has construido relaciones, una familia, una trayectoria profesional o una forma de vida que en su momento tenían sentido. Sin embargo, ahora puedes sentir que algo ha cambiado.
+
+    Tal vez te cuesta reconocerte más allá de tus responsabilidades. Tienes dificultades para saber qué quieres, te sientes culpable cuando intentas priorizarte o te descubres viviendo en piloto automático.
+
+    Puede que incluso tengas la sensación de que deberías estar satisfecha con tu vida y no entiendas por qué no es así.
+
+    No todas las crisis vitales comienzan con un acontecimiento importante. A veces surgen cuando cambian nuestras necesidades, nuestros valores o nuestra manera de entender lo que queremos para nosotras mismas.
+
+    En terapia podemos trabajar para comprender qué está ocurriendo y qué factores están influyendo en tu malestar.
 change:
-  title: ¿Qué entendemos por cambio vital?
-  text: Los cambios vitales no siempre aparecen como una crisis evidente. Pueden surgir cuando las circunstancias cambian, cuando las prioridades dejan de ser las mismas o cuando la identidad personal empieza a entrar en conflicto con la vida que se está llevando. Algunos contextos frecuentes son los siguientes.
-  items:
-    - Maternidad y cambios en la identidad
-    - Madurez y replanteamiento personal
-    - Cambios en la pareja o separaciones
-    - Transformaciones profesionales
-    - Cambios en los roles y responsabilidades
-    - Nuevas necesidades y prioridades
-    - Decisiones importantes sobre el futuro
-themes:
-  title: ¿Qué podemos trabajar en terapia?
-  subtitle: Trabajamos desde tus necesidades y a tu ritmo, cuidando las áreas que más pesan en este momento.
+  title: Los cambios vitales no siempre son visibles
+  subtitle: |-
+    Las transiciones vitales pueden modificar nuestra forma de relacionarnos, nuestra identidad y las expectativas que tenemos sobre el futuro.
+
+    Algunas de las situaciones que podemos trabajar en terapia son:
   columns: 2
   items:
-    - title: Identidad, autoconocimiento y bienestar
-      text: Un espacio para reconocerte y recuperar tus propias coordenadas.
-      items:
-        - Reconocer quién eres en este momento
-        - Identificar necesidades y deseos
-        - Revisar expectativas y roles
-        - Recuperar espacios propios
+    - title: Maternidad e identidad
+      text: Los cambios en tu identidad, tus necesidades y tus relaciones que pueden producirse al convertirte en madre o durante las diferentes etapas de la crianza.
+    - title: Separaciones y cambios de pareja
+      text: El malestar asociado al final de una relación, al replanteamiento de un vínculo o a la necesidad de tomar decisiones sobre tu vida afectiva.
+    - title: Cambios profesionales
+      text: La insatisfacción laboral, el miedo a cambiar de trayectoria o las dificultades para compatibilizar el trabajo con otras áreas de tu vida.
+    - title: Nuevas etapas personales y familiares
+      text: Cambios en las responsabilidades de cuidado, en la convivencia, en las relaciones familiares o en las prioridades personales.
+    - title: Crisis de identidad y replanteamiento vital
+      text: La sensación de no reconocerte en la vida que llevas o de necesitar cambios sin saber todavía cuáles.
+themes:
+  title: ¿Qué podemos trabajar en terapia?
+  columns: 2
+  note: |-
+    Cada proceso terapéutico es diferente. Los objetivos y las herramientas de intervención se establecen de forma individualizada, a partir de la valoración de tu situación y tus necesidades.
+  items:
+    - title: Identidad y autoconocimiento
+      text: Identificar tus necesidades, valores y deseos, revisar los roles que has asumido y comprender cómo ha evolucionado tu identidad.
     - title: Autoexigencia y sobrecarga
-      text: Comprender las exigencias que te sostienen y encontrar formas más amables de cuidarte.
-      items:
-        - Hiperresponsabilidad
-        - Perfeccionismo
-        - Dificultad para delegar
-        - Necesidad de control
-        - Descanso y autocuidado
-    - title: Culpa y límites
-      text: Trabajar la culpa y aprender a construir límites que respeten tus necesidades.
-      items:
-        - Dificultad para decir que no
-        - Miedo a decepcionar
-        - Culpa al priorizarte
-        - Relaciones y responsabilidades
-        - Construcción de límites saludables
-    - title: Relaciones y decisiones
-      text: Pensar los vínculos y las decisiones importantes desde lo que tú necesitas.
-      items:
-        - Replanteamiento de vínculos
-        - Cambios en la pareja
-        - Decisiones personales o profesionales
-        - Identificación de valores y prioridades
-        - Construcción de una nueva etapa
+      text: Trabajar el perfeccionismo, la hiperresponsabilidad, la dificultad para descansar y la sensación de tener que poder con todo.
+    - title: Culpa y dificultad para poner límites
+      text: Comprender qué te dificulta priorizarte, expresar tus necesidades o decir que no, y desarrollar recursos para afrontar esas situaciones.
+    - title: Relaciones y toma de decisiones
+      text: Explorar tus necesidades relacionales, los conflictos que estás experimentando y los factores que dificultan tomar decisiones importantes.
 perspective:
-  title: Una mirada que tiene en cuenta el contexto
-  text: La terapia no entiende las dificultades individuales como algo aislado de las circunstancias sociales, familiares y culturales. Los roles, las expectativas y las desigualdades de género influyen en cómo vivimos y en el malestar que sentimos. Tenerlos en cuenta permite comprender de forma más justa lo que te está pasando, sin responsabilizarte únicamente de todo.
+  title: Psicología con perspectiva de género
+  text: |-
+    Nuestra salud psicológica no depende exclusivamente de lo que pensamos, sentimos o hacemos. También está influida por las relaciones que establecemos, nuestras condiciones de vida y el contexto social en el que vivimos.
+
+    Las expectativas sobre cómo debemos ser las mujeres, las responsabilidades de cuidado, la distribución desigual de las tareas o la presión por responder a determinados modelos de feminidad pueden influir en nuestro malestar.
+
+    Trabajar desde una perspectiva feminista y de género permite incorporar estos factores a la comprensión de tu experiencia, sin reducir todas las dificultades a cuestiones individuales ni asumir que todas las mujeres viven las mismas situaciones.
+
+    No se trata de decirte cómo debes vivir o qué decisiones debes tomar, sino de comprender tu realidad y trabajar contigo desde el respeto a tu autonomía.
+  action:
+    label: Conoce mi enfoque psicológico
+    to: /servicios/psicologa-feminista
 process:
-  title: ¿Cómo sería el proceso?
-  subtitle: Un camino ordenado y flexible, adaptado a tu momento y a tus necesidades.
+  id: proceso-terapeutico
+  title: ¿Cómo sería el proceso terapéutico?
   numbered: true
   items:
-    - title: Primer contacto para agendar una cita
-      text: Me escribes y concretamos una primera sesión para conocernos y resolver tus dudas.
-    - title: Primera sesión de valoración y exploración de necesidades
-      text: Exploramos tu situación, lo que te preocupa y lo que te gustaría trabajar.
-    - title: Definición conjunta de objetivos y planificación
-      text: Acordamos los objetivos y el encuadre del trabajo terapéutico.
-    - title: Trabajo terapéutico adaptado a la persona
-      text: Avanzamos en el proceso con las herramientas y la modalidad que mejor encajen contigo.
-    - title: Revisión de avances y objetivos
-      text: Valoramos conjuntamente la evolución y ajustamos el rumbo cuando sea necesario.
-note:
-  title: Un proceso adaptado a cada persona
-  text: No todas las personas necesitan realizar un programa estructurado. La modalidad de intervención y la frecuencia se decidirán según cada caso.
+    - title: Primer contacto
+      text: Puedes escribirme para resolver dudas y solicitar una primera cita.
+    - title: Valoración inicial
+      text: Exploramos qué te trae a terapia, tu historia, tu situación actual y los factores que pueden estar influyendo en tu malestar.
+    - title: Definición de objetivos
+      text: Establecemos conjuntamente qué necesitamos trabajar y qué objetivos orientarán el proceso.
+    - title: Intervención psicológica
+      text: Trabajamos sobre los patrones, dificultades y recursos psicológicos relacionados con los objetivos acordados, utilizando herramientas adaptadas a tus necesidades.
+    - title: Seguimiento y revisión
+      text: Valoramos periódicamente la evolución del proceso y realizamos los ajustes que resulten necesarios.
+practicalInfo:
+  id: informacion-practica
+  title: Información práctica
+  items:
+    - value: Online
+      label: Por videollamada
+    - value: 50 min
+      label: Sesión individual
+    - value: 60 €
+      label: Por sesión
+  text: La frecuencia se establece en función de las necesidades de cada proceso terapéutico.
+  action:
+    label: Consulta cómo funciona la terapia online
+    to: /terapia-online#como-funciona-la-terapia
 faq:
+  id: preguntas-frecuentes
   title: Preguntas frecuentes
   items:
-    - question: ¿Tengo que estar atravesando una crisis para acudir a terapia?
-      answer: No. No hace falta estar en una crisis para pedir ayuda. Puedes acudir si sientes que algo te pesa, que necesitas un espacio para pensar o que quieres revisar cómo estás viviendo este momento.
-    - question: ¿Y si no sé exactamente qué me pasa?
-      answer: No es necesario tener una respuesta clara antes de empezar. La terapia es también un espacio para poner palabras a lo que te ocurre y comprender mejor lo que necesitas.
-    - question: ¿Y si sé que necesito cambiar algo, pero no sé qué?
-      answer: Ese es un buen punto de partida. Podemos explorar qué es lo que ya no encaja e ir definiendo qué cambios tienen sentido para ti.
-    - question: ¿Puedo acudir por ansiedad, estrés u otras dificultades?
-      answer: Sí. Además de la especialización en mujeres y cambio vital, ofrezco terapia individual online para otros motivos de consulta como ansiedad, estrés, estado de ánimo bajo o dificultades emocionales.
-    - question: ¿La terapia tiene que centrarse necesariamente en cuestiones de género?
+    - question: ¿Tengo que estar atravesando una crisis vital para acudir a terapia?
+      answer: No. Puedes iniciar un proceso psicológico si estás experimentando malestar, dificultades para afrontar una situación o cambios que necesitas comprender, aunque no los identifiques como una crisis.
+    - question: ¿Y si no sé exactamente qué me ocurre?
+      answer: No necesitas tener una respuesta clara antes de empezar. La terapia es también un espacio para poner palabras a lo que te ocurre y comprender mejor lo que necesitas.
+    - question: ¿Puedes ayudarme si siento que he perdido mi identidad?
+      answer: Sí. La sensación de no reconocerte en la vida que llevas o de haber perdido contacto con tus necesidades es una de las dificultades que podemos trabajar en terapia. Exploraremos qué ha cambiado y cómo reconectar contigo.
+    - question: ¿Podemos trabajar una decisión importante?
+      answer: Sí. Podemos explorar la situación, lo que está en juego para ti, tus miedos y deseos, y acompañarte en el proceso de tomar una decisión que tenga sentido para ti.
+    - question: ¿Puedo acudir si tengo ansiedad, estrés o síntomas depresivos?
+      answer: Sí. Además de la especialización en mujeres y cambio vital, ofrezco terapia psicológica individual online para personas adultas. Valoraremos tu situación en la primera sesión y, si fuera necesario, te orientaré sobre los recursos adecuados.
+    - question: ¿Tengo que identificarme como feminista?
       answer: No. La perspectiva de género forma parte de cómo entiendo el contexto, pero no es un requisito ni una imposición. Trabajamos aquello que tú quieras y necesites trabajar.
-    - question: ¿La terapia es exclusivamente para mujeres?
-      answer: No. La especialización principal está dirigida a mujeres en procesos de cambio vital, pero la terapia individual online está abierta a personas adultas de cualquier género.
+    - question: ¿Cuántas sesiones necesitaré?
+      answer: No hay un número fijo de sesiones. La duración del proceso depende de tus necesidades, tus objetivos y tu ritmo. Revisaremos conjuntamente la evolución para valorar si la intervención está respondiendo a lo que necesitas.
+    - question: ¿Atiendes exclusivamente a mujeres?
+      answer: No. La especialización principal está dirigida a mujeres en etapas de cambio vital, pero la terapia individual online está abierta a personas adultas de cualquier género.
 cta:
-  title: ¿Te reconoces en algo de lo que hemos hablado?
-  text: Si quieres dar el primer paso, escríbeme y cuéntame tu situación aunque todavía no tengas claro qué necesitas. Contactar no implica compromiso de iniciar terapia.
+  title: Si estás atravesando una etapa de cambio, podemos empezar por comprender qué está ocurriendo
+  text: No necesitas saber qué decisiones vas a tomar ni tener claro todo lo que quieres trabajar para solicitar una primera cita.
+  links:
+    - label: Terapia psicológica online
+      to: /terapia-online
+    - label: Perspectiva de género
+      to: /servicios/psicologa-feminista
+    - label: Sobre mí
+      to: /sobremi
   action:
     label: Contacta conmigo
     to: /contacto

@@ -3,7 +3,9 @@
     <BrandMotifs variant="pricing" />
     <div class="container">
       <div class="section-heading">
-        <AnchorTitle :id="id" class="section-title">Tarifas</AnchorTitle>
+        <AnchorTitle :id="id" class="section-title">
+          Tarifas de terapia psicológica online
+        </AnchorTitle>
       </div>
 
       <div class="pricing-grid">
@@ -12,13 +14,16 @@
             <span class="icon-badge" aria-hidden="true">
               <Icon name="andrsrxn:lotus" />
             </span>
-            <h3>Terapia individual</h3>
+            <h3>Terapia individual online</h3>
           </div>
-          <p class="price-tag">Online: 60€</p>
+          <p class="price-tag">60 €</p>
+          <p class="pricing-duration">50 minutos</p>
           <p class="pricing-card-text">
-            Las sesiones individuales tienen una duración aproximada de 50
-            minutos.
+            Atención psicológica individual para personas adultas.
           </p>
+          <AppButton to="/contacto" variant="outline">
+            Solicitar cita
+          </AppButton>
         </article>
 
         <article class="pricing-card pricing-card--pink">
@@ -26,14 +31,17 @@
             <span class="icon-badge icon-badge--pink" aria-hidden="true">
               <Icon name="andrsrxn:heart-handshake" />
             </span>
-            <h3>Sesión conjunta o de grupo</h3>
+            <h3>Sesiones conjuntas en no monogamias</h3>
           </div>
-          <p class="price-tag">Online: 80€</p>
+          <p class="price-tag">80 €</p>
+          <p class="pricing-duration">60 minutos</p>
           <p class="pricing-card-text">
-            Sesión conjunta o de grupo de no monogamia, cuando se acuerda
-            previamente y el caso lo requiere. Duración aproximada de 60
-            minutos.
+            Atención a personas vinculadas entre sí, previa valoración de esta
+            modalidad.
           </p>
+          <AppButton to="/relaciones-y-no-monogamias" variant="outline">
+            Más información
+          </AppButton>
         </article>
       </div>
 
@@ -63,5 +71,11 @@ const { data: pricingSection } = useAsyncData('pricingSection', () =>
   color: var(--ink-soft);
   font-size: 0.9rem;
   line-height: 1.5;
+}
+
+.pricing-duration {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.4;
 }
 </style>
